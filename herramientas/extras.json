@@ -1672,5 +1672,2498 @@
   "fotos_origen": [
    "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/CAN-AM-MOTOS-ELECTRICAS/Modelo-can-am-origin.png"
   ]
+ },
+ {
+  "id": "honda-cbf-125-twister",
+  "marca": "Honda",
+  "n": "CBf125 Twister",
+  "anio": "",
+  "cat": "Deportiva",
+  "seg": [],
+  "top": 0,
+  "precio": 31990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-cbf-125-twister-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/cbf-125-twister",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/onroad-deportiva/cbf-125-twister/cbf125twister.png"
+  ]
+ },
+ {
+  "id": "honda-cbf-160-invicta",
+  "marca": "Honda",
+  "n": "CBf160",
+  "anio": "",
+  "cat": "Deportiva",
+  "seg": [],
+  "top": 0,
+  "precio": 49990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-cbf-160-invicta-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/cbf-160-invicta",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/onroad-deportiva/cbf-160-invicta/cbf160invicta.png"
+  ]
+ },
+ {
+  "id": "honda-cbr500r",
+  "marca": "Honda",
+  "n": "CBR500R",
+  "anio": "",
+  "cat": "Deportiva",
+  "seg": [],
+  "top": 0,
+  "precio": 149990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-cbr500r-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/cbr500r",
+  "specs": {
+   "Motor": "4 tiempos, bicilíndrico en paralelo, DOHC, 8 válvulas",
+   "Cilindrada": "471 cc",
+   "Potencia": "47 Hp / 8,500 rpm",
+   "Torque": "43 Nm / 6,500 rpm",
+   "Transmisión": "Manual de 6 velocidades.",
+   "Enfriamiento": "Por líquido",
+   "Alimentación": "Sistema de Inyección Programada (PGM-FI)",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "120/70ZR17M/C (58W)",
+   "Llanta trasera": "160/60ZR17M/C (69W)",
+   "Altura del asiento": "785",
+   "Distancia entre ejes": "1,410",
+   "Dimensiones": "2,080 / 760 / 1,445",
+   "Peso en orden de marcha": "192 kg"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/onroad-deportiva/cbr500r/cbr500r.png"
+  ]
+ },
+ {
+  "id": "honda-cbr500r-e-clutch",
+  "marca": "Honda",
+  "n": "CBR500R E-Clutch",
+  "anio": "",
+  "cat": "Deportiva",
+  "seg": [],
+  "top": 0,
+  "precio": 154990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-cbr500r-e-clutch-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/cbr500r-e-clutch",
+  "specs": {
+   "Motor": "4 tiempos, bicilíndrico en paralelo, DOHC, 8 válvulas",
+   "Cilindrada": "471 cc",
+   "Potencia": "47 Hp / 8,500 rpm",
+   "Torque": "43 Nm / 6,500 rpm",
+   "Transmisión": "Manual de 6 velocidades con Honda E-Clutch",
+   "Enfriamiento": "Por líquido",
+   "Alimentación": "Sistema de Inyección Programada (PGM-FI)",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "120/70ZR17M/C (58W)",
+   "Llanta trasera": "160/60ZR17M/C (69W)",
+   "Altura del asiento": "785",
+   "Distancia entre ejes": "1,410",
+   "Dimensiones": "2,080 / 760 / 1,445",
+   "Peso en orden de marcha": "194 kg"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/onroad-deportiva/cbr500r-e-clutch/cbr500r-e-clutch.png"
+  ]
+ },
+ {
+  "id": "honda-cb190r-2-0",
+  "marca": "Honda",
+  "n": "CB190R 2.0",
+  "anio": "",
+  "cat": "Naked",
+  "seg": [],
+  "top": 0,
+  "precio": 57990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-cb190r-2-0-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/cb190r-2-0",
+  "specs": {
+   "Motor": "Monocilindrico, SOHC, 2 válvulas",
+   "Cilindrada": "184.4 cc",
+   "Potencia": "17.3 Hp / 8,500 rpm",
+   "Torque": "16.1 N.m / 6,000 rpm",
+   "Transmisión": "5 velocidades, tipo retorno",
+   "Enfriamiento": "Por aire natural",
+   "Alimentación": "PGM-FI",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "110 / 70 R-17 M/C (54 v) Sin cámara",
+   "Llanta trasera": "140 / 70 R-17 (66 v) Sin cámara",
+   "Tanque": "12.0 litros",
+   "Altura del asiento": "770 mm",
+   "Distancia entre ejes": "1,356 mm",
+   "Dimensiones": "2,034 / 783 / 1,064 mm",
+   "Peso": "142.0 kg (inc. Equipo estándar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/naked/cb190r/cb190r.png"
+  ]
+ },
+ {
+  "id": "honda-cb350-h-ness",
+  "marca": "Honda",
+  "n": "CB350 H´Ness",
+  "anio": "",
+  "cat": "Naked",
+  "seg": [],
+  "top": 0,
+  "precio": 73990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-cb350-h-ness-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/cb350-h-ness",
+  "specs": {
+   "Motor": "Mono cilíndrico 4 tiempos, SI, BS-VI Motor",
+   "Cilindrada": "348.3 cc",
+   "Potencia": "20.8 Hp / 5,500 rpm",
+   "Torque": "30 N.m / 3,000 rpm",
+   "Transmisión": "5 Velocidades",
+   "Enfriamiento": "Por aire",
+   "Alimentación": "Inyección programada de gasolina PGM-FI",
+   "Arranque": "Eléctrico",
+   "Frenos": "ABS de doble canal",
+   "Llanta delantera": "100/90-19M/C 57H (sin cámara)",
+   "Llanta trasera": "130/70-18M/C 63H (sin cámara)",
+   "Tanque": "15 litros (inc. 2.0 lt de reserva)",
+   "Altura del asiento": "800 mm",
+   "Distancia entre ejes": "1,441 mm",
+   "Dimensiones": "2,199 / 789 / 1107 mm",
+   "Peso": "180 kg"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/naked/cb350-h-ness/cb350-h-ness.png"
+  ]
+ },
+ {
+  "id": "honda-cb350",
+  "marca": "Honda",
+  "n": "CB350",
+  "anio": "",
+  "cat": "Naked",
+  "seg": [],
+  "top": 0,
+  "precio": 75490,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-cb350-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/cb350",
+  "specs": {
+   "Motor": "Mono cilíndrico 4 tiempos, SI, BS-VI Motor",
+   "Cilindrada": "348.3 cc",
+   "Potencia": "20.8 Hp / 5,500 rpm",
+   "Torque": "30 N.m / 3,000 rpm",
+   "Transmisión": "5 Velocidades",
+   "Enfriamiento": "Por aire",
+   "Alimentación": "Inyección programada de gasolina PGM-FI",
+   "Arranque": "Eléctrico",
+   "Frenos": "ABS de doble canal",
+   "Llanta delantera": "100/90-19M/C 57H (sin cámara)",
+   "Llanta trasera": "130/70-18M/C 63H (sin cámara)",
+   "Tanque": "15.2 litros (inc. 2.0 lt de reserva)",
+   "Altura del asiento": "800 mm",
+   "Distancia entre ejes": "1,441 mm",
+   "Dimensiones": "2,207 / 788 / 1110 mm",
+   "Peso": "187 kg"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/naked/cb350/cb350.png"
+  ]
+ },
+ {
+  "id": "honda-cb-300f-twister",
+  "marca": "Honda",
+  "n": "CB300F Twister",
+  "anio": "",
+  "cat": "Naked",
+  "seg": [],
+  "top": 0,
+  "precio": 97990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-cb-300f-twister-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/cb-300f-twister",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/naked/cb3000f-twister/cb300f.png"
+  ]
+ },
+ {
+  "id": "honda-cb750",
+  "marca": "Honda",
+  "n": "CB750",
+  "anio": "",
+  "cat": "Naked",
+  "seg": [],
+  "top": 0,
+  "precio": 186990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-cb750-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/cb750",
+  "specs": {
+   "Motor": "4 Tiempos, bicilíndrica en paralelo, Unicam SOHC, 8 válvulas",
+   "Cilindrada": "755 cc",
+   "Potencia": "90.5 Hp / 9,500 rpm",
+   "Torque": "75.0 N.m / 7,250 rpm",
+   "Transmisión": "Manual 6 velocidades, tipo retorno",
+   "Enfriamiento": "Por líquido",
+   "Alimentación": "PGM-FI aceleración por cable",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "120 / 70ZR-17",
+   "Llanta trasera": "160 / 60ZR-17",
+   "Altura del asiento": "795",
+   "Distancia entre ejes": "1,420",
+   "Dimensiones": "2,090 / 780 / 1,085",
+   "Peso en orden de marcha": "192 kg (incluye equipo estandar y todos los fluidos requeridos)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/naked/cb750/cb750.png"
+  ]
+ },
+ {
+  "id": "honda-cb750-e-clutch",
+  "marca": "Honda",
+  "n": "CB750 E-Clutch",
+  "anio": "",
+  "cat": "Naked",
+  "seg": [],
+  "top": 0,
+  "precio": 196990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-cb750-e-clutch-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/cb750-e-clutch",
+  "specs": {
+   "Motor": "4 Tiempos, bicilíndrica en paralelo, Unicam SOHC, 8 válvulas",
+   "Cilindrada": "755 cc",
+   "Potencia": "90.5 Hp / 9,500 rpm",
+   "Torque": "75.0 N.m / 7,250 rpm",
+   "Transmisión": "6 velocidades con Honda E-clutch",
+   "Enfriamiento": "Por líquido",
+   "Alimentación": "PGM-FI aceleración por cable",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "120 / 70ZR-17",
+   "Llanta trasera": "160 / 60ZR-17",
+   "Altura del asiento": "795",
+   "Distancia entre ejes": "1,420",
+   "Dimensiones": "2,090 / 780 / 1,085",
+   "Peso en orden de marcha": "192 kg (incluye equipo estandar y todos los fluidos requeridos)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/naked/cb750-e-clutch/cb750-e-clutch.png"
+  ]
+ },
+ {
+  "id": "honda-cb650r",
+  "marca": "Honda",
+  "n": "CB650R",
+  "anio": "",
+  "cat": "Naked",
+  "seg": [],
+  "top": 0,
+  "precio": 199990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-cb650r-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/cb650r",
+  "specs": {
+   "Motor": "4 Tiempos, 4 cilindros en línea, DOHC, 16 válvulas",
+   "Cilindrada": "649.0 cc",
+   "Potencia": "93.7 Hp @ 12,000 rpm",
+   "Torque": "63 N.m @ 9,500 rpm.",
+   "Transmisión": "6 velocidades, tipo retorno.",
+   "Enfriamiento": "Por líquido.",
+   "Alimentación": "PGM-FI",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "120/70 - ZR17 M/C (58W)",
+   "Llanta trasera": "180/55 - ZR17 M/C (73W)",
+   "Altura del asiento": "810",
+   "Distancia entre ejes": "1,450",
+   "Dimensiones": "2,120 / 780 / 1,075",
+   "Peso en orden de marcha": "205.0 kg (inc. Equipo estandar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/naked/cb650r/cb650r.png"
+  ]
+ },
+ {
+  "id": "honda-cb650r-e-clutch",
+  "marca": "Honda",
+  "n": "CB650R E-Clutch",
+  "anio": "",
+  "cat": "Naked",
+  "seg": [],
+  "top": 0,
+  "precio": 209990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-cb650r-e-clutch-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/cb650r-e-clutch",
+  "specs": {
+   "Motor": "4 Tiempos, 4 cilindros en línea, DOHC, 16 válvulas",
+   "Cilindrada": "649.0 cc",
+   "Potencia": "93.7 Hp @ 12,000 rpm",
+   "Torque": "63 N.m @ 9,500 rpm.",
+   "Transmisión": "6 velocidades con Honda E-clutch",
+   "Enfriamiento": "Por líquido.",
+   "Alimentación": "PGM-FI",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "120/70 - ZR17 M/C (58W)",
+   "Llanta trasera": "180/55 - ZR17 M/C (73W)",
+   "Altura del asiento": "810",
+   "Distancia entre ejes": "1,450",
+   "Dimensiones": "2,120 / 780 / 1,075",
+   "Peso en orden de marcha": "205.0 kg (inc. Equipo estandar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/naked/cb650r-e-clutch/cb650r-e-clutch.png"
+  ]
+ },
+ {
+  "id": "honda-xr-150l",
+  "marca": "Honda",
+  "n": "XR150L",
+  "anio": "",
+  "cat": "Doble propósito",
+  "seg": [],
+  "top": 0,
+  "precio": 41990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-xr-150l-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/xr-150l",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/doble-proposito/xr-150l/xr150lek.png"
+  ]
+ },
+ {
+  "id": "honda-xr-190l",
+  "marca": "Honda",
+  "n": "XR190L",
+  "anio": "",
+  "cat": "Doble propósito",
+  "seg": [],
+  "top": 0,
+  "precio": 58990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-xr-190l-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/xr-190l",
+  "specs": {
+   "Motor": "4 tiempos, monocilindrico, OHC, 2 válvulas",
+   "Cilindrada": "184.4 cc",
+   "Potencia": "15.6 Hp / 8,500 rpm",
+   "Torque": "15.7 N.m / 6,000 rpm",
+   "Transmisión": "5 Velocidades tipo retorno",
+   "Enfriamiento": "Por aire natural",
+   "Alimentación": "Inyección electrónica PGM-FI",
+   "Arranque": "Eléctrico / pedal de arranque",
+   "Llanta delantera": "90 / 90 - 19 M/C 52P (con cámara)",
+   "Llanta trasera": "110 / 90 - 17 M/C 60P (con cámara)",
+   "Altura del asiento": "835",
+   "Distancia entre ejes": "1,351",
+   "Dimensiones": "2,082 / 812 / 1,126",
+   "Peso en orden de marcha": "134.0 kg (inc. Equipo estandar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/doble-proposito/xr-190l/xr190l.png"
+  ]
+ },
+ {
+  "id": "honda-xr300l-tornado",
+  "marca": "Honda",
+  "n": "XR300L Tornado",
+  "anio": "",
+  "cat": "Doble propósito",
+  "seg": [],
+  "top": 0,
+  "precio": 134990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-xr300l-tornado-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/xr300l-tornado",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/doble-proposito/xr300l-tornado/xr300l.png"
+  ]
+ },
+ {
+  "id": "honda-navi",
+  "marca": "Honda",
+  "n": "Navi110",
+  "anio": "",
+  "cat": "Motoneta",
+  "seg": [],
+  "top": 0,
+  "precio": 28990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-navi-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/navi",
+  "specs": {
+   "Motor": "Horquillas telescópicas, 89 mm de carrera",
+   "Cilindrada": "109.19 cc",
+   "Potencia": "7.83 Hp / 7,000 rpm",
+   "Torque": "8.96 N.m / 5,500 rpm",
+   "Transmisión": "Tipo V-MATIC (por banda)",
+   "Enfriamiento": "Por aire forzado",
+   "Alimentación": "Carburador con válvula de pistón",
+   "Arranque": "Electrico / Pedal de arranque",
+   "Llanta delantera": "90 / 90 - 12 54J (sin cámara)",
+   "Llanta trasera": "90 / 100 - 10 53J (sin cámara)",
+   "Altura del asiento": "765",
+   "Distancia entre ejes": "1,286",
+   "Dimensiones": "1,805 / 748 / 1,039",
+   "Peso en orden de marcha": "101.0 kg (inc. Equipo estandar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/navi/navi/navi.png"
+  ]
+ },
+ {
+  "id": "honda-navi-stripe",
+  "marca": "Honda",
+  "n": "Navi Stripe Edición Especial",
+  "anio": "",
+  "cat": "Motoneta",
+  "seg": [],
+  "top": 0,
+  "precio": 30490,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-navi-stripe-1.webp"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/navi-stripe",
+  "specs": {
+   "Motor": "Horquillas telescópicas, 89 mm de carrera",
+   "Cilindrada": "109.19 cc",
+   "Potencia": "7.83 Hp / 7,000 rpm",
+   "Torque": "8.96 N.m / 5,500 rpm",
+   "Transmisión": "Tipo V-MATIC (por banda)",
+   "Enfriamiento": "Por aire forzado",
+   "Alimentación": "Carburador con válvula de pistón",
+   "Arranque": "Electrico / Pedal de arranque",
+   "Llanta delantera": "90 / 90 - 12 54J (sin cámara)",
+   "Llanta trasera": "90 / 100 - 10 53J (sin cámara)",
+   "Altura del asiento": "765",
+   "Distancia entre ejes": "1,286",
+   "Dimensiones": "1,805 / 748 / 1,039",
+   "Peso en orden de marcha": "101.0 kg (inc. Equipo estandar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/navi/navi-stripe/navi-stripe.webp"
+  ]
+ },
+ {
+  "id": "honda-monkey-125",
+  "marca": "Honda",
+  "n": "Monkey125",
+  "anio": "",
+  "cat": "Mini moto",
+  "seg": [],
+  "top": 0,
+  "precio": 89990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-monkey-125-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/monkey-125",
+  "specs": {
+   "Motor": "4 tiempos, monocilÍndrico, SOHC, 2 válvulas.",
+   "Cilindrada": "123.9 cc.",
+   "Potencia": "9.2 Hp / 6,750 rpm",
+   "Torque": "11,0 N.m / 5,500 rpm",
+   "Transmisión": "5 Velocidades tipo retorno.",
+   "Enfriamiento": "Por aire",
+   "Alimentación": "Sistema de Inyección Programada (PGM-FI)",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "120 / 80 - 12 M/C 65J",
+   "Llanta trasera": "130 / 80 - 12 M/C 69J.",
+   "Altura del asiento": "775",
+   "Distancia entre ejes": "1,145",
+   "Dimensiones": "1,710 / 755 / 1,030",
+   "Peso en orden de marcha": "104.0 kg (inc. Equipo estándar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/mini-moto/monkey-125/monkey125.png"
+  ]
+ },
+ {
+  "id": "honda-crf50f",
+  "marca": "Honda",
+  "n": "CRF50F",
+  "anio": "",
+  "cat": "Off Road",
+  "seg": [],
+  "top": 0,
+  "precio": 32990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-crf50f-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/crf50f",
+  "specs": {
+   "Motor": "4 tiempos, Monocilindrico, SOHC con 2 válvulas",
+   "Cilindrada": "49 cc",
+   "Transmisión": "3 Velocidades tipo retorno",
+   "Enfriamiento": "Por aire",
+   "Alimentación": "Carburador",
+   "Arranque": "CD",
+   "Llanta delantera": "Tambor",
+   "Llanta trasera": "Tambor",
+   "Altura del asiento": "548.64mm",
+   "Distancia entre ejes": "914.4mm",
+   "Peso en orden de marcha": "49.89kg (Incluye Equipo estándar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/offroad/crf50f/crf50f.png"
+  ]
+ },
+ {
+  "id": "honda-crf110f",
+  "marca": "Honda",
+  "n": "CRF110F",
+  "anio": "",
+  "cat": "Off Road",
+  "seg": [],
+  "top": 0,
+  "precio": 55490,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-crf110f-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/crf110f",
+  "specs": {
+   "Motor": "4 tiempos, Monocilindrico, SOHC con 2 válvulas",
+   "Cilindrada": "109 cc",
+   "Transmisión": "4 Velocidades tipo retorno",
+   "Enfriamiento": "Por aire",
+   "Alimentación": "Inyección de combustible",
+   "Arranque": "Completamente transistorizado",
+   "Llanta delantera": "Tambor",
+   "Llanta trasera": "Tambor",
+   "Altura del asiento": "657.86mm",
+   "Distancia entre ejes": "1064.2mm",
+   "Peso en orden de marcha": "77.11kg (Incluye Equipo estándar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/offroad/crf110f/crf110f.png"
+  ]
+ },
+ {
+  "id": "honda-crf125f",
+  "marca": "Honda",
+  "n": "CRF125F",
+  "anio": "",
+  "cat": "Off Road",
+  "seg": [],
+  "top": 0,
+  "precio": 70490,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-crf125f-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/crf125f",
+  "specs": {
+   "Motor": "4 tiempos, Monocilindrico, SOHC con 2 válvulas",
+   "Cilindrada": "124.9 cc",
+   "Transmisión": "4 Velocidades tipo retorno",
+   "Enfriamiento": "Por aire",
+   "Alimentación": "Inyección de combustible",
+   "Arranque": "Completamente transistorizado",
+   "Llanta delantera": "Hidráulico con disco de 220mm",
+   "Llanta trasera": "Tambor",
+   "Altura del asiento": "739.14mm",
+   "Distancia entre ejes": "1219.2mm",
+   "Peso en orden de marcha": "88kg (Incluye Equipo estándar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/offroad/crf125f/crf125f.png"
+  ]
+ },
+ {
+  "id": "honda-crf125fb-big-wheel",
+  "marca": "Honda",
+  "n": "CRF125Fb Big Wheel",
+  "anio": "",
+  "cat": "Off Road",
+  "seg": [],
+  "top": 0,
+  "precio": 72490,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-crf125fb-big-wheel-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/crf125fb-big-wheel",
+  "specs": {
+   "Motor": "4 tiempos, Monocilindrico, SOHC con 2 válvulas",
+   "Cilindrada": "124.9 cc",
+   "Transmisión": "4 Velocidades tipo retorno",
+   "Enfriamiento": "Por aire",
+   "Alimentación": "Inyección de combustible",
+   "Arranque": "Completamente transistorizado",
+   "Llanta delantera": "Hidráulico con disco de 220mm",
+   "Llanta trasera": "Tambor",
+   "Altura del asiento": "784.86mm",
+   "Distancia entre ejes": "1274.16mm",
+   "Peso en orden de marcha": "90.2kg (Incluye Equipo estándar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/offroad/crf125fb/crf125fb.png"
+  ]
+ },
+ {
+  "id": "honda-crf300f",
+  "marca": "Honda",
+  "n": "CRF300F",
+  "anio": "",
+  "cat": "Off Road",
+  "seg": [],
+  "top": 0,
+  "precio": 114990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-crf300f-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/crf300f",
+  "specs": {
+   "Motor": "OHC, monocilíndrico, de 4 tiempos",
+   "Cilindrada": "293.52 cc",
+   "Potencia": "24.5 Hp / 7,500 rpm",
+   "Torque": "22.3 N•m / 6,000 rpm",
+   "Transmisión": "6 Velocidades tipo retorno",
+   "Enfriamiento": "Por aire",
+   "Alimentación": "Inyección electrónica (PGM-FI)",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "80 / 100 - 21 (Con cámara)",
+   "Llanta trasera": "100 / 100 - 18 (Con cámara)",
+   "Altura del asiento": "888",
+   "Distancia entre ejes": "1,417",
+   "Dimensiones": "2,105 / 800 / 1,188",
+   "Peso en orden de marcha": "119 kg en vacío"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/offroad-cross/crf300f/crf300f.png"
+  ]
+ },
+ {
+  "id": "honda-crf250r",
+  "marca": "Honda",
+  "n": "CRF250R  ",
+  "anio": "",
+  "cat": "Off Road",
+  "seg": [],
+  "top": 0,
+  "precio": 198590,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-crf250r-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/crf250r",
+  "specs": {
+   "Motor": "4T, monocilíndrico, DOHC, 4 válvulas de titanio",
+   "Cilindrada": "249.4 cc",
+   "Transmisión": "5 Velocidades tipo retorno",
+   "Enfriamiento": "Por líquido",
+   "Alimentación": "PGM-FI",
+   "Arranque": "Eléctrico con batería de Litio",
+   "Llanta delantera": "80/100-21 51M con cámara",
+   "Llanta trasera": "100/90-19 57M con cámara",
+   "Tanque": "6.3 litros",
+   "Altura del asiento": "961",
+   "Distancia entre ejes": "1,477",
+   "Dimensiones": "2,177 / 827 / 1,265",
+   "Peso en orden de marcha": "103.0 kg (inc. Equipo estandar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/off-road/crf250r/crf250r.png"
+  ]
+ },
+ {
+  "id": "honda-crf250rx",
+  "marca": "Honda",
+  "n": "CRF250Rx  ",
+  "anio": "",
+  "cat": "Off Road",
+  "seg": [],
+  "top": 0,
+  "precio": 205990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-crf250rx-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/crf250rx",
+  "specs": {
+   "Motor": "4T, monocilíndrico, DOHC, 4 válvulas de titanio",
+   "Cilindrada": "249 cc",
+   "Transmisión": "5 Velocidades tipo retorno",
+   "Enfriamiento": "Por líquido",
+   "Alimentación": "PGM-FI",
+   "Arranque": "Eléctrico con batería de Litio",
+   "Llanta delantera": "90/90-21 54M con cámara",
+   "Llanta trasera": "110/100-18 64M con cámara",
+   "Altura del asiento": "964",
+   "Distancia entre ejes": "1,477",
+   "Dimensiones": "2,176 / 839 / 1,281",
+   "Peso en orden de marcha": "107.9 kg (inc. Equipo estandar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/off-road/crf250rx/crf250rx.png"
+  ]
+ },
+ {
+  "id": "honda-crf450r",
+  "marca": "Honda",
+  "n": "CRF450R",
+  "anio": "",
+  "cat": "Off Road",
+  "seg": [],
+  "top": 0,
+  "precio": 222990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-crf450r-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/crf450r",
+  "specs": {
+   "Motor": "Monocilindrico, SOHC, Sist. Unicam 4 válvulas de titanio",
+   "Cilindrada": "449.77 cc",
+   "Torque": "N/D",
+   "Transmisión": "5 velocidades, tipo retorno",
+   "Enfriamiento": "Por líquido",
+   "Alimentación": "PGM-FI con cuerpo de aceleración de 46 mm",
+   "Arranque": "Motor eléctrico con batería Li-Ion",
+   "Llanta delantera": "80 / 100 - 21 51 M (con cámara)",
+   "Llanta trasera": "120 / 80 - 19 63 M (con cámara)",
+   "Tanque": "6.3 litros",
+   "Altura del asiento": "965",
+   "Distancia entre ejes": "1,481",
+   "Dimensiones": "2,182 / 827 / 1,267",
+   "Peso en orden de marcha": "110.6 kg (inc. Equipo estandar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/off-road/crf450r/crf450r.png"
+  ]
+ },
+ {
+  "id": "honda-crf450rx",
+  "marca": "Honda",
+  "n": "CRF450Rx  ",
+  "anio": "",
+  "cat": "Off Road",
+  "seg": [],
+  "top": 0,
+  "precio": 230990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-crf450rx-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/crf450rx",
+  "specs": {
+   "Potencia": "N/D",
+   "Torque": "N/D",
+   "Transmisión": "5 velocidades tipo retorno",
+   "Enfriamiento": "Por líquido con doble radiador",
+   "Alimentación": "PGM-FI con cuerpo de aceleración de 46 mm",
+   "Arranque": "Eléctrico, soportado por batería de Litio",
+   "Llanta delantera": "90 / 90 - 21 54M (Dunlop) con cámara",
+   "Llanta trasera": "120 / 90 - 18 65M (Dunlop) con cámara",
+   "Tanque": "8 litros",
+   "Altura del asiento": "961",
+   "Distancia entre ejes": "1,477",
+   "Peso en orden de marcha": "114.0 kg (inc. Equipo estandar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/off-road/crf450rx/crf450rx.png"
+  ]
+ },
+ {
+  "id": "honda-crf450x",
+  "marca": "Honda",
+  "n": "CRF450X  ",
+  "anio": "",
+  "cat": "Off Road",
+  "seg": [],
+  "top": 0,
+  "precio": 238490,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-crf450x-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/crf450x",
+  "specs": {
+   "Torque": "N/D",
+   "Transmisión": "6 Velocidades tipo retorno",
+   "Enfriamiento": "Por líquido con doble radiador",
+   "Alimentación": "PGM-FI con cuerpo de aceleración de 46 mm",
+   "Arranque": "Eléctrico, soportado por batería de Litio",
+   "Llanta delantera": "80 / 100 - 21 51M (Dunlop MX52F) con cámara",
+   "Llanta trasera": "110 / 100 - 18 64M (Dunlop MX52) con cámara",
+   "Altura del asiento": "963",
+   "Distancia entre ejes": "1,491",
+   "Peso en orden de marcha": "125.0 kg (inc. Equipo estandar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/off-road/crf450x/crf450x.png"
+  ]
+ },
+ {
+  "id": "honda-wave-110",
+  "marca": "Honda",
+  "n": "Wave110",
+  "anio": "",
+  "cat": "Motoneta",
+  "seg": [],
+  "top": 0,
+  "precio": 34990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-wave-110-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/wave-110",
+  "specs": {
+   "Motor": "4 tiempos monocilíndrico, OHC, 2 válvulas",
+   "Cilindrada": "109.1 cc",
+   "Potencia": "7.6 Hp / 7,500 rpm",
+   "Torque": "8.28 N.m / 6,000 rpm",
+   "Transmisión": "4 velocidades, Tipo rotatorio",
+   "Enfriamiento": "Por aire natural",
+   "Alimentación": "Carburador mecánico de pistón",
+   "Arranque": "Eléctrico/Pedal de arranque",
+   "Llanta delantera": "70 / 90-17 M/C (38 P) con cámara",
+   "Llanta trasera": "80 / 90 - 17 M/C (50 P) con cámara",
+   "Altura del asiento": "765 mm",
+   "Distancia entre ejes": "1,227 mm",
+   "Dimensiones": "1,897/706/1,083",
+   "Peso en orden de marcha": "102 kg. (inc. Equipo estándar, todos los fluidos y tanque de combustible lleno"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/scooter-motoneta/wave-110/wave110.png"
+  ]
+ },
+ {
+  "id": "honda-dio-110",
+  "marca": "Honda",
+  "n": "Dio110",
+  "anio": "",
+  "cat": "Motoneta",
+  "seg": [],
+  "top": 0,
+  "precio": 33990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-dio-110-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/dio-110",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/scooter-motoneta/dio-110/dio110.png"
+  ]
+ },
+ {
+  "id": "honda-cruising-125",
+  "marca": "Honda",
+  "n": "Cruising125",
+  "anio": "",
+  "cat": "Motoneta",
+  "seg": [],
+  "top": 0,
+  "precio": 38990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-cruising-125-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/cruising-125",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/scooter-motoneta/cruising-125/cruising125.png"
+  ]
+ },
+ {
+  "id": "honda-dio-125",
+  "marca": "Honda",
+  "n": "Dio125",
+  "anio": "",
+  "cat": "Motoneta",
+  "seg": [],
+  "top": 0,
+  "precio": 42490,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-dio-125-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/dio-125",
+  "specs": {
+   "Motor": "Motor SI de 4 tiempos",
+   "Cilindrada": "123.92 cc",
+   "Potencia": "8.2 Hp / 6250 rpm.",
+   "Torque": "10.4 N.m / 5,000 rpm.",
+   "Transmisión": "Tipo V-MATIC (por banda)",
+   "Enfriamiento": "Por aire forzado.",
+   "Alimentación": "PGM-FI.",
+   "Arranque": "Arranque eléctrico.",
+   "Llanta delantera": "90 / 90 - 12 54J sin camara",
+   "Llanta trasera": "90 / 100 -10 53J sin camara",
+   "Altura del asiento": "708",
+   "Distancia entre ejes": "1,260",
+   "Dimensiones": "1,830 / 707 / 1,170",
+   "Peso": "104 Kg"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/scooter-motoneta/dio-125/dio125.png"
+  ]
+ },
+ {
+  "id": "honda-adv350",
+  "marca": "Honda",
+  "n": "ADV350",
+  "anio": "",
+  "cat": "Motoneta",
+  "seg": [],
+  "top": 0,
+  "precio": 132990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-adv350-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/adv350",
+  "specs": {
+   "Motor": "Monocilíndrico 4 tiempos, 4 válvulas, SOHC",
+   "Cilindrada": "330 cc",
+   "Potencia": "28.8 Hp / 7,500 rpm",
+   "Torque": "31.5 N.m / 5,250 rpm",
+   "Transmisión": "CVT transmisión continua variable",
+   "Enfriamiento": "Liquido",
+   "Alimentación": "Sistema de inyección programada de combustible (PGM-FI)",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "120/70 –R15",
+   "Llanta trasera": "140/70 -R14",
+   "Altura del asiento": "795",
+   "Distancia entre ejes": "1,520",
+   "Dimensiones": "2,200 x 895 x 1,295",
+   "Peso en orden de marcha": "186 kg"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/scooter-motoneta/adv350/adv350.png"
+  ]
+ },
+ {
+  "id": "honda-cgl-125-tool",
+  "marca": "Honda",
+  "n": "CGL125 Tool",
+  "anio": "",
+  "cat": "Trabajo",
+  "seg": [],
+  "top": 0,
+  "precio": 26490,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-cgl-125-tool-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/cgl-125-tool",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/trabajo/cgl-125-tool/cgl125-tool.png"
+  ]
+ },
+ {
+  "id": "honda-gl-150-cargo",
+  "marca": "Honda",
+  "n": "GL150 Cargo",
+  "anio": "",
+  "cat": "Trabajo",
+  "seg": [],
+  "top": 0,
+  "precio": 37490,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-gl-150-cargo-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/gl-150-cargo",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/trabajo/gl-150-cargo/gl150-cargo.png"
+  ]
+ },
+ {
+  "id": "honda-cbf150s",
+  "marca": "Honda",
+  "n": "CBf150S",
+  "anio": "",
+  "cat": "Trabajo",
+  "seg": [],
+  "top": 0,
+  "precio": 39490,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-cbf150s-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/cbf150s",
+  "specs": {
+   "Motor": "4 tiempos, OHC monocilíndrico, Core-2",
+   "Cilindrada": "149 cc",
+   "Potencia": "11.4 Hp / 8,000 rpm",
+   "Torque": "11.7 N.m / 5,500 rpm",
+   "Transmisión": "5 Velocidades",
+   "Enfriamiento": "Por aire",
+   "Alimentación": "Inyección programada de gasolina PGM-FI",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "80 / 100 - 18",
+   "Llanta trasera": "90 / 90 - 18",
+   "Altura del asiento": "757 mm",
+   "Distancia entre ejes": "1,311",
+   "Dimensiones": "2,036 / 755 / 1,078mm"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/trabajo/cbf150s/cbf150s.png"
+  ]
+ },
+ {
+  "id": "honda-nt1100a",
+  "marca": "Honda",
+  "n": "NT1100A",
+  "anio": "",
+  "cat": "Touring",
+  "seg": [],
+  "top": 0,
+  "precio": 275990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-nt1100a-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/nt1100a",
+  "specs": {
+   "Motor": "Biciliíndrico en paralelo, Unicam®, 4 tiempos, 8 válvulas",
+   "Cilindrada": "1084 cc",
+   "Potencia": "100.6 Hp / 7,500 rpm",
+   "Torque": "104.0 N.m / 6,250 rpm",
+   "Transmisión": "Manual 6 velocidades",
+   "Enfriamiento": "Enfriado por líquido",
+   "Alimentación": "PGM-FI",
+   "Arranque": "Eléctrico",
+   "Frenos": "Sistema ABS de 2 vías asistido por IMU (Inertial Measurement Unit ) con interruptor ABS trasero",
+   "Llanta delantera": "120 / 70 - R17 M/C 58W",
+   "Llanta trasera": "180 / 55 - R17 M/C 73W",
+   "Tanque": "20.4 litros",
+   "Distancia entre ejes": "1,535 mm",
+   "Dimensiones": "2,240 /  865 / 1,360 mm",
+   "Peso": "238.0 kg (inc.equipo estandar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/touring/nt1100a/nt1100a.png"
+  ]
+ },
+ {
+  "id": "honda-nt1100d",
+  "marca": "Honda",
+  "n": "NT1100D",
+  "anio": "",
+  "cat": "Touring",
+  "seg": [],
+  "top": 0,
+  "precio": 307990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-nt1100d-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/nt1100d",
+  "specs": {
+   "Motor": "Bicilíndrico en paralelo, Unicam®, 4 tiempos, 8 válvulas",
+   "Cilindrada": "1084 cc",
+   "Potencia": "100.6 Hp / 7,500 rpm",
+   "Torque": "112 N.m / 5,500rpm.",
+   "Transmisión": "6 velocidades Dual Clutch",
+   "Enfriamiento": "Enfriado por líquido",
+   "Alimentación": "PGM-FI",
+   "Arranque": "Eléctrico",
+   "Frenos": "Sistema ABS de 2 vías asistido por IMU (Inertial Measurement Unit) con interruptor ABS trasero",
+   "Llanta delantera": "120 / 70 - R17 M/C 58W",
+   "Llanta trasera": "180 / 55 - R17 M/C 73W",
+   "Tanque": "20.4 litros",
+   "Distancia entre ejes": "1,535 mm",
+   "Dimensiones": "2,240 /  865 / 1,360 mm",
+   "Peso": "248.0 kg (inc.equipo estandar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/touring/nt1100d/nt1100d.png"
+  ]
+ },
+ {
+  "id": "honda-nt1100de",
+  "marca": "Honda",
+  "n": "NT1100De",
+  "anio": "",
+  "cat": "Touring",
+  "seg": [],
+  "top": 0,
+  "precio": 308490,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-nt1100de-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/nt1100de",
+  "specs": {
+   "Motor": "Bicilíndrico en paralelo, Unicam®, 4 tiempos, 8 válvulas",
+   "Cilindrada": "1084 cc",
+   "Potencia": "100.6 Hp / 7,500 rpm",
+   "Torque": "112.0 N.m / 5,500 rpm",
+   "Transmisión": "6 velocidades",
+   "Enfriamiento": "Enfriado por líquido",
+   "Alimentación": "Eléctrico",
+   "Arranque": "Seco",
+   "Frenos": "Sistema ABS de 2 vías asistido por IMU(Inertial Measurement Unit ) con interruptor ABS trasero.",
+   "Llanta delantera": "120 / 70 - R17 M/C 58W",
+   "Llanta trasera": "180 / 55 - R17 M/C 73W",
+   "Tanque": "20.4 litros",
+   "Distancia entre ejes": "1,535 mm",
+   "Dimensiones": "2,240 /  860 / 1,340",
+   "Peso en orden de marcha": "249.0 kg (inc.equipo estandar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/touring/nt1100de/nt1100de.png"
+  ]
+ },
+ {
+  "id": "honda-gl1800-gold-wing",
+  "marca": "Honda",
+  "n": "GL1800 Gold Wing",
+  "anio": "",
+  "cat": "Touring",
+  "seg": [],
+  "top": 0,
+  "precio": 695490,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-gl1800-gold-wing-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/gl1800-gold-wing",
+  "specs": {
+   "Motor": "4T, 6 cilindros opuestos horizontalmente, SOHC, 24 Válvulas",
+   "Cilindrada": "1,833 cc",
+   "Potencia": "124.7 Hp / 5,500 rpm",
+   "Torque": "170.0 N.m / 4,500 rpm",
+   "Transmisión": "DCT de doble embrague con 7 velocidades más modo de marcha atrás",
+   "Frenos": "C-ABS (Honda Electronic Combined ABS) [Sist. De frenos combinados ABS controlados electronicamente]",
+   "Llanta delantera": "130 / 70 R18 M/C 63H",
+   "Llanta trasera": "200 / 55 R16M/C 77H",
+   "Distancia entre ejes": "1,695",
+   "Dimensiones": "2,615 / 905 / 1,430",
+   "Peso en orden de marcha": "384.0 kg (inc. Equipo estandar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/touring/gl1800-goldwing/gl1800-goldwing.png"
+  ]
+ },
+ {
+  "id": "honda-cbr1000rr-r",
+  "marca": "Honda",
+  "n": "CBR1000Rr-R Fireblade",
+  "anio": "",
+  "cat": "Deportiva",
+  "seg": [],
+  "top": 0,
+  "precio": 689990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-cbr1000rr-r-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/cbr1000rr-r",
+  "specs": {
+   "Motor": "4 tiempos, 4 cilindros en línea, DOHC, 16 válvulas",
+   "Cilindrada": "999 cc",
+   "Transmisión": "6 velocidades, tipo retorno con Qickshifter",
+   "Enfriamiento": "Por líquido",
+   "Alimentación": "PGM- DSFI (2 inyectores por cilindro)",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "120 / 70 ZR-17 M/C (58W)",
+   "Llanta trasera": "200 / 55 ZR-17 M/C (78W)",
+   "Altura del asiento": "830",
+   "Distancia entre ejes": "1,460",
+   "Peso en orden de marcha": "201.0 kg (inc. Equipo estandar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/supersport/cbr1000rr-r-fireblade/cbr1000rr-fireblade.png"
+  ]
+ },
+ {
+  "id": "honda-trx-250-tma",
+  "marca": "Honda",
+  "n": "TRX250Tma",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 146990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-trx-250-tma-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/trx-250-tma",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/atvs/trx-250-tma/trx250tma.png"
+  ]
+ },
+ {
+  "id": "honda-trx-250-x",
+  "marca": "Honda",
+  "n": "TRX250X",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 142990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-trx-250-x-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/trx-250-x",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/atvs/trx-250-x/trx250x.png"
+  ]
+ },
+ {
+  "id": "honda-trx420tm",
+  "marca": "Honda",
+  "n": "TRX420Tm",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 188990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-trx420tm-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/trx420tm",
+  "specs": {
+   "Motor": "Independiente con doble horquilla, 170 mm de carrera.",
+   "Cilindrada": "420.0 cc",
+   "Transmisión": "Semiautomática 5 velocidades, tipo retorno + Reversa.",
+   "Enfriamiento": "Por líquido.",
+   "Alimentación": "PGM-FI",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "AT 24 X 8 - 12",
+   "Llanta trasera": "AT 24 X 10 - 11",
+   "Altura del asiento": "856",
+   "Distancia entre ejes": "1,268",
+   "Dimensiones": "2,103 / 1,205 / 1,174",
+   "Peso en orden de marcha": "262.0 kg (inc. Equipo estándar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/atvs/trx-420-tm/trx420tm.png"
+  ]
+ },
+ {
+  "id": "honda-trx420tma",
+  "marca": "Honda",
+  "n": "TRX420Tma",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 193990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-trx420tma-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/trx420tma",
+  "specs": {
+   "Motor": "Independiente con doble horquilla, 170 mm de carrera.",
+   "Cilindrada": "420.0 cc",
+   "Transmisión": "Semiautomática 5 velocidades, tipo retorno + Reversa.",
+   "Enfriamiento": "Por líquido.",
+   "Alimentación": "PGM-FI",
+   "Arranque": "Eléctrico.",
+   "Llanta delantera": "AT 24 X 8 - 12",
+   "Llanta trasera": "AT 24 X 10 - 11",
+   "Altura del asiento": "856",
+   "Distancia entre ejes": "1,268",
+   "Dimensiones": "2,103 / 1,205 / 1,174",
+   "Peso en orden de marcha": "262.0 kg (inc. Equipo estándar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/atvs/trx-420-tma/trx420tma.png"
+  ]
+ },
+ {
+  "id": "honda-trx420fm",
+  "marca": "Honda",
+  "n": "TRX420Fm",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 215990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-trx420fm-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/trx420fm",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/atvs/trx-420-fm/trx420fm.png"
+  ]
+ },
+ {
+  "id": "honda-trx420fma",
+  "marca": "Honda",
+  "n": "TRX420Fma",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 215990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-trx420fma-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/trx420fma",
+  "specs": {
+   "Motor": "4 tiempos, monocilindrico, OHV, 2 válvulas.",
+   "Cilindrada": "420.0 cc",
+   "Transmisión": "Semiautomática de 5 velocidades, tipo retorno + Reversa, operado por pedal de cambios.",
+   "Enfriamiento": "Por líquido.",
+   "Alimentación": "PGM-FI.",
+   "Arranque": "Eléctrico & retráctil.",
+   "Llanta delantera": "AT 24 X 8 – 12.",
+   "Llanta trasera": "AT 24 X 10 – 11.",
+   "Altura del asiento": "856",
+   "Distancia entre ejes": "1,268",
+   "Dimensiones": "2,103 / 1,205 / 1,174",
+   "Peso en orden de marcha": "278.0 kg (inc. Equipo estándar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/atvs/trx-420-fma/trx420fma.png"
+  ]
+ },
+ {
+  "id": "honda-trx520fma",
+  "marca": "Honda",
+  "n": "TRX520Fma",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 221990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-trx520fma-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/trx520fma",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/atvs/trx-520-fma/trx520fma.png"
+  ]
+ },
+ {
+  "id": "honda-trx520fm",
+  "marca": "Honda",
+  "n": "TRX520Fm",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 226990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-trx520fm-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/trx520fm",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/atvs/trx-520-fa/trx520fa.png"
+  ]
+ },
+ {
+  "id": "honda-trx520fm2",
+  "marca": "Honda",
+  "n": "TRX520Fm2",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 229990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-trx520fm2-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/trx520fm2",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/atvs/trx-520-fm2/trx520fm2.png"
+  ]
+ },
+ {
+  "id": "honda-trx520fm6",
+  "marca": "Honda",
+  "n": "TRX520Fm6",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 239990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-trx520fm6-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/trx520fm6",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/atvs/trx-520-fm6/trx520fm6.png"
+  ]
+ },
+ {
+  "id": "honda-trx520fm6a",
+  "marca": "Honda",
+  "n": "TRX520Fm6A",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 261490,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-trx520fm6a-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/trx520fm6a",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/atvs/trx-520-fm6a/trx520fm6a.png"
+  ]
+ },
+ {
+  "id": "honda-trx520fa",
+  "marca": "Honda",
+  "n": "TRX520Fa",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 273990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-trx520fa-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/trx520fa",
+  "specs": {
+   "Motor": "4 tiempos, Monocilindrico, OHV, 2 válvulas.",
+   "Cilindrada": "518.0 cc",
+   "Transmisión": "Automática DCT.",
+   "Enfriamiento": "Por líquido.",
+   "Alimentación": "PGM-FI",
+   "Arranque": "Eléctrico.",
+   "Llanta delantera": "AT 25 X 8 – 12.",
+   "Llanta trasera": "AT 25 X 10 – 12.",
+   "Altura del asiento": "922",
+   "Distancia entre ejes": "1,294",
+   "Dimensiones": "2,185 / 1,205 / 1,237",
+   "Peso en orden de marcha": "331.0 kg (inc. Equipo estándar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/atvs/trx-520-fa/trx520fa.png"
+  ]
+ },
+ {
+  "id": "honda-trx520fa7",
+  "marca": "Honda",
+  "n": "TRX520Fa7",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 281490,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-trx520fa7-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/trx520fa7",
+  "specs": {
+   "Motor": "4 tiempos, Monocilindrico, OHV, 2 válvulas.",
+   "Cilindrada": "518.0 cc",
+   "Transmisión": "Automática DCT.",
+   "Enfriamiento": "Por líquido.",
+   "Alimentación": "PGM-FI",
+   "Arranque": "Eléctrico.",
+   "Llanta delantera": "AT 25 X 8 – 12.",
+   "Llanta trasera": "AT 25 X 10 – 12.",
+   "Altura del asiento": "922",
+   "Distancia entre ejes": "1,294",
+   "Dimensiones": "2,185 / 1,205 / 1,237",
+   "Peso en orden de marcha": "331.0 kg (inc. Equipo estándar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/atvs/trx-520-fa7/trx520fa7.png"
+  ]
+ },
+ {
+  "id": "honda-trx700",
+  "marca": "Honda",
+  "n": "TRX700Fa",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 364990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-trx700-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/trx700",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/atvs/trx-700-fa/trx700fa.png"
+  ]
+ },
+ {
+  "id": "honda-trx700fa-5",
+  "marca": "Honda",
+  "n": "TRX700Fa-5",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 365990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-trx700fa-5-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/trx700fa-5",
+  "specs": {
+   "Motor": "Monocilíndrico de cuatro tiempos, OHC de 4 válvulas",
+   "Cilindrada": "675.0 cc",
+   "Transmisión": "Automático con convertidor de par hidráulico; 3 velocidades + marcha atrás",
+   "Enfriamiento": "Por líquido",
+   "Alimentación": "Inyección electrónica de combustible programada (PGM-FI)",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "AT 26 X 8 – 12",
+   "Llanta trasera": "AT 26 X 10 – 12",
+   "Altura del asiento": "884",
+   "Distancia entre ejes": "1,285",
+   "Dimensiones": "2,198 / 1,206 / 1,206"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/atvs/trx-700-fa-5/trx700fa-5.png"
+  ]
+ },
+ {
+  "id": "honda-nx190",
+  "marca": "Honda",
+  "n": "NX190",
+  "anio": "",
+  "cat": "Crosstouring",
+  "seg": [],
+  "top": 0,
+  "precio": 61990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-nx190-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/nx190",
+  "specs": {
+   "Motor": "Monocilindrico, SOHC, 2 válvulas",
+   "Cilindrada": "184.4 cc",
+   "Potencia": "17.3 Hp / 8,500 rpm",
+   "Torque": "16.1 N.m / 6,000 rpm",
+   "Transmisión": "5 velocidades, tipo retorno",
+   "Enfriamiento": "Por aire natural",
+   "Alimentación": "PGM-FI",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "110 / 70 R-17 M/C (54 S) Sin cámara",
+   "Llanta trasera": "140 / 70 R-17 (66 S) Sin cámara",
+   "Altura del asiento": "810",
+   "Distancia entre ejes": "1,355",
+   "Peso en orden de marcha": "148.0 kg"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/crosstouring/nx190/nx190.png"
+  ]
+ },
+ {
+  "id": "honda-nx500",
+  "marca": "Honda",
+  "n": "NX500",
+  "anio": "",
+  "cat": "Crosstouring",
+  "seg": [],
+  "top": 0,
+  "precio": 139990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-nx500-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/nx500",
+  "specs": {
+   "Motor": "4 tiempos, bicilíndrico en paralelo, DOHC, 8 válvulas",
+   "Cilindrada": "471 cc",
+   "Potencia": "47 Hp / 8,500 rpm",
+   "Torque": "43 Nm / 6,500 rpm",
+   "Transmisión": "Manual de 6 velocidades.",
+   "Enfriamiento": "Por líquido",
+   "Alimentación": "Sistema de Inyección Programada (PGM-FI)",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "110/80R19M/C (59H)",
+   "Llanta trasera": "160/60R17M/C (69H)",
+   "Altura del asiento": "830",
+   "Distancia entre ejes": "1,445",
+   "Dimensiones": "2,210 / 846 / 1,330",
+   "Peso en orden de marcha": "196 kg"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/crosstouring/nx500a/nx500a.png"
+  ]
+ },
+ {
+  "id": "honda-nx500-e-clutch",
+  "marca": "Honda",
+  "n": "NX500 E-Clutch",
+  "anio": "",
+  "cat": "Crosstouring",
+  "seg": [],
+  "top": 0,
+  "precio": 144990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-nx500-e-clutch-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/nx500-e-clutch",
+  "specs": {
+   "Motor": "4 tiempos, bicilíndrico en paralelo, DOHC, 8 válvulas",
+   "Cilindrada": "471 cc",
+   "Potencia": "47 Hp / 8,500 rpm",
+   "Torque": "43 Nm / 6,500 rpm",
+   "Transmisión": "Manual de 6 velocidades con Honda E-Clutch",
+   "Enfriamiento": "Por líquido",
+   "Alimentación": "Sistema de Inyección Programada (PGM-FI)",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "110/80R19M/C (59H)",
+   "Llanta trasera": "160/60R17M/C (69H)",
+   "Altura del asiento": "830",
+   "Distancia entre ejes": "1,445",
+   "Dimensiones": "2,165 / 830 / 1,415",
+   "Peso en orden de marcha": "198 kg"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/crosstouring/nx500ac/nx500ac.png"
+  ]
+ },
+ {
+  "id": "honda-nc750xa",
+  "marca": "Honda",
+  "n": "NC750Xa",
+  "anio": "",
+  "cat": "Crosstouring",
+  "seg": [],
+  "top": 0,
+  "precio": 206990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-nc750xa-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/nc750xa",
+  "specs": {
+   "Motor": "4 Tiempos, 2 cilindros en línea, SOHC, 8 válvulas",
+   "Cilindrada": "745 cc",
+   "Potencia": "58.0 Hp / 6,750 rpm",
+   "Torque": "69.0 N.m / 4,750 rpm",
+   "Transmisión": "Manual 6 velocidades, tipo retorno",
+   "Enfriamiento": "Por líquido",
+   "Alimentación": "PGM-FI aceleración por cable",
+   "Arranque": "Eléctrico",
+   "Frenos": "Sistema de Frenos Antibloqueo -ABS- de doble vía",
+   "Llanta delantera": "120/70 ZR-17 (58W)",
+   "Llanta trasera": "160/60 ZR-17 (69W)",
+   "Altura del asiento": "802",
+   "Distancia entre ejes": "1,525",
+   "Peso": "214.0 kg (incluye equipo estándar y todos los fluidos requeridos)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/crosstouring/nc750xa/nc750xa.png"
+  ]
+ },
+ {
+  "id": "honda-nc750xd",
+  "marca": "Honda",
+  "n": "NC750Xd",
+  "anio": "",
+  "cat": "Crosstouring",
+  "seg": [],
+  "top": 0,
+  "precio": 227990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-nc750xd-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/nc750xd",
+  "specs": {
+   "Motor": "4 Tiempos, 2 cilindros en línea, SOHC, 8 válvulas",
+   "Cilindrada": "745 cc",
+   "Potencia": "58.0 Hp / 6,750 rpm",
+   "Torque": "69.0 N.m / 4,750 rpm",
+   "Transmisión": "6 velocidades, accionadas electrónicamente por interruptores en el manubrio",
+   "Enfriamiento": "Por líquido",
+   "Alimentación": "PGM-FI aceleración por cable",
+   "Arranque": "Eléctrico",
+   "Frenos": "Sistema de Frenos Antibloqueo -ABS- de doble vía",
+   "Llanta delantera": "120/70 ZR-17 (58W)",
+   "Llanta trasera": "160/60 ZR-17 (69W)",
+   "Altura del asiento": "802",
+   "Distancia entre ejes": "1,535",
+   "Peso": "224.0 kg (incluye equipo estándar y todos los fluidos requeridos)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/crosstouring/nc750xd/nc750xd.png"
+  ]
+ },
+ {
+  "id": "honda-cmx500a-rebel",
+  "marca": "Honda",
+  "n": "CMX500A Rebel",
+  "anio": "",
+  "cat": "Custom",
+  "seg": [],
+  "top": 0,
+  "precio": 171990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-cmx500a-rebel-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/cmx500a-rebel",
+  "specs": {
+   "Motor": "4T, 2 cilindros en línea, DOHC 4 válvulas por cilindro",
+   "Cilindrada": "471 cc",
+   "Torque": "43.2 N.m / 6,000 rpm",
+   "Transmisión": "6 velocidades tipo retorno con engranaje constante",
+   "Enfriamiento": "Por líquido",
+   "Alimentación": "PGM-FI",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "130 / 90 - 16 M/C 67H",
+   "Llanta trasera": "150 / 80 - 16 M/C 71H",
+   "Tanque": "11.2 litros",
+   "Distancia entre ejes": "1,490",
+   "Dimensiones": "2,205 / 820 / 1,090",
+   "Peso": "188.0 kg"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/custom/cmx500a-rebel/cmx500a-rebel.png"
+  ]
+ },
+ {
+  "id": "honda-cmx500a2-se-rebel",
+  "marca": "Honda",
+  "n": "CMX500A2 SE Rebel",
+  "anio": "",
+  "cat": "Custom",
+  "seg": [],
+  "top": 0,
+  "precio": 176990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-cmx500a2-se-rebel-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/cmx500a2-se-rebel",
+  "specs": {
+   "Motor": "4T, 2 cilindros en línea, DOHC 4 válvulas por cilindro",
+   "Cilindrada": "471 cc",
+   "Torque": "43.2 N.m / 6,000 rpm",
+   "Transmisión": "6 velocidades tipo retorno con engranaje constante",
+   "Enfriamiento": "Por líquido",
+   "Alimentación": "PGM-FI",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "130 / 90 - 16 M/C 67H",
+   "Llanta trasera": "150 / 80 - 16 M/C 71H",
+   "Tanque": "11.2 litros",
+   "Distancia entre ejes": "1,490",
+   "Dimensiones": "2,205 / 820 / 1,090",
+   "Peso": "188.0 kg"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/custom/cmx500a2-se-rebel/cmx500a2-se-rebel.png"
+  ]
+ },
+ {
+  "id": "honda-rebel-1100-manual",
+  "marca": "Honda",
+  "n": "Rebel 1100 Manual",
+  "anio": "",
+  "cat": "Custom",
+  "seg": [],
+  "top": 0,
+  "precio": 260590,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-rebel-1100-manual-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/rebel-1100-manual",
+  "specs": {
+   "Motor": "2 cilindros 22.5º en paralelo, SOHC, Unicam®, 4 válvulas y 2 bujías por cilindro",
+   "Cilindrada": "1084 cc",
+   "Torque": "98.0 N.m / 4,750 rpm",
+   "Transmisión": "6 velocidades tipo retorno",
+   "Enfriamiento": "Enfriado por líquido",
+   "Alimentación": "PGM-FI",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "130 / 70 B18 M/C 63H Bias-ply (sin cámara)",
+   "Llanta trasera": "180 / 65 B16 M/C 81H Bias-ply (sin cámara)",
+   "Tanque": "13.6 litros",
+   "Distancia entre ejes": "1,520",
+   "Dimensiones": "2,240 / 853 / 1,115",
+   "Peso en orden de marcha": "221 kg (incluye equipo estándar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/custom/rebel-1100-manual/rebel-1100-manual.png"
+  ]
+ },
+ {
+  "id": "honda-rebel-1100-d3",
+  "marca": "Honda",
+  "n": "Rebel 1100 D3",
+  "anio": "",
+  "cat": "Custom",
+  "seg": [],
+  "top": 0,
+  "precio": 251990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-rebel-1100-d3-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/rebel-1100-d3",
+  "specs": {
+   "Motor": "2 cilindros 22.5º en paralelo, SOHC, Unicam®, 4 válvulas por cilindro.",
+   "Cilindrada": "1083 cc",
+   "Torque": "98.0 N.m / 4,750 rpm",
+   "Transmisión": "6 velocidades con engranaje constante",
+   "Enfriamiento": "Enfriado por líquido",
+   "Alimentación": "PGM-FI",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "130 / 70 B18 M/C 63H",
+   "Llanta trasera": "180 / 65 B16 M/C 81H",
+   "Tanque": "13.6 litros",
+   "Distancia entre ejes": "1,520 mm",
+   "Dimensiones": "2,240 / 880 / 1,125",
+   "Peso en orden de marcha": "237 kg (inc.equipo estandar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/custom/rebel-1100-d3/rebel-1100-d3.png"
+  ]
+ },
+ {
+  "id": "honda-transalp",
+  "marca": "Honda",
+  "n": "Transalp",
+  "anio": "",
+  "cat": "Crossover",
+  "seg": [],
+  "top": 0,
+  "precio": 234990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-transalp-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/transalp",
+  "specs": {
+   "Motor": "4 Tiempos, bicilíndrica en paralelo, Unicam OHC, 8 válvulas",
+   "Cilindrada": "755 cc",
+   "Potencia": "90.5 Hp / 9,500 rpm",
+   "Torque": "75.0 N.m / 7,250 rpm",
+   "Transmisión": "Manual 6 velocidades, tipo retorno",
+   "Enfriamiento": "Por líquido",
+   "Alimentación": "PGM-FI aceleración por cable",
+   "Arranque": "Eléctrico",
+   "Llanta delantera": "90 / 90 – 21 M/C 54H",
+   "Llanta trasera": "150 / 70-R18 M/C 70H",
+   "Altura del asiento": "850",
+   "Distancia entre ejes": "1,560",
+   "Dimensiones": "2,325 / 838 / 1,455",
+   "Peso en orden de marcha": "210 kg (incluye equipo estándar y todos los fluidos requeridos)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/crossover/transalp-750/transalp.png"
+  ]
+ },
+ {
+  "id": "honda-transalp-e-clutch",
+  "marca": "Honda",
+  "n": "Transalp E-Clutch",
+  "anio": "",
+  "cat": "Crossover",
+  "seg": [],
+  "top": 0,
+  "precio": 244990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-transalp-e-clutch-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/transalp-e-clutch",
+  "specs": {
+   "Motor": "4 Tiempos, bicilíndrica en paralelo Unicam OHC, 8 válvulas.",
+   "Cilindrada": "755 cc",
+   "Potencia": "90.5 Hp / 9,500 rpm.",
+   "Torque": "75.0 N.m. / 7,250 rpm.",
+   "Transmisión": "E-CLUTCH (Embrague electronico Honda)",
+   "Enfriamiento": "Por líquido.",
+   "Alimentación": "PGM-Fi aceleración por cable.",
+   "Arranque": "Eléctrico.",
+   "Llanta delantera": "90 / 90 - 21 M/C 54 H",
+   "Llanta trasera": "150 / 70 - R18 M/C 70H",
+   "Altura del asiento": "850",
+   "Distancia entre ejes": "1,560",
+   "Dimensiones": "2,325 / 838 / 1,455",
+   "Peso en orden de marcha": "210 kg (incluye equipo estandar y todos los fluidos requeridos)."
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/crossover/transalp-e-clutch/transalp.png"
+  ]
+ },
+ {
+  "id": "honda-crf1100a",
+  "marca": "Honda",
+  "n": "CRF1100A Africa Twin",
+  "anio": "",
+  "cat": "Crossover",
+  "seg": [],
+  "top": 0,
+  "precio": 334490,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-crf1100a-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/crf1100a",
+  "specs": {
+   "Motor": "2 cilindros 22.5º en paralelo, SOHC, Unicam®, 4 válvulas y 2 bujías por cilindro",
+   "Cilindrada": "1084 cc",
+   "Potencia": "100.6 Hp / 7,500 rpm",
+   "Torque": "112NM / 5,500 RPM",
+   "Transmisión": "6 velocidades manual",
+   "Enfriamiento": "Enfriado por líquido",
+   "Alimentación": "PGM-FI",
+   "Arranque": "Eléctrico",
+   "Frenos": "Sistema ABS de 2 vías asistido por IMU (Inertial Measurement Unit) con interruptor para ABS trasero",
+   "Llanta delantera": "90/90 R21",
+   "Llanta trasera": "150/70 R18",
+   "Distancia entre ejes": "1,575 mm",
+   "Dimensiones": "2,305 / 960 / 1,475",
+   "Peso en orden de marcha": "231.0 kg (incluye: equipo estándar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/crossover/crf1100a/crf1100a.png"
+  ]
+ },
+ {
+  "id": "honda-crf1100d",
+  "marca": "Honda",
+  "n": "CRF1100D Africa Twin",
+  "anio": "",
+  "cat": "Crossover",
+  "seg": [],
+  "top": 0,
+  "precio": 354490,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-crf1100d-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/crf1100d",
+  "specs": {
+   "Motor": "2 cilindros 22.5º en paralelo, SOHC, Unicam®, 4 válvulas y 2 bujías por cilindro.",
+   "Cilindrada": "1084 cc",
+   "Potencia": "100.6 Hp / 7,500 rpm.",
+   "Torque": "112 Nm / 5,500 rpm.",
+   "Transmisión": "6 velocidades DCT (Dual Clutch Tranmission)",
+   "Enfriamiento": "Enfriado por líquido.",
+   "Alimentación": "PGM-FI",
+   "Arranque": "Eléctrico.",
+   "Frenos": "ABS de 2 vías asistido por IMU(Inertial Measurement Unit ) con interruptor para ABS trasero.",
+   "Llanta delantera": "90 / 90 R21",
+   "Llanta trasera": "150 / 70 R18",
+   "Distancia entre ejes": "1,570 mm",
+   "Dimensiones": "2,305 / 960 / 1,475",
+   "Peso en orden de marcha": "253.0 kg (inc.equipo estandar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/crossover/crf1100d/crf1100d.png"
+  ]
+ },
+ {
+  "id": "honda-crf1100a4",
+  "marca": "Honda",
+  "n": "CRF1100A4 Africa Twin ADVenture Sports",
+  "anio": "",
+  "cat": "Crossover",
+  "seg": [],
+  "top": 0,
+  "precio": 389990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-crf1100a4-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/crf1100a4",
+  "specs": {
+   "Motor": "2 cilindros 22.5º en paralelo, SOHC, Unicam®, 4 válvulas y 2 bujías por cilindro",
+   "Cilindrada": "1084 cc",
+   "Potencia": "100.6 Hp / 7,500 rpm",
+   "Torque": "112NM / 5,500 RPM",
+   "Transmisión": "6 Velocidades manual",
+   "Enfriamiento": "Enfriado por líquido",
+   "Alimentación": "PGM-FI",
+   "Arranque": "Eléctrico",
+   "Frenos": "Sistema ABS de 2 vías asistido por IMU (Inertial Measurement Unit) con interruptor para ABS trasero",
+   "Llanta delantera": "110/80 R19",
+   "Llanta trasera": "150/70 R18",
+   "Distancia entre ejes": "1,570mm",
+   "Dimensiones": "2,305 / 960 / 1,475",
+   "Peso en orden de marcha": "242.0 kg (incluye: equipo estándar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/crossover/crf1100a4-adventure/crf1100a4-adventure.png"
+  ]
+ },
+ {
+  "id": "honda-crf1100d4",
+  "marca": "Honda",
+  "n": "CRF1100D4 Africa Twin ADVenture Sports",
+  "anio": "",
+  "cat": "Crossover",
+  "seg": [],
+  "top": 0,
+  "precio": 409990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-crf1100d4-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/crf1100d4",
+  "specs": {
+   "Motor": "2 cilindros 22.5º en paralelo, SOHC, Unicam®, 4 válvulas y 2 bujías por cilindro",
+   "Cilindrada": "1084 cc",
+   "Potencia": "100.6 Hp / 7,500 rpm",
+   "Torque": "105.0 N.m / 6,250 rpm",
+   "Transmisión": "6 Velocidades DTC (Dual Clutch Tranmission)",
+   "Enfriamiento": "Enfriado por líquido",
+   "Alimentación": "PGM-FI",
+   "Arranque": "Eléctrico",
+   "Frenos": "Sistema ABS de 2 vías asistido por IMU (Inertial Measurement Unit) con interruptor para ABS trasero",
+   "Llanta delantera": "110/80 R19",
+   "Llanta trasera": "150/70 R18",
+   "Distancia entre ejes": "1,570mm",
+   "Dimensiones": "2,305 / 960 / 1,475",
+   "Peso en orden de marcha": "253.0 kg (incluye: equipo estándar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/crossover/crf1100d4-adventure/crf1100d-adventure.png"
+  ]
+ },
+ {
+  "id": "honda-pioneer-520",
+  "marca": "Honda",
+  "n": "Pioneer 520",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 364990,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-pioneer-520-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/pioneer-520",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/side-by-side/pioneer-520/pioneer-520.png"
+  ]
+ },
+ {
+  "id": "honda-talon-1000x",
+  "marca": "Honda",
+  "n": "Talon 1000X",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 650000,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-talon-1000x-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/talon-1000x",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/side-by-side/talon-1000x/talon-1000x.png"
+  ]
+ },
+ {
+  "id": "honda-talon-1000x-4",
+  "marca": "Honda",
+  "n": "Talon 1000X 4",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 660000,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-talon-1000x-4-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/talon-1000x-4",
+  "specs": {},
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/side-by-side/talon-1000x-4/talon-1000x-4.png"
+  ]
+ },
+ {
+  "id": "honda-talon-10004-xd",
+  "marca": "Honda",
+  "n": "Talon 10004 Xd",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 677000,
+  "antes": null,
+  "fotos": [
+   "img/modelos/honda-talon-10004-xd-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.honda.mx/motos/talon-10004-xd",
+  "specs": {
+   "Motor": "2 cilindros en paralelo montado longitudinalmente, SOHC, Unicam®, 4 válvulas por cilindro.",
+   "Cilindrada": "999 cc",
+   "Transmisión": "6 velocidades DCT con sub-transmisión alta/baja + Reversa.",
+   "Enfriamiento": "Enfriado por líquido.",
+   "Arranque": "Eléctrico. PGM-FI con cuerpo de acceleración de 46mm",
+   "Llanta delantera": "28X9.00R15 NHS",
+   "Llanta trasera": "28X11.00R15 NHS",
+   "Distancia entre ejes": "2,956 mm",
+   "Dimensiones": "3,873 / 1625 / 1997 mm",
+   "Peso": "815.0 kg (inc. Equipo estándar, todos los fluidos y tanque de combustible lleno)"
+  },
+  "ficha": "",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.honda.mx/web/img/motorcycles/models/side-by-side/talon-10004xd/talon-10004xd.png"
+  ]
  }
 ]
