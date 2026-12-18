@@ -322,6 +322,7 @@ section{padding:96px 0}
 .am .acc{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:6px;padding-top:6px}
 .stp{display:inline-flex;align-items:center;border:1px solid var(--g3);border-radius:30px;overflow:hidden}
 .stp button{width:32px;height:32px;border:0;background:#fff;font-size:18px;cursor:pointer}.stp button:hover{background:var(--g1)}
+.stp input{width:52px;height:32px;border:0;border-left:1px solid var(--g2);border-right:1px solid var(--g2);text-align:center;font:700 14px inherit;font-family:inherit;-moz-appearance:textfield}.stp input::-webkit-inner-spin-button{display:none}.stp input:focus{outline:none;background:#fff5f4}
 .stp span{min-width:28px;text-align:center;font-weight:700;font-size:14px}
 .am .add{height:32px;padding:0 12px;border-radius:30px;border:1px solid var(--g3);background:#fff;font:600 13px inherit;font-family:inherit;cursor:pointer}
 .am.on .add{background:var(--rojo);border-color:var(--rojo);color:#fff}
@@ -333,6 +334,20 @@ section{padding:96px 0}
 .opc button i{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--g4);display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:11px}
 .opc button.on{border-color:var(--negro);color:var(--negro);font-weight:600}.opc button.on i{background:var(--rojo);border-color:var(--rojo);color:#fff}
 .opc .lbl{font-size:12px;font-weight:700;color:var(--g5);text-transform:uppercase;letter-spacing:.08em;align-self:center;margin-right:4px;min-width:96px}
+.arma-envio{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;padding-top:20px;border-top:1px solid var(--g2)}
+.arma-envio h4{grid-column:1/-1;font-size:17px}.arma-envio .ancho{grid-column:1/-1}
+.arma-envio label{font-size:13px;font-weight:600;display:flex;flex-direction:column;gap:7px;color:var(--g7)}
+.arma-envio input{height:46px;padding:0 14px;border:1px solid var(--g3);border-radius:8px;font:inherit;font-size:15px}
+.arma-ok{text-align:center;padding:40px 20px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.arma-ok .bola{width:64px;height:64px;border-radius:50%;background:var(--rojo);color:#fff;display:flex;align-items:center;justify-content:center}.arma-ok .bola .ic{width:30px;height:30px}
+.arma-ok p{max-width:520px;color:var(--g7)}
+@media(max-width:640px){.arma-envio{grid-template-columns:1fr}}
+.cuadros{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:10px}
+.cuadro{position:relative;min-height:74px;padding:12px 34px 12px 12px;border-radius:12px;border:1px solid var(--g3);background:#fff;text-align:left;cursor:pointer;font-family:inherit;display:flex;flex-direction:column;justify-content:center;gap:3px;transition:.15s}
+.cuadro:hover{border-color:var(--g5)}
+.cuadro b{font-size:13.5px;font-weight:600;line-height:1.25;color:var(--g9)}.cuadro span{font-size:12px;color:var(--g5)}
+.cuadro i{position:absolute;top:10px;right:10px;width:20px;height:20px;border-radius:6px;border:1.5px solid var(--g4);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;color:#fff}
+.cuadro.on{border-color:var(--rojo);background:#fff5f4;box-shadow:0 0 0 3px rgba(255,10,0,.1)}.cuadro.on i{background:var(--rojo);border-color:var(--rojo)}
 .eqf .copiar{background:none;border:0;color:var(--g5);font:500 12.5px inherit;font-family:inherit;cursor:pointer;text-decoration:underline;padding:0}
 .res-t{width:100%;border-collapse:collapse;font-size:14px}.res-t td,.res-t th{padding:12px 8px;border-bottom:1px solid var(--g2);text-align:left;vertical-align:top}
 .res-t th{font-size:12px;color:var(--g5);text-transform:uppercase;letter-spacing:.08em}.res-t td.n{text-align:right;white-space:nowrap}
@@ -714,7 +729,7 @@ footer a:hover{color:#fff}
   <div class="wrap">
     <div class="cabeza">
       <div><span class="eyebrow">Precotización en línea</span><h2>Arma tu flotilla</h2>
-      <p>Escoge tus motos o cuatrimotos, decide cómo las quieres equipadas y descarga tu precotización. Nosotros te regresamos el precio de flotilla.</p></div>
+      <p>Escoge tus motos o cuatrimotos, marca cómo las quieres equipadas y te enviamos tu cotización por correo.</p></div>
     </div>
     <div class="arma-pasos" id="armaPasos"></div>
     <div class="arma-caja" id="armaCaja"></div>
@@ -1162,25 +1177,37 @@ function enviar(e){e.preventDefault();const f=new FormData(e.target);
  toast("Solicitud lista en tu correo. ¡Gracias!");}
 
 /* Arma tu flotilla: 1) unidades  2) equipo  3) precotización. Usa el mismo carrito del cotizador. */
-let paso=1,filtroA="doble",buscaA="",equipo={};
-const OPC_MOTO=[["maletas","Maletas laterales"],["topcase","Top case"],["defensas","Defensas"],["rotulado","Rotulado"]];
-const OPC_ATV=[["defensas","Defensas"],["caja","Caja trasera"],["malacate","Malacate"],["rotulado","Rotulado"]];
-const SENAL=[["","Sin señalización"],["policia","Policía · rojo/azul"],["bomberos","Bomberos · rojo"],["seguridad","Seguridad · ámbar"],["paramedicos","Paramédicos · rojo/blanco"]];
-const SENAL_TXT={policia:"torreta CO400 rojo/azul, sirena SCS1000 y códigos MPS31U (Federal Signal)",bomberos:"torreta CO400 roja, sirena SCS1000 y códigos MPS31U rojos (Federal Signal)",seguridad:"torreta, sirena y códigos en ámbar (Federal Signal)",paramedicos:"torreta, sirena y códigos en rojo/blanco (Federal Signal)"};
+let paso=1,filtroA="doble",buscaA="",equipo={},datosA={};
+/* Equipo en cuadritos. g = grupo: dentro de un grupo solo se puede escoger uno (ej. top case de aluminio O de plástico) */
+const EQ=[
+ {k:"cod-pol",t:"Códigos policía",d:"Rojo / azul",g:"cod"},
+ {k:"cod-bom",t:"Códigos bomberos",d:"Rojo",g:"cod"},
+ {k:"cod-seg",t:"Códigos seguridad",d:"Ámbar",g:"cod"},
+ {k:"cod-par",t:"Códigos paramédicos",d:"Rojo / blanco",g:"cod"},
+ {k:"torreta",t:"Torreta y sirena",d:"Federal Signal"},
+ {k:"top-al",t:"Top case de aluminio",g:"top",moto:1},
+ {k:"top-pl",t:"Top case de plástico",g:"top",moto:1},
+ {k:"mal-al",t:"Maletas laterales de aluminio",g:"mal",moto:1},
+ {k:"mal-pl",t:"Maletas laterales de plástico",g:"mal",moto:1},
+ {k:"caja",t:"Caja trasera",atv:1},
+ {k:"malacate",t:"Malacate",atv:1},
+ {k:"defensas",t:"Defensas"},
+ {k:"rotulacion",t:"Rotulación"},
+ {k:"pintura",t:"Pintura"},
+ {k:"extintor",t:"Extintor"}];
+const eqPara=m=>EQ.filter(x=>esATV(m)?!x.moto:!x.atv);
 const unidades=()=>Object.keys(carrito).filter(id=>M(id));
 const eqDe=id=>equipo[id]||(equipo[id]={});
-function textoEquipo(id){const m=M(id),e=eqDe(id),o=esATV(m)?OPC_ATV:OPC_MOTO;
- const con=o.filter(([k])=>e[k]).map(([,t])=>t),sin=o.filter(([k])=>!e[k]).map(([,t])=>t.toLowerCase());
- let t=con.length?"Con "+con.join(", ").toLowerCase():"Sin accesorios";if(con.length&&sin.length)t+="; sin "+sin.join(", ");
- return t+(e.senal?". Señalización: "+SENAL_TXT[e.senal]:"")}
+function textoEquipo(id){const e=eqDe(id),l=eqPara(M(id)).filter(x=>e[x.k]).map(x=>x.t+(x.d&&x.g==="cod"?" "+x.d.toLowerCase():""));
+ return l.length?l.join(", "):"Sin equipo adicional"}
 function irPaso(n){if(n>1&&!unidades().length){toast("Primero escoge al menos una unidad");n=1}paso=n;pintarArma();$("#arma").scrollIntoView({behavior:"smooth",block:"start"})}
+function ponerA(id,v){v=Math.max(0,Math.floor(+v||0));if(v)carrito[id]=v;else delete carrito[id];pintarCarrito()}
 function cantA(id,d){const v=(carrito[id]||0)+d;if(v<=0)delete carrito[id];else carrito[id]=v;pintarCarrito()}
-function toggleOpc(id,k){const e=eqDe(id);e[k]=!e[k];pintarArma()}
-function senal(id,v){eqDe(id).senal=v;pintarArma()}
+function toggleOpc(id,k){const e=eqDe(id),x=EQ.find(q=>q.k===k),v=!e[k];if(v&&x.g)EQ.filter(q=>q.g===x.g).forEach(q=>delete e[q.k]);e[k]=v;pintarArma()}
 function copiarEquipo(id){unidades().forEach(x=>{if(x!==id&&esATV(M(x))===esATV(M(id)))equipo[x]={...eqDe(id)}});pintarArma();toast("Equipo copiado a las demás unidades")}
 function pintarArma(){
  const u=unidades(),tot=u.reduce((a,k)=>a+carrito[k],0);
- $("#armaPasos").innerHTML=[["Escoge tus unidades"],["Escoge tu equipo"],["Tu precotización"]].map(([t],i)=>`<button type="button" class="${paso===i+1?"on":paso>i+1?"hecho":""}" onclick="irPaso(${i+1})"><b>${paso>i+1?"✓":i+1}</b>${t}</button>`).join("");
+ $("#armaPasos").innerHTML=[["Escoge tus unidades"],["Escoge tu equipo"],["Recibe tu cotización"]].map(([t],i)=>`<button type="button" class="${paso===i+1?"on":paso>i+1?"hecho":""}" onclick="irPaso(${i+1})"><b>${paso>i+1?"✓":i+1}</b>${t}</button>`).join("");
  let h="";
  if(paso===1){const cat=CATS.find(c=>c.id===filtroA);
   let l=MODELOS.filter(m=>filtroA==="todos"||cat.f(m)).filter(m=>!buscaA||(m.marca+" "+m.n).toLowerCase().includes(buscaA.toLowerCase()));
@@ -1188,30 +1215,39 @@ function pintarArma(){
   h=`<div class="arma-herr"><div class="chips">${[...CATS,{id:"todos",t:"Todos"}].map(c=>`<button type="button" class="chip ${filtroA===c.id?"on":""}" onclick="filtroA='${c.id}';pintarArma()">${c.t}</button>`).join("")}</div>
    <input type="search" placeholder="Buscar modelo…" value="${buscaA}" oninput="buscaA=this.value;pintarArma();const i=$('#arma input[type=search]');i.focus();i.setSelectionRange(i.value.length,i.value.length)"></div>
    <div class="arma-grid">${l.map(m=>{const n=carrito[m.id]||0,cc=spec(m,"Cilindrada");return `<div class="am ${n?"on":""}" onclick="if(!${n})cantA('${m.id}',1)"><img src="${fotoPrincipal(m)}" alt="" loading="lazy"><span class="mm">${m.marca}</span><h4>${m.n}</h4><span class="dt">${[cc,m.precio?peso(m.precio):"Precio: cotizar"].filter(Boolean).join(" · ")}</span>
-    <div class="acc" onclick="event.stopPropagation()">${n?`<div class="stp"><button type="button" onclick="cantA('${m.id}',-1)" aria-label="Menos">−</button><span>${n}</span><button type="button" onclick="cantA('${m.id}',1)" aria-label="Más">+</button></div><span class="dt">unidades</span>`:`<button type="button" class="add" onclick="cantA('${m.id}',1)">+ Agregar</button>`}</div></div>`}).join("")||`<p class="arma-vacio">No hay modelos con ese nombre.</p>`}</div>
+    <div class="acc" onclick="event.stopPropagation()">${n?`<div class="stp"><button type="button" onclick="cantA('${m.id}',-1)" aria-label="Menos">−</button><input type="number" min="0" inputmode="numeric" value="${n}" aria-label="Unidades" onclick="this.select()" onkeydown="if(event.key==='Enter'){event.preventDefault();this.blur()}" onchange="ponerA('${m.id}',this.value)"><button type="button" onclick="cantA('${m.id}',1)" aria-label="Más">+</button></div><span class="dt">unidades</span>`:`<button type="button" class="add" onclick="cantA('${m.id}',1)">+ Agregar</button>`}</div></div>`}).join("")||`<p class="arma-vacio">No hay modelos con ese nombre.</p>`}</div>
    <div class="arma-nav"><span class="dt" style="align-self:center">${tot?`${tot} unidad${tot>1?"es":""} seleccionada${tot>1?"s":""}`:"Toca un modelo para agregarlo"}</span><button type="button" class="btn btn-primario" onclick="irPaso(2)">Siguiente: escoge tu equipo ${ic("flecha","ic-mover")}</button></div>`}
- if(paso===2){h=u.map(id=>{const m=M(id),e=eqDe(id),o=esATV(m)?OPC_ATV:OPC_MOTO;return `<div class="eqf"><img src="${fotoPrincipal(m)}" alt=""><div>
+ if(paso===2){h=u.map(id=>{const m=M(id),e=eqDe(id);return `<div class="eqf"><img src="${fotoPrincipal(m)}" alt=""><div>
    <h4>${nombre(m)} <small>× ${carrito[id]}</small></h4>
-   <div class="opc"><span class="lbl">Accesorios</span>${o.map(([k,t])=>`<button type="button" class="${e[k]?"on":""}" onclick="toggleOpc('${id}','${k}')"><i>${e[k]?"✓":""}</i>${e[k]?"Con":"Sin"} ${t.toLowerCase()}</button>`).join("")}</div>
-   <div class="opc"><span class="lbl">Señalización</span>${SENAL.map(([k,t])=>`<button type="button" class="${(e.senal||"")===k?"on":""}" onclick="senal('${id}','${k}')"><i>${(e.senal||"")===k?"✓":""}</i>${t}</button>`).join("")}</div>
+   <div class="cuadros">${eqPara(m).map(x=>`<button type="button" class="cuadro ${e[x.k]?"on":""}" onclick="toggleOpc('${id}','${x.k}')" aria-pressed="${!!e[x.k]}"><i>${e[x.k]?"✓":""}</i><b>${x.t}</b>${x.d?`<span>${x.d}</span>`:""}</button>`).join("")}</div>
    ${u.length>1?`<button type="button" class="copiar" onclick="copiarEquipo('${id}')">Usar este mismo equipo en las demás ${esATV(m)?"cuatrimotos":"motos"}</button>`:""}</div></div>`}).join("")+
-  `<p class="dt" style="margin-top:14px;font-size:12.5px;color:var(--g5)">La señalización es equipo Federal Signal (torreta, sirena y códigos) con instalación en taller Ferbel.</p>
-   <div class="arma-nav"><button type="button" class="btn btn-borde" onclick="irPaso(1)">← Cambiar unidades</button><button type="button" class="btn btn-primario" onclick="irPaso(3)">Ver mi precotización ${ic("flecha","ic-mover")}</button></div>`}
+  `<p class="dt" style="margin-top:14px;font-size:12.5px;color:var(--g5)">Marca todo lo que quieras en cada unidad. Códigos, torreta y sirena son equipo Federal Signal con instalación en taller Ferbel.</p>
+   <div class="arma-nav"><button type="button" class="btn btn-borde" onclick="irPaso(1)">← Cambiar unidades</button><button type="button" class="btn btn-primario" onclick="irPaso(3)">Ver mi cotización ${ic("flecha","ic-mover")}</button></div>`}
  if(paso===3){const sub=u.reduce((a,id)=>a+(M(id).precio||0)*carrito[id],0),sinP=u.some(id=>!M(id).precio);
   h=`<table class="res-t"><tr><th>Unidad</th><th>Equipo</th><th style="text-align:right">Cant.</th><th style="text-align:right">Precio público c/u</th></tr>
    ${u.map(id=>{const m=M(id);return `<tr><td><b>${nombre(m)}</b></td><td><small>${textoEquipo(id)}</small></td><td class="n">${carrito[id]}</td><td class="n">${m.precio?peso(m.precio):"Cotizar"}</td></tr>`}).join("")}</table>
    <div class="res-tot"><div><span class="dt">Unidades a precio público${sinP?" (sin contar modelos a cotizar)":""}</span><br><b>${peso(sub)} MXN</b></div>
    <p>Precio de referencia, IVA incluido. Tu precio de flotilla baja por volumen; el equipo e instalación se cotizan aparte y te los mandamos en tu cotización formal.</p></div>
-   <div class="arma-nav"><button type="button" class="btn btn-borde" onclick="irPaso(2)">← Cambiar equipo</button><div style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" class="btn btn-borde" onclick="precotPDF()">${ic("bajar")} Descargar precotización</button><a class="btn btn-primario" href="#cotizar" onclick="setTimeout(()=>$('#form [name=empresa]').focus(),600)">Enviar a Ferbel ${ic("flecha","ic-mover")}</a></div></div>`}
+   <form class="arma-envio" onsubmit="enviarArma(event)">
+    <h4>¿A dónde te mandamos tu cotización?</h4>
+    <label>Nombre<input name="nombre" required value="${datosA.nombre||""}" placeholder="Nombre y apellido"></label>
+    <label>Empresa o dependencia<input name="empresa" required value="${datosA.empresa||""}" placeholder="Nombre de la empresa"></label>
+    <label>Correo<input name="correo" type="email" required value="${datosA.correo||""}" placeholder="compras@empresa.com"></label>
+    <label>Teléfono o WhatsApp<input name="tel" type="tel" required value="${datosA.tel||""}" placeholder="55 0000 0000"></label>
+    <div class="arma-nav ancho"><button type="button" class="btn btn-borde" onclick="irPaso(2)">← Cambiar equipo</button><button class="btn btn-primario" type="submit">Enviarme mi cotización ${ic("flecha","ic-mover")}</button></div>
+   </form>`}
+ if(paso===4)h=`<div class="arma-ok"><span class="bola">${ic("ok")}</span><h3>¡Listo, ${datosA.nombre.split(" ")[0]}!</h3>
+   <p>Te enviamos tu cotización de flotilla a <b>${datosA.correo}</b>. Un asesor de Ferbel te contacta para darte el precio de flotilla por volumen.</p>
+   <button type="button" class="btn btn-borde" onclick="carrito={};equipo={};paso=1;pintarCarrito()">Armar otra flotilla</button></div>`;
  $("#armaCaja").innerHTML=h}
-function precotPDF(){const u=unidades(),sub=u.reduce((a,id)=>a+(M(id).precio||0)*carrito[id],0),hoy=new Date().toLocaleDateString("es-MX",{day:"numeric",month:"long",year:"numeric"});
- const abs=x=>new URL(x,location.href).href;
- imprimir(`<section class="hoja"><header><img src="${abs("img/logo-ferbel.svg")}"><div><b>Precotización de flotilla</b><br>${hoy}</div></header>
-  <small>Arma tu flotilla</small><h1>Tu precotización</h1><p>Unidades y equipo que escogiste en ferbelpowersports.com. Es una referencia: tu asesor te manda el precio de flotilla por volumen y el costo del equipo.</p>
-  <table><tr><td style="width:auto;color:#111"><b>Unidad</b></td><td style="width:auto;color:#111"><b>Equipo</b></td><td style="width:50px;color:#111"><b>Cant.</b></td><td style="width:110px;color:#111"><b>Precio público</b></td></tr>
-  ${u.map(id=>{const m=M(id);return `<tr><td style="width:auto;color:#111"><img src="${abs(fotoPrincipal(m))}" style="height:34px;vertical-align:middle;margin-right:8px">${nombre(m)}</td><td style="width:auto">${textoEquipo(id)}</td><td>${carrito[id]}</td><td>${m.precio?peso(m.precio):"Cotizar"}</td></tr>`}).join("")}</table>
-  <p class="pr">Unidades a precio público: <b>${peso(sub)} MXN</b> (IVA incluido)</p>
-  <footer>Ferbel PowerSports · 55 8881 6493 · hola@ferbelpowersports.com · ferbelpowersports.com<br>Precotización informativa, no es una cotización formal. Precios sujetos a cambio sin previo aviso. Equipo e instalación sobre cotización.</footer></section>`,"Precotización Ferbel")}
+function enviarArma(ev){ev.preventDefault();const f=new FormData(ev.target);datosA=Object.fromEntries(f);
+ const u=unidades(),sub=u.reduce((a,id)=>a+(M(id).precio||0)*carrito[id],0);
+ const lineas=u.map(id=>`- ${carrito[id]} x ${nombre(M(id))} (${M(id).precio?peso(M(id).precio)+" c/u":"precio a cotizar"})\n    Equipo: ${textoEquipo(id)}`).join("\n");
+ const cuerpo=`Cotización de flotilla (Arma tu flotilla)\n\nNombre: ${datosA.nombre}\nEmpresa: ${datosA.empresa}\nCorreo: ${datosA.correo}\nTeléfono: ${datosA.tel}\n\nUnidades:\n${lineas}\n\nUnidades a precio público: ${peso(sub)} MXN (IVA incluido). Precio de flotilla por volumen y equipo sobre cotización.`;
+ // DEMO: en el sitio real esto va al formulario de WordPress / CRM, que manda la cotización al correo del cliente
+ // con copia a ventas. Aquí solo dejamos lista la solicitud y mostramos la confirmación.
+ window.__ultimaCotizacion=cuerpo;console.info(cuerpo);
+ paso=4;pintarArma();$("#arma").scrollIntoView({behavior:"smooth",block:"start"});toast("Cotización enviada a "+datosA.correo)}
 
 /* Utilidades */
 function abrir(id){$("#"+id).classList.add("on");document.body.style.overflow="hidden"}
