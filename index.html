@@ -1194,7 +1194,12 @@ const EQ=[
  {k:"defensas",t:"Defensas"},
  {k:"rotulacion",t:"Rotulación"},
  {k:"pintura",t:"Pintura"},
- {k:"extintor",t:"Extintor"}];
+ {k:"extintor",t:"Extintor"},
+ {k:"casco",t:"Casco",d:"Equipo del conductor"},
+ {k:"chamarra",t:"Chamarra",d:"Equipo del conductor"},
+ {k:"guantes",t:"Guantes",d:"Equipo del conductor"},
+ {k:"botas",t:"Botas",d:"Equipo del conductor"},
+ {k:"intercom",t:"Intercomunicador",d:"Equipo del conductor"}];
 const eqPara=m=>EQ.filter(x=>esATV(m)?!x.moto:!x.atv);
 const unidades=()=>Object.keys(carrito).filter(id=>M(id));
 const eqDe=id=>equipo[id]||(equipo[id]={});
