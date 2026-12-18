@@ -4165,5 +4165,880 @@
   "fotos_origen": [
    "https://www.honda.mx/web/img/motorcycles/models/side-by-side/talon-10004xd/talon-10004xd.png"
   ]
+ },
+ {
+  "id": "bmw-r1300gs",
+  "marca": "BMW",
+  "n": "R 1300 GS",
+  "anio": "",
+  "cat": "Doble propósito",
+  "seg": [],
+  "top": 0,
+  "precio": 426000,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/adventure/r1300gs/2026/productstage/nsc-r1300gs-P0NA5-multiimage-2560x1440.jpg.asset.1755587655135.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/adventure/r1300gs/2026/productstage/nsc-r1300gs-P0NA5-multiimage-2560x1440.jpg.asset.1755587655135.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "Bicilíndrico bóxer 4T, refrigerado por aire/líquido, BMW ShiftCam",
+   "Cilindrada": "1,300 cc",
+   "Potencia": "145 hp a 7,750 rpm",
+   "Torque": "149 Nm a 6,500 rpm",
+   "Velocidad máxima": "más de 200 km/h",
+   "Consumo": "4.8 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno delantero": "Doble disco 310 mm, pinza radial de 4 pistones",
+   "Freno trasero": "Disco 285 mm, pinza flotante de 2 pistones",
+   "ABS": "Full Integral ABS Pro",
+   "Tanque": "19 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-r1300gs-adventure",
+  "marca": "BMW",
+  "n": "R 1300 GS Adventure",
+  "anio": "",
+  "cat": "Doble propósito",
+  "seg": [],
+  "top": 0,
+  "precio": 567300,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/adventure/r1300gs-adventure/productstage/nsc-r1300gs-adventure-P0NA5-multiimage-2560x1440.jpg.asset.1732605012850.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/adventure/r1300gs-adventure/productstage/nsc-r1300gs-adventure-P0NA5-multiimage-2560x1440.jpg.asset.1732605012850.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "Bicilíndrico bóxer 4T, refrigerado por aire/líquido, BMW ShiftCam",
+   "Cilindrada": "1,300 cc",
+   "Potencia": "145 hp a 7,750 rpm",
+   "Torque": "149 Nm a 6,500 rpm",
+   "Velocidad máxima": "más de 200 km/h",
+   "Consumo": "4.9 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno delantero": "Doble disco 310 mm, pinza radial de 4 pistones",
+   "Freno trasero": "Disco 285 mm, pinza flotante de 2 pistones",
+   "ABS": "Full Integral ABS Pro",
+   "Tanque": "30 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-f900gs",
+  "marca": "BMW",
+  "n": "F 900 GS",
+  "anio": "",
+  "cat": "Doble propósito",
+  "seg": [],
+  "top": 0,
+  "precio": 332900,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/adventure/f900gs-2023/2026-2/productstage/nsc-f900gs-P0N4U-multiimage-2560x1440.jpg.asset.1761647398098.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/adventure/f900gs-2023/2026-2/productstage/nsc-f900gs-P0N4U-multiimage-2560x1440.jpg.asset.1761647398098.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "Bicilíndrico 4T, refrigerado por agua, 4 válvulas por cilindro",
+   "Cilindrada": "895 cc",
+   "Potencia": "105 hp a 8,500 rpm",
+   "Torque": "93 Nm a 6,750 rpm",
+   "Velocidad máxima": "más de 200 km/h",
+   "Consumo": "4.4 l/100 km",
+   "Freno delantero": "Doble disco flotante 305 mm",
+   "Freno trasero": "Disco 265 mm",
+   "ABS": "BMW Motorrad ABS",
+   "Tanque": "14.5 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-f900gs-adventure",
+  "marca": "BMW",
+  "n": "F 900 GS Adventure",
+  "anio": "",
+  "cat": "Doble propósito",
+  "seg": [],
+  "top": 0,
+  "precio": 396200,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/adventure/f900gs-adventure-2023/2026-2/productstage/nsc-f900gs-adventure-P0N4V-multiimage-2560x1440.jpg.asset.1761743820496.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/adventure/f900gs-adventure-2023/2026-2/productstage/nsc-f900gs-adventure-P0N4V-multiimage-2560x1440.jpg.asset.1761743820496.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "Bicilíndrico 4T, refrigerado por agua, 4 válvulas por cilindro",
+   "Cilindrada": "895 cc",
+   "Potencia": "105 hp a 8,500 rpm",
+   "Torque": "93 Nm a 6,750 rpm",
+   "Velocidad máxima": "más de 200 km/h",
+   "Consumo": "4.4 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno delantero": "Doble disco flotante 305 mm",
+   "Freno trasero": "Disco 265 mm",
+   "ABS": "BMW Motorrad ABS",
+   "Tanque": "23 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-f800gs",
+  "marca": "BMW",
+  "n": "F 800 GS",
+  "anio": "",
+  "cat": "Doble propósito",
+  "seg": [],
+  "top": 0,
+  "precio": 276300,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/adventure/f800gs-2023/productstage/nsc-f800gs-P0N2L-multiimage-2560x1440.jpg.asset.1732604996814.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/adventure/f800gs-2023/productstage/nsc-f800gs-P0N2L-multiimage-2560x1440.jpg.asset.1732604996814.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "Bicilíndrico 4T, refrigerado por agua, 4 válvulas por cilindro",
+   "Cilindrada": "895 cc",
+   "Potencia": "87 hp a 6,750 rpm",
+   "Torque": "91 Nm a 6,750 rpm",
+   "Velocidad máxima": "190 km/h",
+   "Consumo": "4.3 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno delantero": "Doble disco flotante 305 mm",
+   "Freno trasero": "Disco 265 mm",
+   "ABS": "BMW Motorrad ABS",
+   "Tanque": "15 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-r12gs",
+  "marca": "BMW",
+  "n": "R 12 G/S",
+  "anio": "",
+  "cat": "Doble propósito",
+  "seg": [],
+  "top": 0,
+  "precio": 354800,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/heritage/r12gs/productstage/nsc-r12gs-P0N4B-multiimage-2560x1440.jpg.asset.1749115148447.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/heritage/r12gs/productstage/nsc-r12gs-P0N4B-multiimage-2560x1440.jpg.asset.1749115148447.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "Bóxer bicilíndrico 4T, refrigerado por aire/aceite",
+   "Cilindrada": "1,170 cc",
+   "Potencia": "109 hp a 7,000 rpm",
+   "Torque": "115 Nm a 6,500 rpm",
+   "Velocidad máxima": "210 km/h",
+   "Consumo": "5.1 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno delantero": "Doble disco 310 mm, pinza Brembo",
+   "Freno trasero": "Disco 265 mm, pinza Brembo",
+   "ABS": "Integral ABS Pro",
+   "Tanque": "15.5 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-g310gs",
+  "marca": "BMW",
+  "n": "G 310 GS",
+  "anio": "",
+  "cat": "Doble propósito",
+  "seg": [],
+  "top": 0,
+  "precio": 141600,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/adventure/g310gs-2020/2023/product-stage/nsc-g310gs-P0NA5-multiimage-2560x1440.jpg.asset.1757578718428.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/adventure/g310gs-2020/2023/product-stage/nsc-g310gs-P0NA5-multiimage-2560x1440.jpg.asset.1757578718428.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "Monocilíndrico 4T, refrigerado por agua, 4 válvulas",
+   "Cilindrada": "313 cc",
+   "Potencia": "34 hp a 9,250 rpm",
+   "Torque": "28 Nm a 7,500 rpm",
+   "Velocidad máxima": "143 km/h",
+   "Consumo": "3.5 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno delantero": "Disco 300 mm, pinza radial de 4 pistones",
+   "Freno trasero": "Disco 240 mm",
+   "ABS": "BMW Motorrad ABS",
+   "Llanta delantera": "110/80 R19",
+   "Llanta trasera": "150/70 R17",
+   "Distancia entre ejes": "1,420 mm",
+   "Tanque": "11.5 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-m1000r",
+  "marca": "BMW",
+  "n": "M 1000 R",
+  "anio": "",
+  "cat": "Naked",
+  "seg": [],
+  "top": 0,
+  "precio": 512800,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/m/m1000r/2024/productstage/nsc-m1000r-P0N52-multiimage-1920x1200.jpg.asset.1732605074688.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/m/m1000r/2024/productstage/nsc-m1000r-P0N52-multiimage-1920x1200.jpg.asset.1732605074688.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "4 cilindros en línea 4T, BMW ShiftCam",
+   "Cilindrada": "999 cc",
+   "Potencia": "210 hp a 13,750 rpm",
+   "Torque": "113 Nm a 11,100 rpm",
+   "Velocidad máxima": "280 km/h",
+   "Consumo": "6.4 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno delantero": "Doble disco 300 mm",
+   "Freno trasero": "Disco 220 mm",
+   "ABS": "ABS Pro",
+   "Tanque": "16.5 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-s1000r",
+  "marca": "BMW",
+  "n": "S 1000 R",
+  "anio": "",
+  "cat": "Naked",
+  "seg": [],
+  "top": 0,
+  "precio": 372600,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/roadster/s1000r/2024/productstage/nsc-s1000r-P0N4N-multiimage-1920x1200.jpeg.asset.1732605085435.jpeg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/roadster/s1000r/2024/productstage/nsc-s1000r-P0N4N-multiimage-1920x1200.jpeg.asset.1732605085435.jpeg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "4 cilindros en línea 4T",
+   "Cilindrada": "999 cc",
+   "Potencia": "170 hp a 11,000 rpm",
+   "Torque": "114 Nm a 9,250 rpm",
+   "Velocidad máxima": "más de 200 km/h",
+   "Consumo": "6.2 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno delantero": "Doble disco 320 mm",
+   "Freno trasero": "Disco 220 mm",
+   "ABS": "Integral ABS",
+   "Tanque": "16.5 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-f900r",
+  "marca": "BMW",
+  "n": "F 900 R",
+  "anio": "",
+  "cat": "Naked",
+  "seg": [],
+  "top": 0,
+  "precio": 309900,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/roadster/f900r/2024/productstage/nsc-f900r-P0N4U-multiimage-2560x1440.jpg.asset.1784729489901.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/roadster/f900r/2024/productstage/nsc-f900r-P0N4U-multiimage-2560x1440.jpg.asset.1784729489901.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "Bicilíndrico 4T, refrigerado por agua",
+   "Cilindrada": "895 cc",
+   "Potencia": "105 hp a 8,500 rpm",
+   "Torque": "93 Nm a 6,750 rpm",
+   "Velocidad máxima": "más de 200 km/h",
+   "Consumo": "4.2 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno delantero": "Doble disco 320 mm, pinza radial de 4 pistones",
+   "Freno trasero": "Disco 265 mm",
+   "ABS": "ABS Pro",
+   "Tanque": "13 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-r12",
+  "marca": "BMW",
+  "n": "R 12",
+  "anio": "",
+  "cat": "Naked",
+  "seg": [],
+  "top": 0,
+  "precio": 317200,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/heritage/r12/productstage/nsc-r12-P0ND2-multiimage-2560x1440.jpg.asset.1732605050837.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/heritage/r12/productstage/nsc-r12-P0ND2-multiimage-2560x1440.jpg.asset.1732605050837.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "Bóxer bicilíndrico 4T, refrigerado por aire/aceite",
+   "Cilindrada": "1,170 cc",
+   "Potencia": "95 hp a 6,500 rpm",
+   "Torque": "110 Nm a 6,000 rpm",
+   "Velocidad máxima": "203 km/h",
+   "Consumo": "5.1 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno delantero": "Doble disco 310 mm",
+   "Freno trasero": "Disco 265 mm",
+   "ABS": "Integral ABS Pro",
+   "Tanque": "14 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-r12-ninet",
+  "marca": "BMW",
+  "n": "R 12 nineT",
+  "anio": "",
+  "cat": "Naked",
+  "seg": [],
+  "top": 0,
+  "precio": 387100,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/heritage/r12-ninet/2023/productstage/nsc-r12-ninet-P0ND2-multiimage-2560x1440.jpg.asset.1784720840114.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/heritage/r12-ninet/2023/productstage/nsc-r12-ninet-P0ND2-multiimage-2560x1440.jpg.asset.1784720840114.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "Bóxer bicilíndrico 4T, refrigerado por aire/aceite",
+   "Cilindrada": "1,170 cc",
+   "Potencia": "109 hp a 7,000 rpm",
+   "Torque": "115 Nm a 6,500 rpm",
+   "Velocidad máxima": "215 km/h",
+   "Consumo": "5.1 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno delantero": "Doble disco 310 mm",
+   "Freno trasero": "Disco 265 mm",
+   "ABS": "Integral ABS Pro",
+   "Tanque": "16 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-g310r",
+  "marca": "BMW",
+  "n": "G 310 R",
+  "anio": "",
+  "cat": "Naked",
+  "seg": [],
+  "top": 0,
+  "precio": 125700,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/roadster/g310r-2020/2023/productstage/nsc-g310r-P0N2L-multiimage-2560x1440.jpg.asset.1732605080282.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/roadster/g310r-2020/2023/productstage/nsc-g310r-P0N2L-multiimage-2560x1440.jpg.asset.1732605080282.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "Monocilíndrico 4T, refrigerado por agua, 4 válvulas",
+   "Cilindrada": "313 cc",
+   "Potencia": "34 hp a 9,250 rpm",
+   "Torque": "28 Nm a 7,500 rpm",
+   "Velocidad máxima": "143 km/h",
+   "Consumo": "3.5 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno delantero": "Disco 300 mm, pinza de 4 pistones",
+   "Freno trasero": "Disco 240 mm",
+   "ABS": "BMW Motorrad ABS",
+   "Distancia entre ejes": "1,380 mm",
+   "Tanque": "11 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-r18-classic",
+  "marca": "BMW",
+  "n": "R 18 Classic",
+  "anio": "",
+  "cat": "Custom",
+  "seg": [],
+  "top": 0,
+  "precio": 508700,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/heritage/r18_classic/nsc-master-R18CLASSIC-P0ND2_original_2560x1440.jpg.asset.1783340453445.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/heritage/r18_classic/nsc-master-R18CLASSIC-P0ND2_original_2560x1440.jpg.asset.1783340453445.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "Bóxer bicilíndrico 4T, refrigerado por aire/aceite",
+   "Cilindrada": "1,802 cc",
+   "Potencia": "91 hp a 4,750 rpm",
+   "Torque": "158 Nm a 3,000 rpm",
+   "Velocidad máxima": "más de 180 km/h",
+   "Consumo": "5.6 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno delantero": "Doble disco 300 mm",
+   "Freno trasero": "Disco 300 mm",
+   "ABS": "Integral ABS",
+   "Distancia entre ejes": "1,731 mm",
+   "Tanque": "16 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-r18-roctane",
+  "marca": "BMW",
+  "n": "R 18 Roctane",
+  "anio": "",
+  "cat": "Custom",
+  "seg": [],
+  "top": 0,
+  "precio": 515000,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/heritage/r18-roctane/productstage/nsc-r18-roctane-P0N3G-multiimage-2560x1440.jpg.asset.1732627404195.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/heritage/r18-roctane/productstage/nsc-r18-roctane-P0N3G-multiimage-2560x1440.jpg.asset.1732627404195.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "Bóxer bicilíndrico 4T, refrigerado por aire/aceite",
+   "Cilindrada": "1,802 cc",
+   "Potencia": "91 hp a 4,750 rpm",
+   "Torque": "158 Nm a 3,000 rpm",
+   "Velocidad máxima": "más de 180 km/h",
+   "Consumo": "5.6 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno delantero": "Doble disco 300 mm",
+   "Freno trasero": "Disco 300 mm",
+   "ABS": "Integral ABS",
+   "Tanque": "16 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-c400gt",
+  "marca": "BMW",
+  "n": "C 400 GT",
+  "anio": "",
+  "cat": "Motoneta",
+  "seg": [],
+  "top": 0,
+  "precio": 236900,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/urban_mobility/c400gt-2021/2024/productstage/nsc-c400gt-P0N2U-multiimage-1920x1200.jpg.asset.1732605109813.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/urban_mobility/c400gt-2021/2024/productstage/nsc-c400gt-P0N2U-multiimage-1920x1200.jpg.asset.1732605109813.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "Monocilíndrico 4T, refrigerado por agua",
+   "Cilindrada": "350 cc",
+   "Potencia": "34 hp a 7,500 rpm",
+   "Torque": "35 Nm a 5,750 rpm",
+   "Velocidad máxima": "129 km/h",
+   "Consumo": "3.6 l/100 km",
+   "Transmisión": "Automática CVT",
+   "Freno delantero": "Doble disco 265 mm",
+   "Freno trasero": "Disco 265 mm",
+   "ABS": "BMW Motorrad ABS",
+   "Tanque": "12.8 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-c400x",
+  "marca": "BMW",
+  "n": "C 400 X",
+  "anio": "",
+  "cat": "Motoneta",
+  "seg": [],
+  "top": 0,
+  "precio": 215000,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/urban_mobility/c400x-2021/2026-2/productstage/nsc-c400x-P0N52-multiimage-2560x1440.jpg.asset.1761315497908.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/urban_mobility/c400x-2021/2026-2/productstage/nsc-c400x-P0N52-multiimage-2560x1440.jpg.asset.1761315497908.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "Monocilíndrico 4T, refrigerado por agua",
+   "Cilindrada": "350 cc",
+   "Potencia": "34 hp a 7,500 rpm",
+   "Torque": "35 Nm a 5,750 rpm",
+   "Velocidad máxima": "129 km/h",
+   "Consumo": "3.6 l/100 km",
+   "Transmisión": "Automática CVT",
+   "Freno delantero": "Doble disco 265 mm",
+   "Freno trasero": "Disco 265 mm",
+   "ABS": "BMW Motorrad ABS",
+   "Tanque": "12.8 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-ce04",
+  "marca": "BMW",
+  "n": "CE 04",
+  "anio": "",
+  "cat": "Eléctrica",
+  "seg": [],
+  "top": 0,
+  "precio": 290000,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/urban_mobility/ce04/2023/productstage/nsc-ce04-P0N2T-multiimage-2560x1440.jpg.asset.1732605117538.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/urban_mobility/ce04/2023/productstage/nsc-ce04-P0N2T-multiimage-2560x1440.jpg.asset.1732605117538.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "Eléctrico síncrono de imán permanente",
+   "Potencia": "20 hp",
+   "Torque": "62 Nm",
+   "Velocidad máxima": "120 km/h",
+   "Transmisión": "1 velocidad",
+   "Freno delantero": "Doble disco 265 mm",
+   "Freno trasero": "Disco 265 mm",
+   "ABS": "BMW Motorrad ABS",
+   "Tipo": "Eléctrica"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-m1000rr",
+  "marca": "BMW",
+  "n": "M 1000 RR",
+  "anio": "",
+  "cat": "Deportiva",
+  "seg": [],
+  "top": 0,
+  "precio": 790600,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/m/m1000rr-2022/2024/productstage/nsc-m1000rr-P0N3S-multiimage-1920x1200.jpg.asset.1732605075760.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/m/m1000rr-2022/2024/productstage/nsc-m1000rr-P0N3S-multiimage-1920x1200.jpg.asset.1732605075760.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "4 cilindros en línea 4T, BMW ShiftCam",
+   "Cilindrada": "999 cc",
+   "Potencia": "218 hp a 14,500 rpm",
+   "Torque": "113 Nm a 11,100 rpm",
+   "Velocidad máxima": "314 km/h",
+   "Consumo": "6.5 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno delantero": "Doble disco M 320 mm",
+   "Freno trasero": "Disco M 220 mm",
+   "ABS": "Race ABS",
+   "Tanque": "16.5 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-s1000rr",
+  "marca": "BMW",
+  "n": "S 1000 RR",
+  "anio": "",
+  "cat": "Deportiva",
+  "seg": [],
+  "top": 0,
+  "precio": 448900,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/sport/s1000rr/2024/productstage/nsc-s1000rr-P0N3H-multiimage-2560x1440.jpg.asset.1732605093940.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/sport/s1000rr/2024/productstage/nsc-s1000rr-P0N3H-multiimage-2560x1440.jpg.asset.1732605093940.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "4 cilindros en línea 4T, BMW ShiftCam",
+   "Cilindrada": "999 cc",
+   "Potencia": "210 hp a 13,750 rpm",
+   "Torque": "113 Nm a 11,000 rpm",
+   "Velocidad máxima": "303 km/h",
+   "Consumo": "6.4 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno delantero": "Doble disco 320 mm",
+   "Freno trasero": "Disco 220 mm",
+   "ABS": "Race ABS",
+   "Tanque": "16.5 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-m1000xr",
+  "marca": "BMW",
+  "n": "M 1000 XR",
+  "anio": "",
+  "cat": "Touring",
+  "seg": [],
+  "top": 0,
+  "precio": 600000,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/m/m1000xr/2023/productstage/nsc-m1000xr-P0N3S-multiimage-2560x1440.jpg.asset.1732605076923.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/m/m1000xr/2023/productstage/nsc-m1000xr-P0N3S-multiimage-2560x1440.jpg.asset.1732605076923.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "4 cilindros en línea 4T",
+   "Cilindrada": "999 cc",
+   "Potencia": "201 hp a 12,750 rpm",
+   "Torque": "113 Nm a 11,000 rpm",
+   "Velocidad máxima": "más de 275 km/h",
+   "Consumo": "6.5 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno delantero": "Doble disco 320 mm",
+   "Freno trasero": "Disco 220 mm",
+   "ABS": "Integral ABS",
+   "Tanque": "20 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-s1000xr",
+  "marca": "BMW",
+  "n": "S 1000 XR",
+  "anio": "",
+  "cat": "Touring",
+  "seg": [],
+  "top": 0,
+  "precio": 500300,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/sport/s1000xr-2023/2026/productstage/nsc-s1000xr-P0N4V-multiimage-2560x1440.jpg.asset.1761723916306.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/sport/s1000xr-2023/2026/productstage/nsc-s1000xr-P0N4V-multiimage-2560x1440.jpg.asset.1761723916306.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "4 cilindros en línea 4T",
+   "Cilindrada": "999 cc",
+   "Potencia": "170 hp a 11,000 rpm",
+   "Torque": "114 Nm a 9,250 rpm",
+   "Velocidad máxima": "más de 250 km/h",
+   "Consumo": "6.2 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno delantero": "Doble disco 320 mm",
+   "Freno trasero": "Disco 265 mm",
+   "ABS": "Integral ABS",
+   "Tanque": "20 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-f900xr",
+  "marca": "BMW",
+  "n": "F 900 XR",
+  "anio": "",
+  "cat": "Touring",
+  "seg": [],
+  "top": 0,
+  "precio": 338100,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/sport/f900xr/2024/productstage/nsc-f900xr-P0NA5-multiimage-2560x1440.jpg.asset.1784722073318.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/sport/f900xr/2024/productstage/nsc-f900xr-P0NA5-multiimage-2560x1440.jpg.asset.1784722073318.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "Bicilíndrico 4T, refrigerado por agua",
+   "Cilindrada": "895 cc",
+   "Potencia": "105 hp a 8,500 rpm",
+   "Torque": "93 Nm a 6,750 rpm",
+   "Velocidad máxima": "más de 200 km/h",
+   "Consumo": "4.2 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno delantero": "Doble disco 320 mm",
+   "Freno trasero": "Disco 265 mm",
+   "ABS": "ABS Pro",
+   "Tanque": "15.5 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-k1600gtl",
+  "marca": "BMW",
+  "n": "K 1600 GTL",
+  "anio": "",
+  "cat": "Touring",
+  "seg": [],
+  "top": 0,
+  "precio": 704300,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/tour/k1600gtl-2021/productstage/nsc-k1600gtl-P0ND2-multiimage-2560x1440.jpg.asset.1783336274108.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/tour/k1600gtl-2021/productstage/nsc-k1600gtl-P0ND2-multiimage-2560x1440.jpg.asset.1783336274108.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "6 cilindros en línea 4T, refrigerado por agua/aceite",
+   "Cilindrada": "1,649 cc",
+   "Potencia": "118 kW a 6,750 rpm",
+   "Torque": "180 Nm a 5,250 rpm",
+   "Velocidad máxima": "más de 200 km/h",
+   "Consumo": "5.9 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno delantero": "Doble disco 320 mm",
+   "Freno trasero": "Disco 320 mm",
+   "ABS": "Integral ABS Pro",
+   "Tanque": "26.5 l"
+  },
+  "ficha": "",
+  "extra": true
+ },
+ {
+  "id": "bmw-r1300rt",
+  "marca": "BMW",
+  "n": "R 1300 RT",
+  "anio": "",
+  "cat": "Touring",
+  "seg": [],
+  "top": 0,
+  "precio": 584300,
+  "antes": null,
+  "fotos": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/tour/r1300rt/productstage/nsc-r1300rt-P0N2L-multiimage-2560x1440.jpg.asset.1754916228695.jpg"
+  ],
+  "fotos_origen": [
+   "https://www.bmw-motorrad.com.mx/content/dam/bmwmotorradnsc/common/multiimages/images/models/tour/r1300rt/productstage/nsc-r1300rt-P0N2L-multiimage-2560x1440.jpg.asset.1754916228695.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.bmw-motorrad.com.mx/es/models/modeloverview.html",
+  "specs": {
+   "Motor": "Bóxer bicilíndrico 4T, BMW ShiftCam",
+   "Cilindrada": "1,300 cc",
+   "Potencia": "145 hp a 7,750 rpm",
+   "Torque": "149 Nm a 6,500 rpm",
+   "Velocidad máxima": "más de 200 km/h",
+   "Consumo": "4.9 l/100 km",
+   "Transmisión": "6 velocidades",
+   "Freno trasero": "Disco 285 mm",
+   "ABS": "ABS Pro completamente integral"
+  },
+  "ficha": "",
+  "extra": true
  }
 ]

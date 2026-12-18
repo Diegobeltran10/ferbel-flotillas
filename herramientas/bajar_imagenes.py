@@ -27,8 +27,7 @@ for archivo in ["datos-modelos.json", "herramientas/extras.json"]:
                 locales.append(url); continue
             ext = (re.search(r"\.(jpg|jpeg|png|webp|avif)", url.lower()) or [None, "jpg"])[1]
             d = f"img/modelos/{m['id']}-{k}.{ext}"
-            if bajar(url, d):
-                locales.append(d)
+            locales.append(d if bajar(url, d) else url)  # si el sitio no deja bajarla, se queda la liga original
         m["fotos"] = locales
     import concurrent.futures
     with concurrent.futures.ThreadPoolExecutor(8) as ex:
