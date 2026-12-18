@@ -547,7 +547,7 @@ footer a:hover{color:#fff}
         <a href="https://ferbelpowersports.com/nosotros/">Nosotros</a>
         <a href="https://ferbelpowersports.com/blog/">Noticias y eventos</a>
       </nav>
-      <a class="btn btn-primario" href="#cotizar"><span class="txt-largo">Cotizar flotilla</span><span class="contador" id="contador">0</span></a>
+      <a class="btn btn-primario" href="#arma"><span class="txt-largo">Cotizar flotilla</span><span class="contador" id="contador">0</span></a>
     </div>
   </div>
 </header>
@@ -562,7 +562,7 @@ footer a:hover{color:#fff}
         <h1>Flotillas y vehículos especiales <em>listos para trabajar</em></h1>
         <p class="lead">Motos de trabajo, patrullas y cuatrimotos con equipamiento especial, precio por volumen, apoyo en licitaciones y postventa en nuestras 5 sucursales de CDMX y Edomex.</p>
         <div class="acciones">
-          <a class="btn btn-primario" href="#cotizar">Solicitar cotización <svg class="ic ic-mover"><use href="#i-flecha"/></svg></a>
+          <a class="btn btn-primario" href="#arma">Solicitar cotización <svg class="ic ic-mover"><use href="#i-flecha"/></svg></a>
           <a class="btn btn-claro" href="#descargas"><svg class="ic"><use href="#i-bajar"/></svg> Fichas técnicas</a>
           <a class="btn btn-vidrio" href="#proyectos">Ver proyectos</a>
         </div>
@@ -585,7 +585,6 @@ footer a:hover{color:#fff}
   <a href="#descargas">Fichas y descargas</a>
   <a href="#proyectos">Proyectos</a>
   <a href="#arma">Arma tu flotilla</a>
-  <a href="#cotizar">Cotizar</a>
 </nav></div>
 
 <div class="marcas"><div class="wrap">
@@ -620,7 +619,7 @@ footer a:hover{color:#fff}
     <div class="cabeza">
       <div><span class="eyebrow">Especiales</span><h2>Equipamiento, conversiones y servicios para flotilla</h2>
       <p>Entregamos las unidades listas para operar: equipadas, rotuladas y con la papelería en regla.</p></div>
-      <a class="btn btn-primario" href="#cotizar">Pedir un especial <svg class="ic ic-mover"><use href="#i-flecha"/></svg></a>
+      <a class="btn btn-primario" href="#arma">Pedir un especial <svg class="ic ic-mover"><use href="#i-flecha"/></svg></a>
     </div>
     <div class="servicios">
       <div class="serv"><svg class="ic"><use href="#i-tag"/></svg><h4>Venta por volumen</h4><p>Precio especial por número de unidades y factura a empresa o dependencia.</p></div>
@@ -776,39 +775,6 @@ footer a:hover{color:#fff}
 </section>
 
 <!-- ============ COTIZADOR ============ -->
-<section id="cotizar" class="oscuro">
-  <div class="wrap cotiz">
-    <div>
-      <span class="eyebrow">Cotizador de flotillas</span>
-      <h2>Arma tu cotización en 2 minutos</h2>
-      <ul class="ventajas">
-        <li><span class="ok"><svg class="ic"><use href="#i-ok"/></svg></span><div><b>Precio por volumen</b><span>Mientras más unidades, mejor precio por unidad.</span></div></li>
-        <li><span class="ok"><svg class="ic"><use href="#i-ok"/></svg></span><div><b>Factura</b><span>Facturación a nombre de tu empresa o dependencia.</span></div></li>
-        <li><span class="ok"><svg class="ic"><use href="#i-ok"/></svg></span><div><b>Licitaciones</b><span>Te apoyamos con fichas, cartas de garantía y anexos técnicos.</span></div></li>
-        <li><span class="ok"><svg class="ic"><use href="#i-ok"/></svg></span><div><b>Compra o arrendamiento</b><span>Elige la opción que mejor le queda a tu operación.</span></div></li>
-      </ul>
-      <div class="contacto-dir">
-        <a href="tel:5588816493"><svg class="ic"><use href="#i-tel"/></svg> 55 8881 6493</a>
-        <a href="mailto:hola@ferbelpowersports.com"><svg class="ic"><use href="#i-mail"/></svg> hola@ferbelpowersports.com</a>
-        <a href="https://ferbelpowersports.com/sucursales/" target="_blank"><svg class="ic"><use href="#i-pin"/></svg> Roma Norte · Satélite · Aeropuerto · Coapa · Patriotismo</a>
-      </div>
-    </div>
-    <form class="form" id="form" onsubmit="enviar(event)">
-      <h3>Solicitud de cotización</h3>
-      <div class="ancho carrito"><div class="tit"><span>Modelos seleccionados</span><span id="totalU"></span></div><div id="carrito"></div></div>
-      <label>Empresa o dependencia<input name="empresa" required placeholder="Nombre de la empresa"></label>
-      <label><span>RFC <span style="font-weight:400;color:var(--g4)">(opcional)</span></span><input name="rfc" placeholder="RFC"></label>
-      <label>Nombre de contacto<input name="nombre" required placeholder="Nombre y apellido"></label>
-      <label>Teléfono o WhatsApp<input name="tel" required type="tel" placeholder="55 0000 0000"></label>
-      <label>Correo<input name="correo" required type="email" placeholder="compras@empresa.com"></label>
-      <label>Giro<select name="giro" id="giroSel"></select></label>
-      <label>Forma de compra<select name="forma"><option>Contado</option><option>Arrendamiento</option><option>Licitación pública</option></select></label>
-      <label>¿Para cuándo las necesitas?<input name="fecha" type="month"></label>
-      <label class="ancho">Equipamiento o comentarios<textarea name="comentarios" id="coment" rows="3" placeholder="Ej. 20 motos con caja de reparto y rotulado, entrega en marzo"></textarea></label>
-      <button class="btn btn-primario btn-bloque ancho" type="submit">Enviar solicitud <svg class="ic ic-mover"><use href="#i-flecha"/></svg></button>
-    </form>
-  </div>
-</section>
 
 <!-- ============ FAQ ============ -->
 <section id="faq">
@@ -820,7 +786,7 @@ footer a:hover{color:#fff}
 
 <div class="wrap"><div class="cta">
   <div><h2>¿Tienes una licitación o un proyecto de flotilla?</h2><p>Mándanos las bases o tu requerimiento y te respondemos con propuesta y fichas técnicas.</p></div>
-  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-primario" href="#cotizar">Cotizar ahora <svg class="ic ic-mover"><use href="#i-flecha"/></svg></a><a class="btn btn-vidrio" href="tel:5588816493"><svg class="ic"><use href="#i-tel"/></svg> Llamar</a></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-primario" href="#arma">Cotizar ahora <svg class="ic ic-mover"><use href="#i-flecha"/></svg></a><a class="btn btn-vidrio" href="tel:5588816493"><svg class="ic"><use href="#i-tel"/></svg> Llamar</a></div>
 </div></div>
 
 <footer>
@@ -1144,7 +1110,7 @@ function pintarDocs(){
 }
 function marcar(id,on){on?sel.add(id):sel.delete(id);$("#selCuenta").textContent=sel.size?`${sel.size} ficha${sel.size>1?"s":""} seleccionada${sel.size>1?"s":""}`:"Selecciona fichas para bajarlas juntas"}
 function bajarSeleccion(){if(!sel.size){toast("Selecciona al menos una ficha");return}const ms=[...sel].map(M);imprimir(ms.map(hojaFicha).join(""),"Fichas técnicas Ferbel");toast("Fichas listas: elige “Guardar como PDF”")}
-function pedirDoc(n){$("#coment").value=(($("#coment").value?$("#coment").value+"\n":""))+"Solicito: "+n;location.hash="cotizar";toast("Lo agregamos a tu solicitud")}
+function pedirDoc(n){location.href=`mailto:hola@ferbelpowersports.com?subject=${encodeURIComponent("Solicitud de documento - "+n)}&body=${encodeURIComponent("Hola, me interesa recibir: "+n)}`}
 $("#buscaDoc").addEventListener("input",pintarDocs);
 const EQP=[
  {k:"Motopatrullas",foto:"fotos/proyectos/vstrom650-1.jpg",h:"Equipamiento de motopatrullas",
@@ -1202,10 +1168,10 @@ $("#faqs").innerHTML=FAQS.map(([q,a])=>`<details><summary>${q}${ic("mas")}</summ
 
 /* Cotizador */
 let carrito={};
-$("#giroSel").innerHTML=SEGMENTOS.map(s=>`<option>${s.t}</option>`).join("")+"<option>Otro</option>";
+if($("#giroSel"))$("#giroSel").innerHTML=SEGMENTOS.map(s=>`<option>${s.t}</option>`).join("")+"<option>Otro</option>";
 function agregar(id){carrito[id]=(carrito[id]||0)+1;pintarCarrito();toast(`Agregado a tu cotización: ${nombre(item(id))}`)}
 function pintarCarrito(){const ids=Object.keys(carrito),tot=ids.reduce((a,k)=>a+carrito[k],0);if(typeof pintarArma==="function")pintarArma();
- $("#contador").textContent=tot;$("#totalU").textContent=tot?`${tot} unidad${tot>1?"es":""}`:"";
+ $("#contador").textContent=tot;if(!$("#carrito"))return;$("#totalU").textContent=tot?`${tot} unidad${tot>1?"es":""}`:"";
  $("#carrito").innerHTML=ids.length?ids.map(id=>{const m=item(id);return `<div class="item"><img src="${fotoItem(m)}" alt=""><span>${nombre(m)}</span>
    <input type="number" min="1" value="${carrito[id]}" onchange="carrito['${id}']=Math.max(1,+this.value||1);pintarCarrito()" aria-label="Unidades"><button type="button" onclick="delete carrito['${id}'];pintarCarrito()" aria-label="Quitar">${ic("x")}</button></div>`}).join("")
   :`<p class="vacio">Agrega modelos desde el catálogo con “Agregar a cotización”, o descríbenos lo que necesitas abajo.</p>`}
