@@ -1853,6 +1853,99 @@
   ]
  },
  {
+  "id": "v-strom-800-de",
+  "marca": "Suzuki",
+  "n": "Suzuki V-STROM 800 DE",
+  "anio": "2026",
+  "cat": "Doble propósito",
+  "seg": [
+   "seguridad",
+   "gobierno",
+   "rescate"
+  ],
+  "top": 0,
+  "precio": "254999.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/v-strom-800-de-1.webp"
+  ],
+  "desc": "Ficha técnica Suzuki V-Strom 800 DE: doble propósito de 776 cc y 83 CV con quickshifter y modos A, B y C. Cotiza en Ferbel; preaprobación de crédito en 3 min.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/v-strom-800-de/",
+  "specs": {
+   "Motor": "4 tiempos, 2 cilindros, refrigerado por líquido, DOHC",
+   "Cilindrada": "776 cc",
+   "Alimentación": "EFI",
+   "Diámetro x Carrera": "84 mm x 70 mm",
+   "Potencia": "83 CV",
+   "Arranque": "Eléctrico",
+   "Capacidad de combustible": "20 L",
+   "Transmisión": "6 velocidades",
+   "Suspensión delantera": "Telescópica invertida, muelle helicoidal, amortiguado por aceite",
+   "Suspensión trasera": "Tipo enlace, muelle helicoidal, amortiguado por aceite",
+   "Freno delantero": "Disco doble",
+   "Freno trasero": "Disco sencillo",
+   "Neumático delantero": "90/90-21 con cámara",
+   "Neumático trasero": "150/70-17",
+   "Longitud total": "2345 mm",
+   "Ancho total": "975 mm",
+   "Altura total": "1310 mm",
+   "Altura del asiento": "855 mm",
+   "Distancia entre ejes": "1570 mm",
+   "Distancia mínima al suelo": "220 mm",
+   "Peso total con líquidos": "230 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/08/v-strom-800.webp"
+  ]
+ },
+ {
+  "id": "gsx-8s",
+  "marca": "Suzuki",
+  "n": "Suzuki GSX-8S",
+  "anio": "2025",
+  "cat": "Naked",
+  "seg": [
+   "seguridad",
+   "gobierno"
+  ],
+  "top": 0,
+  "precio": "199999.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/gsx-8s-1.webp"
+  ],
+  "desc": "Ficha técnica Suzuki GSX-8S: naked de 776 cc y 82 CV con quickshifter, control de tracción y ABS. Cotiza en Ferbel con preaprobación de crédito en 3 minutos.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/gsx-8s/",
+  "specs": {
+   "Motor": "4 tiempos, 2 cilindros, refrigerado por líquido, DOHC",
+   "Cilindrada": "776 cc",
+   "Alimentación": "EFI",
+   "Diámetro x Carrera": "84 mm x 70 mm",
+   "Potencia": "82 CV",
+   "Arranque": "Eléctrico",
+   "Capacidad de combustible": "14 L",
+   "Transmisión": "6 velocidades",
+   "Suspensión delantera": "Telescópica invertida, muelle helicoidal, amortiguado por aceite",
+   "Suspensión trasera": "Tipo enlace, muelle helicoidal, amortiguado por aceite",
+   "Freno delantero": "Disco doble",
+   "Freno trasero": "Disco sencillo",
+   "Neumático delantero": "120/70ZR17M/C",
+   "Neumático trasero": "180/55ZR17M/C sin cámara",
+   "Longitud total": "2115 mm",
+   "Ancho total": "775 mm",
+   "Altura total": "1105 mm",
+   "Altura del asiento": "810 mm",
+   "Distancia entre ejes": "1465 mm",
+   "Distancia mínima al suelo": "145 mm",
+   "Peso total con líquidos": "202 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/08/gsx-8s.webp"
+  ]
+ },
+ {
   "id": "800mt-x",
   "marca": "CFMOTO",
   "n": "CFMOTO 800MT-X",
