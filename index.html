@@ -833,7 +833,7 @@ if($("#segs"))$("#segs").innerHTML=SEGMENTOS.map(s=>{const n=MODELOS.filter(m=>m
   <div class="txt"><h3>${s.t} ${ic("flecha")}</h3><p>${s.d}</p></div></div>`}).join("");
 
 /* Catálogo */
-let filtro="todos";
+let filtro="doble";  // al abrir, el catálogo muestra Doble propósito
 function filtrar(id){filtro=id;pintarChips();pintarModelos()}
 /* Categorías del catálogo (una moto puede estar en varias) */
 const ccNum=m=>parseFloat((spec(m,"Cilindrada")||"").replace(",",""))||0;
@@ -843,15 +843,15 @@ const CAT_FIJA={"790-duke":"c650","790-adventure":"c650","890-adventure-r":"c650
 function catMotor(m){if(esATV(m))return "";if(CAT_FIJA[m.id])return CAT_FIJA[m.id];const c=ccNum(m);
  return !c?"":c<=200?"c125":c<=250?"c250":c<=500?"c450":c<=750?"c650":"c1000"}
 const CATS=[
+ {id:"doble",t:"Doble propósito",f:m=>m.cat==="Doble propósito"||["kawasaki-versys-x-300-abs","kawasaki-kle500-abs"].includes(m.id)},
+ {id:"atv",t:"Cuatrimotos",f:esATV},
+ {id:"rep",t:"Reparto",f:m=>m.seg.includes("reparto")},
  {id:"c125",t:"Motor 125/200 cc",cc:1,f:m=>catMotor(m)==="c125"},
  {id:"c250",t:"Motor 250 cc",cc:1,f:m=>catMotor(m)==="c250"},
  {id:"c450",t:"Motor 450/300 cc",cc:1,f:m=>catMotor(m)==="c450"},
  {id:"c650",t:"Motor 650 cc",cc:1,f:m=>catMotor(m)==="c650"},
- {id:"c1000",t:"Motor 1000 cc",cc:1,f:m=>catMotor(m)==="c1000"},
- {id:"doble",t:"Doble propósito",f:m=>m.cat==="Doble propósito"||["kawasaki-versys-x-300-abs","kawasaki-kle500-abs"].includes(m.id)},
- {id:"atv",t:"Cuatrimotos",f:esATV},
- {id:"rep",t:"Reparto",f:m=>m.seg.includes("reparto")}];
-function pintarChips(){$("#chips").innerHTML=[{id:"todos",t:"Todos"},...CATS,...(SEGMENTOS.some(s=>s.id===filtro)?SEGMENTOS.filter(s=>s.id===filtro):[])].map(s=>`<button class="chip ${filtro===s.id?"on":""}" onclick="filtrar('${s.id}')">${s.t}<small style="opacity:.6;margin-left:6px">${MODELOS.filter(s.f||(m=>s.id==="todos"||m.seg.includes(s.id))).length}</small></button>`).join("")}
+ {id:"c1000",t:"Motor 1000 cc",cc:1,f:m=>catMotor(m)==="c1000"}];
+function pintarChips(){$("#chips").innerHTML=[...CATS,{id:"todos",t:"Todos"},...(SEGMENTOS.some(s=>s.id===filtro)?SEGMENTOS.filter(s=>s.id===filtro):[])].map(s=>`<button class="chip ${filtro===s.id?"on":""}" onclick="filtrar('${s.id}')">${s.t}<small style="opacity:.6;margin-left:6px">${MODELOS.filter(s.f||(m=>s.id==="todos"||m.seg.includes(s.id))).length}</small></button>`).join("")}
 $("#orden").onchange=pintarModelos;
 function pintarModelos(){
   const cat=CATS.find(c=>c.id===filtro);
