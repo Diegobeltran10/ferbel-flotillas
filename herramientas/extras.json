@@ -388,5 +388,1289 @@
   "fotos_origen": [
    "fotos/proyectos/vstrom650-2.jpg"
   ]
+ },
+ {
+  "id": "brp-can-am-maverick-sport-max-dps-1000r",
+  "marca": "Can-Am",
+  "n": "Maverick Sport MAX DPS 1000R",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 484900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-maverick-sport-max-dps-1000r-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-ssv-maverick-sport-oem.html",
+  "specs": {
+   "Motor": "Motor bicilíndrico en V Rotax de 976 cc, 100 hp, enfriado por líquido",
+   "Cilindrada": "976 cc",
+   "Potencia": "100 hp",
+   "Tipo": "UTV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2025/fichas_tecnicas/maverick-sport/ORV-SSV-MY25-SPEC-MAVSPORT-MAX-DPS-SPNA-HR.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2025/modelos/maverick-sport/ORV-SSV-MY25-Can-Am-Maverick-Sport-Max-DPS-1000R-Triple-Black-0009JSD00-34FR-INTL_copy.png"
+  ]
+ },
+ {
+  "id": "brp-can-am-maverick-x3-ds-turbo",
+  "marca": "Can-Am",
+  "n": "Maverick X3 DS TURBO",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 489900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-maverick-x3-ds-turbo-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-ssv-maverick-x3-oem.html",
+  "specs": {
+   "Motor": "Motor tricilíndrico Rotax ACE (Eficiencia de Combustión Avanzada) de 900 cc, 200 hp, turboalimentado, enfriado por líquido, con enfriador intermedio integrado y con filtro de aire de alto desempeño",
+   "Cilindrada": "900 cc",
+   "Potencia": "200 hp",
+   "Tipo": "UTV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_X3/ORV_SSV_MY27_SPEC_MAVX3-DS-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_X3/Maverick-X3-DS-TURBO.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-maverick-x3-rs-turbo-rr",
+  "marca": "Can-Am",
+  "n": "Maverick X3 RS TURBO RR",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 599900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-maverick-x3-rs-turbo-rr-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-ssv-maverick-x3-oem.html",
+  "specs": {
+   "Motor": "Motor tricilíndrico Rotax ACE de 900 cc, 200 hp, turboalimentado, enfriado por líquido",
+   "Cilindrada": "900 cc",
+   "Potencia": "200 hp",
+   "Tipo": "UTV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_X3/ORV_SSV_MY27_SPEC_MAVX3-RS-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_X3/Maverick-X3-X-rs-TURBO-RR-with-Infotainment-SAS.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-maverick-x3-x-rc-72-turbo-rr",
+  "marca": "Can-Am",
+  "n": "Maverick X3 X rc 72 TURBO RR",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 784900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-maverick-x3-x-rc-72-turbo-rr-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-ssv-maverick-x3-oem.html",
+  "specs": {
+   "Motor": "Motor tricilíndrico Rotax ACE (Eficiencia de Combustión Avanzada) de 900 cc, 200 hp, turboalimentado, enfriado por líquido, con enfriador intermedio integrado y con filtro de aire de alto desempeño",
+   "Cilindrada": "900 cc",
+   "Potencia": "200 hp",
+   "Tipo": "UTV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_X3/ORV_SSV_MY27_SPEC_MAVX3-Xrc-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_X3/Maverick-X3-X-rc-72-TURBO-RR.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-maverick-x3-max-ds-turbo",
+  "marca": "Can-Am",
+  "n": "Maverick X3 MAX DS TURBO",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 569900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-maverick-x3-max-ds-turbo-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-ssv-maverick-x3-oem.html",
+  "specs": {
+   "Motor": "Motor tricilíndrico Rotax ACE (Eficiencia de Combustión Avanzada) de 900 cc, 135 hp, turboalimentado, enfriado por líquido y con filtro de aire de alto desempeño",
+   "Cilindrada": "900 cc",
+   "Potencia": "135 hp",
+   "Tipo": "UTV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_X3/ORV_SSV_MY27_SPEC_MAVX3-MAX-DS-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_X3/Maverick-X3-MAX-DS-TURBO.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-maverick-x3-max-x-ds",
+  "marca": "Can-Am",
+  "n": "Maverick X3 MAX X DS",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 739900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-maverick-x3-max-x-ds-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-ssv-maverick-x3-oem.html",
+  "specs": {
+   "Motor": "Motor tricilíndrico Rotax ACE (Eficiencia de Combustión Avanzada) de 900 cc, 200 hp, turboalimentado, enfriado por líquido, con enfriador intermedio integrado y con filtro de aire de alto desempeño",
+   "Cilindrada": "900 cc",
+   "Potencia": "200 hp",
+   "Tipo": "UTV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_X3/ORV_SSV_MY27_SPEC_MAVX3-DS-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://can-am.brp.com/content/dam/global/en/can-am-off-road/my27/studio/int/ssv/ORV-MY27-SSV-MAV-X3-MAX-Xds-TURBO-RR-TRIPLE-BLACK-0007VVA00-STUDIO-661x480-SHADOW-34F-INT.png"
+  ]
+ },
+ {
+  "id": "brp-can-am-maverick-x3-max-x-rc-72-turbo-rr",
+  "marca": "Can-Am",
+  "n": "Maverick X3 MAX X rc 72 TURBO RR",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 849900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-maverick-x3-max-x-rc-72-turbo-rr-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-ssv-maverick-x3-oem.html",
+  "specs": {
+   "Motor": "Motor tricilíndrico Rotax ACE (Eficiencia de Combustión Avanzada) de 900 cc, 200 hp, turboalimentado, enfriado por líquido, con enfriador intermedio integrado y con filtro de aire de alto desempeño",
+   "Cilindrada": "900 cc",
+   "Potencia": "200 hp",
+   "Tipo": "UTV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_X3/ORV_SSV_MY27_SPEC_MAVX3-MAX-Xrc-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_X3/Maverick-X3-MAX-X-rc-72-TURBO-RR.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-maverick-x3-max-rs-turbo",
+  "marca": "Can-Am",
+  "n": "Maverick X3 MAX RS Turbo",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 589900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-maverick-x3-max-rs-turbo-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-ssv-maverick-x3-oem.html",
+  "specs": {
+   "Motor": "Motor tricilíndrico RotaxACE (Eficiencia de Combustión Avanzada) de 900 cc, 135 hp, turboalimentado, enfriado por líquido con filtro de aire de alto desempeño",
+   "Cilindrada": "900 cc",
+   "Potencia": "135 hp",
+   "Tipo": "UTV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_X3/ORV_SSV_MY27_SPEC_MAVX3-MAX-RS-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_X3/Maverick-X3-MAX-X-rs-TURBO-RR-with-Infotainment-SAS.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-outlander-max-x-mr-1000-r",
+  "marca": "Can-Am",
+  "n": "Outlander MAX X MR 1000 R",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 400900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-outlander-max-x-mr-1000-r-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-atv-outlander-oem.html",
+  "specs": {
+   "Motor": "Motor Rotax 101 hp/69 lb-pie, bicilíndrico en V de 1001 cc, con sistema DOHC, enfriado por líquido y admisión de aire al motor ubicada de forma optimizada",
+   "Cilindrada": "1001 cc",
+   "Potencia": "101 hp",
+   "Tipo": "ATV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/OUTLANDER_1000-1000R/ORV-ATV-MY27-SPEC-OUT-MAX-Xmr-1000R-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/OUTLANDER_1000-1000R/Outlander-X-mr-1000R.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-outlander-max-backcountry-1000-r",
+  "marca": "Can-Am",
+  "n": "Outlander MAX BACKCOUNTRY 1000 R",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 419900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-outlander-max-backcountry-1000-r-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-atv-outlander-oem.html",
+  "specs": {
+   "Motor": "Motor Rotax bicilíndrico en V de 999 cc, 101 hp y 69 lb-pie, con sistema DOHC y enfriado por líquido",
+   "Cilindrada": "999 cc",
+   "Potencia": "101 hp",
+   "Tipo": "ATV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/OUTLANDER_1000-1000R/ORV-ATV-MY27-SPEC-OUT-MAX-Backcountry-1000R-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/OUTLANDER_1000-1000R/Outlander-MAX-XT-P-1000R.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-outlander-max-limited-1000-r",
+  "marca": "Can-Am",
+  "n": "Outlander MAX LIMITED 1000 R",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 473900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-outlander-max-limited-1000-r-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-atv-outlander-oem.html",
+  "specs": {
+   "Motor": "Motor Rotax bicilíndrico en V de 1001 cc, 101 hp y 69 lb-pie, con sistema DOHC y enfriado por líquido",
+   "Cilindrada": "1001 cc",
+   "Potencia": "101 hp",
+   "Tipo": "ATV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/OUTLANDER_1000-1000R/ORV-ATV-MY27-SPEC-OUT-MAX-Limited-1000R-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/OUTLANDER_1000-1000R/Outlander-MAX-Limited-1000R.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-renegade-x-mr-1000r",
+  "marca": "Can-Am",
+  "n": "Renegade X MR 1000R",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 407900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-renegade-x-mr-1000r-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-atv-renegade-oem.html",
+  "specs": {
+   "Motor": "Motor bicilíndrico en V Rotax de 976 cc y 91 hp, con esnórquel, enfriado por líquido",
+   "Cilindrada": "976 cc",
+   "Potencia": "91 hp",
+   "Tipo": "ATV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2025/fichas_tecnicas/renegade/ORV-ATV-MY25-SPEC-REN-Xmr-1000R-SPNA-HR.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2025/modelos/renegade/ORV-ATV-MY25-Renegade-XMR-1000R-Hyper-Silver-Legion-Red-0005USC00-34FR-INTL.png"
+  ]
+ },
+ {
+  "id": "brp-can-am-defender-hd7",
+  "marca": "Can-Am",
+  "n": "Defender HD7",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 276900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-defender-hd7-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-ssv-defender-oem.html",
+  "specs": {
+   "Motor": "Motor Rotax ACE (Eficiencia de Combustión Avanzada) de 53 hp/42 lb-pie, monocilíndrico de 650 cc, con enfriamiento líquido.",
+   "Cilindrada": "650 cc",
+   "Potencia": "53 hp",
+   "Tipo": "UTV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Defender/ORV-SSV-MY27-SPEC-DEF-HD7-HD9-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Defender/Defender-HD7.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-defender-dps-hd9",
+  "marca": "Can-Am",
+  "n": "Defender DPS HD9",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 372900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-defender-dps-hd9-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-ssv-defender-oem.html",
+  "specs": {
+   "Motor": "Motor Rotax bicilíndrico en V, de 976 cc, 65 hp/59 lb-pie, enfriado por líquido",
+   "Cilindrada": "976 cc",
+   "Potencia": "65 hp",
+   "Tipo": "UTV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Defender/ORV-SSV-MY27-SPEC-DEF-DPS-HD7-HD9-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Defender/Defender-DPS-HD9.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-defender-max-hd7",
+  "marca": "Can-Am",
+  "n": "Defender MAX HD7",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 326900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-defender-max-hd7-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-ssv-defender-oem.html",
+  "specs": {
+   "Cilindrada": "650 cc",
+   "Potencia": "52 hp",
+   "Tipo": "UTV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Defender/ORV-SSV-MY27-SPEC-DEF-MAX-HD7-HD9-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Defender/Defender-MAX-HD7.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-defender-max-hd9",
+  "marca": "Can-Am",
+  "n": "Defender MAX HD9",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 367900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-defender-max-hd9-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-ssv-defender-oem.html",
+  "specs": {
+   "Cilindrada": "976 cc",
+   "Potencia": "65 hp",
+   "Tipo": "UTV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Defender/ORV-SSV-MY27-SPEC-DEF-MAX-HD7-HD9-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Defender/Defender-MAX-HD9.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-defender-max-dps-hd9",
+  "marca": "Can-Am",
+  "n": "Defender MAX DPS HD9",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 402900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-defender-max-dps-hd9-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-ssv-defender-oem.html",
+  "specs": {
+   "Motor": "Motor Rotax bicilíndrico en V, de 976 cc, 65 hp/59 lb-pie, enfriado por líquido",
+   "Cilindrada": "976 cc",
+   "Potencia": "65 hp",
+   "Tipo": "UTV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Defender/ORV-SSV-MY27-SPEC-DEF-MAX-DPS-HD7-HD9-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Defender/Defender-MAX-DPS-HD9.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-defender-max-xt-hd11",
+  "marca": "Can-Am",
+  "n": "Defender MAX XT HD11",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 553900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-defender-max-xt-hd11-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-ssv-defender-oem.html",
+  "specs": {
+   "Motor": "Motor Rotax ACE (Eficiencia de Combustión Avanzada) de 95 hp/70 lb-pie, tricilíndrico de 999 cc y enfriado por líquido.",
+   "Cilindrada": "999 cc",
+   "Potencia": "95 hp",
+   "Tipo": "UTV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Defender/ORV-SSV-MY27-SPEC-DEF-MAX-XT-HD10-HD11-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Defender/Defender-MAX-XT-HD11.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-defender-max-limited-cab-hd11",
+  "marca": "Can-Am",
+  "n": "Defender MAX Limited CAB HD11",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 819900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-defender-max-limited-cab-hd11-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-ssv-defender-oem.html",
+  "specs": {
+   "Motor": "Motor Rotax ACE (Eficiencia de Combustión Avanzada) de 95 hp/70 lb-pie, tricilíndrico de 999 cc, enfriado por líquido",
+   "Cilindrada": "999 cc",
+   "Potencia": "95 hp",
+   "Tipo": "UTV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Defender/ORV-SSV-MY27-SPEC-DEF-MAX-Limited-HD11-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Defender/Defender-MAX-Limited-CAB-HD11.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-defender-max-lone-star-cab-hd11",
+  "marca": "Can-Am",
+  "n": "Defender MAX Lone Star CAB HD11",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 859900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-defender-max-lone-star-cab-hd11-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-ssv-defender-oem.html",
+  "specs": {
+   "Motor": "Motor Rotax ACE (Eficiencia de Combustión Avanzada) de 95 hp/70 lib-pie, tricilíndrico de 999 cc, enfriado por líquido",
+   "Cilindrada": "999 cc",
+   "Potencia": "95 hp",
+   "Tipo": "UTV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Defender/ORV-SSV-MY27-SPEC-DEF-MAX-LoneStar-CAB-HD11-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Defender/Defender-Max-Lone-Star-CAB-HD11.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-outlander-pro-hd5",
+  "marca": "Can-Am",
+  "n": "Outlander PRO HD5",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 194900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-outlander-pro-hd5-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-atv-outlander-pro",
+  "specs": {
+   "Motor": "Motor Rotax ACE (Eficiencia Avanzada de Combustión), de 40 hp y 37 lb-pie, monocilíndrico de 650 cc, enfriado por líquido",
+   "Cilindrada": "650 cc",
+   "Potencia": "40 hp",
+   "Tipo": "ATV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/OUTLANDER_PRO/ORV-ATV-MY27-SPEC-OUT-PRO-HD5-HD7_-SPMX-HR.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/OUTLANDER_PRO/Version-Outlander-Pro.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-maverick-r-x",
+  "marca": "Can-Am",
+  "n": "Maverick R X",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 869900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-maverick-r-x-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-maverick-r-oem.html",
+  "specs": {
+   "Motor": "Motor Rotax 999T de 240 hp, 999 cc, tres cilindros con turbocargador, enfriado por líquido, con enfriador intermedio integrado y filtro de aire de alto rendimiento",
+   "Cilindrada": "999 cc",
+   "Potencia": "240 hp",
+   "Tipo": "UTV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_R/ORV_SSV_MY27_SPEC_MAVR_X-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_R/Maverick-R-X.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-maverick-r-x-rc-sas",
+  "marca": "Can-Am",
+  "n": "Maverick R X rc SAS",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 1079900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-maverick-r-x-rc-sas-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-maverick-r-oem.html",
+  "specs": {
+   "Motor": "Motor tricilíndrico Rotax 999T 999 cc, 240 hp, turboalimentado, enfriado por líquido, con enfriador intermedio integrado y con filtro de aire de alto desempeño y control de lanzamiento",
+   "Cilindrada": "999 cc",
+   "Potencia": "240 hp",
+   "Tipo": "UTV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_R/ORV_SSV_MY27_SPEC_MAVR_Xrc-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_R/Maverick-R-X-rc-SAS.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-maverick-r-max-x",
+  "marca": "Can-Am",
+  "n": "Maverick R MAX X",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 949900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-maverick-r-max-x-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-maverick-r-oem.html",
+  "specs": {
+   "Motor": "Motor Rotax 999T de 240 hp, 999 cc, tres cilindros con turbocargador, enfriado por líquido, con enfriador intermedio integrado y filtro de aire de alto rendimiento",
+   "Cilindrada": "999 cc",
+   "Potencia": "240 hp",
+   "Tipo": "UTV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_R/ORV_SSV_MY27_SPEC_MAVR_MAX-X-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_R/Maverick-R-MAX-X.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-maverick-r-max-x-rc-sas",
+  "marca": "Can-Am",
+  "n": "Maverick R MAX X rc SAS",
+  "anio": "",
+  "cat": "UTV",
+  "seg": [],
+  "top": 0,
+  "precio": 1159900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-maverick-r-max-x-rc-sas-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-maverick-r-oem.html",
+  "specs": {
+   "Motor": "Motor tricilíndrico Rotax 999T, 999 cc, 240 hp, turboalimentado, enfriado por líquido, con enfriador intermedio integrado, con filtro de aire de alto desempeño y control de lanzamiento",
+   "Cilindrada": "999 cc",
+   "Potencia": "240 hp",
+   "Tipo": "UTV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_R/ORV_SSV_MY27_SPEC_MAVR_MAX-Xrc-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/Maverick_R/Maverick-R-MAX-X-rc-SAS.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-outlander-x-mr-700",
+  "marca": "Can-Am",
+  "n": "Outlander X mr 700",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 257900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-outlander-x-mr-700-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-atv-outlander-500-700",
+  "specs": {
+   "Motor": "Motor Rotax ACE (Eficiencia Avanzada de Combustión), de 50 hp y 41 lb-pie, monocilíndrico de 650 cc, enfriado por líquido, con sistema de admisión de aire al motor ubicado de forma estratégica",
+   "Cilindrada": "650 cc",
+   "Potencia": "50 hp",
+   "Tipo": "ATV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/OUTLANDER_500_700/ORV-ATV-MY27-SPEC-OUT-Xmr-700-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/OUTLANDER_500_700/Outlander-X-mr-700.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-outlander-max-xt-700",
+  "marca": "Can-Am",
+  "n": "Outlander MAX XT 700",
+  "anio": "",
+  "cat": "ATV",
+  "seg": [],
+  "top": 0,
+  "precio": 287900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-outlander-max-xt-700-1.jpg"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-atv-outlander-500-700",
+  "specs": {
+   "Motor": "Motor Rotax ACE (Eficiencia de Combustión Avanzada), de 50 hp y 41 lb-pie, monocilíndrico de 650 cc, enfriado por líquido",
+   "Cilindrada": "650 cc",
+   "Potencia": "50 hp",
+   "Tipo": "ATV"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/OUTLANDER_500_700/ORV-ATV-MY27-SPEC-OUT-MAX-XT-700-ESMX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/OUTLANDER_500_700/Outlander-MAX-XT-700.jpg"
+  ]
+ },
+ {
+  "id": "brp-can-am-ryker-sport",
+  "marca": "Can-Am",
+  "n": "Ryker Sport",
+  "anio": "",
+  "cat": "Triciclo",
+  "seg": [],
+  "top": 0,
+  "precio": 279900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-ryker-sport-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-ryker-oem.html",
+  "specs": {
+   "Motor": "Rotax 900 ACE de 3 cilindros",
+   "Cilindrada": "900 cc",
+   "Potencia": "82 hp",
+   "Tipo": "Triciclo"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/on-road/2023/ficha_tecnica/ONRD-MY23-SPECS-RYKSport-ES-MX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/on-road/2023/modelos/ONRD-SPY-MY23-Ryker-Sport-000F5PB00-Studio-34FR-EU.png"
+  ]
+ },
+ {
+  "id": "brp-can-am-ryker-rally",
+  "marca": "Can-Am",
+  "n": "Ryker Rally",
+  "anio": "",
+  "cat": "Triciclo",
+  "seg": [],
+  "top": 0,
+  "precio": 324900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-ryker-rally-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-ryker-oem.html",
+  "specs": {
+   "Motor": "Rotax 900 ACE de 3 cilindros",
+   "Cilindrada": "900 cc",
+   "Potencia": "82 hp",
+   "Tipo": "Triciclo"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/on-road/2023/ficha_tecnica/ONRD-MY23-SPECS-RYKRally-ES-MX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/on-road/2023/modelos/ONRD-SPY-MY23-Ryker-Rally-000F3PB00-Studio-34FR-EU.png"
+  ]
+ },
+ {
+  "id": "brp-can-am-spyder-f3-s-special-series",
+  "marca": "Can-Am",
+  "n": "Spyder F3-S Special Series",
+  "anio": "",
+  "cat": "Triciclo",
+  "seg": [],
+  "top": 0,
+  "precio": 494900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-spyder-f3-s-special-series-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-spyder-f3-oem.html",
+  "specs": {
+   "Motor": "Rotax 1330 ACE de 3 cilindros",
+   "Cilindrada": "1330 cc",
+   "Potencia": "115 hp",
+   "Tipo": "Triciclo"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/on-road/2023/ficha_tecnica/ONRD-MY23-SPECS-SPY-F3-SSS-ESP-MX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/on-road/2023/modelos/ONRD-SPY-MY23-F3-S-SS-MonolithBlackSatin_BlueOctane-000E6PK00-Studio-34FR-EU.png"
+  ]
+ },
+ {
+  "id": "brp-sea-doo-gti-se-170",
+  "marca": "Sea-Doo",
+  "n": "GTI SE 170",
+  "anio": "",
+  "cat": "Moto acuática",
+  "seg": [],
+  "top": 0,
+  "precio": 289900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-sea-doo-gti-se-170-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/sea-doo-gti-se-oem.html",
+  "specs": {
+   "Motor": "Rotax 1630 ACE, enfriado por circuito cerrado",
+   "Cilindrada": "1,630 cc",
+   "Potencia": "170 hp",
+   "Tipo": "Moto acuática"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/GTI-SE/SEA-2026-RECREATION-GTI-SE-SPEC-ES.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/modelbar/SEA-MY26-GTI-SE-NoSS-M170-Laguna-Green-Eclipse-Black-00030TH00-Studio-RSIDE-CU.png"
+  ]
+ },
+ {
+  "id": "brp-sea-doo-gtx-170",
+  "marca": "Sea-Doo",
+  "n": "GTX 170",
+  "anio": "",
+  "cat": "Moto acuática",
+  "seg": [],
+  "top": 0,
+  "precio": 355900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-sea-doo-gtx-170-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/sea-doo-gtx-oem.html",
+  "specs": {
+   "Motor": "Rotax 1630 ACE, enfriado por circuito cerrado",
+   "Cilindrada": "1,630 cc",
+   "Potencia": "170 hp",
+   "Tipo": "Moto acuática"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/GTX/SEA-2026-TOURING-GTX-STANDARD-SPEC-ES-MX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/modelbar/SEA-MY26-GTX-Standard-Integrated100W-M170-Blue-Abyss-Gulfstream-Blue-00011TA00-Studio-RSIDE-CU.png"
+  ]
+ },
+ {
+  "id": "brp-sea-doo-gtx-230",
+  "marca": "Sea-Doo",
+  "n": "GTX 230",
+  "anio": "",
+  "cat": "Moto acuática",
+  "seg": [],
+  "top": 0,
+  "precio": 377900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-sea-doo-gtx-230-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/sea-doo-gtx-oem.html",
+  "specs": {
+   "Motor": "Rotax 1630 ACE, enfriado por circuito cerrado",
+   "Cilindrada": "1,630 cc",
+   "Potencia": "230 hp",
+   "Tipo": "Moto acuática"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/GTX/SEA-2026-TOURING-GTX-STANDARD-SPEC-ES-MX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/modelbar/SEA-MY26-GTX-Standard-Integrated100W-M170-Blue-Abyss-Gulfstream-Blue-00011TA00-Studio-RSIDE-CU.png"
+  ]
+ },
+ {
+  "id": "brp-sea-doo-gtx-limited-325",
+  "marca": "Sea-Doo",
+  "n": "GTX Limited 325",
+  "anio": "",
+  "cat": "Moto acuática",
+  "seg": [],
+  "top": 0,
+  "precio": 484900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-sea-doo-gtx-limited-325-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/sea-doo-gtx-limited-oem.html",
+  "specs": {
+   "Motor": "Rotax 1630 ACE, enfriado por circuito cerrado",
+   "Cilindrada": "1,630 cc",
+   "Potencia": "325 hp",
+   "Tipo": "Moto acuática"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/GTX-Limited/SEA-2026-TOURING-GTX-LIMITED-SPEC-ES.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/modelbar/SEA-MY26-GTX-Limited-Integrated100W-M325-White-Pearl-Premium-00026TC00-Studio-RSIDE-CU.png"
+  ]
+ },
+ {
+  "id": "brp-sea-doo-spark-para-2",
+  "marca": "Sea-Doo",
+  "n": "Spark para 2",
+  "anio": "",
+  "cat": "Moto acuática",
+  "seg": [],
+  "top": 0,
+  "precio": 148900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-sea-doo-spark-para-2-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/sea-doo-spark-oem.html",
+  "specs": {
+   "Motor": "Rotax 899 ACE, enfriado por circuito cerrado",
+   "Cilindrada": "899 cc",
+   "Potencia": "60 hp",
+   "Tipo": "Moto acuática"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/Spark/SEA-2026-REC_LITE-SPARK-BASE-SPEC-ES.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/modelbar/SEA-MY26-SPARK-Base-2Up-NoSS-M60-Sunrise-Orange-00061TA00-Studio-RSIDE-CU.png"
+  ]
+ },
+ {
+  "id": "brp-sea-doo-spark-trixx-para-3",
+  "marca": "Sea-Doo",
+  "n": "Spark Trixx para 3",
+  "anio": "",
+  "cat": "Moto acuática",
+  "seg": [],
+  "top": 0,
+  "precio": 206900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-sea-doo-spark-trixx-para-3-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/sea-doo-spark-trixx-oem.html",
+  "specs": {
+   "Motor": "Rotax 899 ACE, enfriado por circuito cerrado",
+   "Cilindrada": "899 cc",
+   "Potencia": "90 hp",
+   "Tipo": "Moto acuática"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/Spark-Trixx/SEA-2026-REC_LITE-SPARK-TRIXX-SPEC-ES.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/modelbar/SEA-MY26-SPARK-Trixx-3up-NoSS-M90-Gulfstream-Blue-Orange-Crush-00066TB00-Studio-RSIDE-CU.png"
+  ]
+ },
+ {
+  "id": "brp-sea-doo-rxt-x-rs-325",
+  "marca": "Sea-Doo",
+  "n": "RXT-X RS 325",
+  "anio": "",
+  "cat": "Moto acuática",
+  "seg": [],
+  "top": 0,
+  "precio": 469900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-sea-doo-rxt-x-rs-325-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/sea-doo-rxt-x-oem.html",
+  "specs": {
+   "Motor": "Rotax 1630 ACE, enfriado por circuito cerrado",
+   "Cilindrada": "1,630 cc",
+   "Potencia": "325 hp",
+   "Tipo": "Moto acuática"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/RTX-X/SEA-2026-PERFORMANCE-RXT-X-SPEC-ES.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/modelbar/SEA-MY26-RXT-X-X-Integrated100W-M325-Gulfstream-Blue-Premium-00022TD00-Studio-RSIDE-CU.png"
+  ]
+ },
+ {
+  "id": "brp-sea-doo-rxp-x-rs-325",
+  "marca": "Sea-Doo",
+  "n": "RXP-X RS 325",
+  "anio": "",
+  "cat": "Moto acuática",
+  "seg": [],
+  "top": 0,
+  "precio": 461900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-sea-doo-rxp-x-rs-325-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/sea-doo-rxp-x-oem.html",
+  "specs": {
+   "Motor": "Rotax 1630 ACE, enfriado por circuito cerrado",
+   "Cilindrada": "1,630 cc",
+   "Potencia": "325 hp",
+   "Tipo": "Moto acuática"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/RXP-X/SEA-2026-PERFORMANCE-RXP-X-SPEC-ES.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/modelbar/SEA-MY26-RXP-X-X-Integrated100W-M325-Gulfstream-Blue-Premium-00023TD00-Studio-RSIDE-CU.png"
+  ]
+ },
+ {
+  "id": "brp-sea-doo-wake-pro-230",
+  "marca": "Sea-Doo",
+  "n": "Wake PRO 230",
+  "anio": "",
+  "cat": "Moto acuática",
+  "seg": [],
+  "top": 0,
+  "precio": 415900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-sea-doo-wake-pro-230-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/sea-doo-wake-pro-oem.html",
+  "specs": {
+   "Motor": "Rotax 1630 ACE, enfriado por circuito cerrado",
+   "Cilindrada": "1,630 cc",
+   "Potencia": "230 hp",
+   "Tipo": "Moto acuática"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/WAKE-Pro/SEA-2026-TOURING-WAKE-PRO-SPEC-ES.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/modelbar/SEA-MY26-WAKE-PRO-Integrated100W-M230-Sand-Dazzling-Blue-00013TA00-Studio-RSIDE-CU.png"
+  ]
+ },
+ {
+  "id": "brp-sea-doo-wake-170",
+  "marca": "Sea-Doo",
+  "n": "Wake 170",
+  "anio": "",
+  "cat": "Moto acuática",
+  "seg": [],
+  "top": 0,
+  "precio": 325900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-sea-doo-wake-170-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/sea-doo-wake-oem.html",
+  "specs": {
+   "Motor": "Rotax 1630 ACE, enfriado por circuito cerrado",
+   "Cilindrada": "1,630 cc",
+   "Potencia": "170 hp",
+   "Tipo": "Moto acuática"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/WAKE/SEA-2026-RECREATION-WAKE-BASE-SPEC-ES.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/modelbar/SEA-MY26-WAKE-Base-Integrated100W-M170-Sand-Dazzling-Blue-00035TA00-Studio-RSIDE-CU.png"
+  ]
+ },
+ {
+  "id": "brp-sea-doo-gti-130",
+  "marca": "Sea-Doo",
+  "n": "GTI 130",
+  "anio": "",
+  "cat": "Moto acuática",
+  "seg": [],
+  "top": 0,
+  "precio": 249900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-sea-doo-gti-130-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/sea-doo-gti-oem.html",
+  "specs": {
+   "Motor": "Rotax 1630 ACE, enfriado por circuito cerrado",
+   "Cilindrada": "1,630 cc",
+   "Potencia": "130 hp",
+   "Tipo": "Moto acuática"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/GTI/SEA-2026-RECREATION-GTI-STANDARD-SPEC-ES.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/sea-doo/2026/modelbar/SEA-MY26-GTI-Standard-NoSS-M130-Bright-White-Neo-Mint-00038TB00-Studio-RSIDE-CU.png"
+  ]
+ },
+ {
+  "id": "brp-can-am-spyder-rt-limited",
+  "marca": "Can-Am",
+  "n": "Spyder RT Limited",
+  "anio": "",
+  "cat": "Triciclo",
+  "seg": [],
+  "top": 0,
+  "precio": 740900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-spyder-rt-limited-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-spyder-rt-oem.html",
+  "specs": {
+   "Motor": "Rotax 1330 ACE de 3 cilindros",
+   "Cilindrada": "1330 cc",
+   "Potencia": "115 hp",
+   "Tipo": "Triciclo"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/on-road/2023/ficha_tecnica/ONRD-MY23-SPECS-SPY-RT-LIMITED-ESP-MX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/on-road/2023/modelos/ONRD-SPY-MY24-RT-Limited-DeepMarsala-Dark-000G1RH00-Studio-34FR-NA.png"
+  ]
+ },
+ {
+  "id": "brp-can-am-spyder-rt-sea-to-sky",
+  "marca": "Can-Am",
+  "n": "Spyder RT Sea-to-Sky",
+  "anio": "",
+  "cat": "Triciclo",
+  "seg": [],
+  "top": 0,
+  "precio": 674900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-spyder-rt-sea-to-sky-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-spyder-rt-oem.html",
+  "specs": {
+   "Motor": "Rotax 1330 ACE de 3 cilindros",
+   "Cilindrada": "1330 cc",
+   "Potencia": "115 hp",
+   "Tipo": "Triciclo"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/on-road/2023/ficha_tecnica/ONRD-MY23-SPECS-SPY-RT-STS-ESP-MX.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/on-road/2023/modelos/ONRD-SPY-MY23-RT-Sea-To-Sky-GreenShadow-000G2PB00-Studio-34FR-EU.png"
+  ]
+ },
+ {
+  "id": "brp-can-am-canyon",
+  "marca": "Can-Am",
+  "n": "Canyon",
+  "anio": "",
+  "cat": "Triciclo",
+  "seg": [],
+  "top": 0,
+  "precio": 674900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-canyon-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-canyon-oem.html",
+  "specs": {
+   "Motor": "Rotax 1330 ACE de 3 cilindros",
+   "Cilindrada": "1330 cc",
+   "Potencia": "115 hp",
+   "Tipo": "Triciclo"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/on-road/2026/modelos/CANYON/ONRD-MY25-CAN-REDROCK-SPEC-ESPMX_v3.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/on-road/2026/modelos/CANYON/ONRD-MY26-SPY-Canyon-Redrock-Moss-Green-000J3TA00-STUDIO-34FR-NA.png"
+  ]
+ },
+ {
+  "id": "brp-can-am-pulse",
+  "marca": "Can-Am",
+  "n": "Pulse",
+  "anio": "",
+  "cat": "Eléctrica",
+  "seg": [],
+  "top": 0,
+  "precio": 279900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-pulse-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-motos-electricas.html",
+  "specs": {
+   "Motor": "Eléctrico Rotax E-Power, batería de 8.9 kWh",
+   "Potencia": "47 hp",
+   "Tipo": "Eléctrica"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/CAN-AM-MOTOS-ELECTRICAS/ONRD-2WV-MY25-PULSE-73-SPEC-ESMX-Page-PDFx.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/CAN-AM-MOTOS-ELECTRICAS/MODELO-CAN-AM-PULSE.png"
+  ]
+ },
+ {
+  "id": "brp-can-am-origin",
+  "marca": "Can-Am",
+  "n": "Origin",
+  "anio": "",
+  "cat": "Eléctrica",
+  "seg": [],
+  "top": 0,
+  "precio": 299900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/brp-can-am-origin-1.png"
+  ],
+  "desc": "",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-motos-electricas.html",
+  "specs": {
+   "Motor": "Eléctrico Rotax E-Power, batería de 8.9 kWh",
+   "Potencia": "47 hp",
+   "Tipo": "Eléctrica"
+  },
+  "ficha": "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/CAN-AM-MOTOS-ELECTRICAS/ONRD-2WV-MY25-ORIGIN-73-SPEC-ESMX-Page-PDFx.pdf",
+  "extra": true,
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/CAN-AM-MOTOS-ELECTRICAS/Modelo-can-am-origin.png"
+  ]
  }
 ]
