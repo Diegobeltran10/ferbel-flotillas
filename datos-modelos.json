@@ -1714,6 +1714,97 @@
   ]
  },
  {
+  "id": "700mt",
+  "marca": "CFMOTO",
+  "n": "CFMOTO 700 MT G2",
+  "anio": "2027",
+  "cat": "Doble propósito",
+  "seg": [
+   "seguridad",
+   "rescate",
+   "gobierno"
+  ],
+  "top": 0,
+  "precio": "168800.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/700mt-1.avif"
+  ],
+  "desc": "Ficha técnica CFMOTO 700MT G2: doble propósito de 693 cc con motor bicilíndrico y tanque de 18 L. Cotiza en Ferbel con preaprobación de crédito en 3 minutos.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/700mt/",
+  "specs": {
+   "Motor": "2 cilindros, 4 tiempos, refrigeración líquida, DOHC",
+   "Cilindrada": "693 cc",
+   "Diámetro x Carrera": "83 x 64.0 mm",
+   "Potencia": "67 HP/9500 RPM",
+   "Torque Máximo": "60 NM/6000 RPM",
+   "Capacidad de combustible": "20L",
+   "Transmisión": "6 velocidades",
+   "Suspensión delantera": "Barras invertidas de 43mm regulables",
+   "Suspensión trasera": "Basculante de doble brazo con monoshock regulable en precarga y rebote",
+   "Freno delantero": "Doble disco de 300mm, pinza de 4 pistones opuestos.",
+   "Freno trasero": "Disco simple de 240mm, pinza de un pistón.",
+   "Neumático delantero": "110/80 R19",
+   "Neumático trasero": "150/70 R17",
+   "Longitud total": "2244 mm",
+   "Ancho total": "932 mm",
+   "Altura total": "1435 mm",
+   "Altura del asiento": "800 mm",
+   "Distancia entre ejes": "1445 mm",
+   "Distancia mínima al suelo": "192 mm",
+   "Peso total con líquidos": "240 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/08/cfmoto-700-mt-g2-multi-touring-catalogo.avif"
+  ]
+ },
+ {
+  "id": "675nk",
+  "marca": "CFMOTO",
+  "n": "CFMOTO 675NK",
+  "anio": "2027",
+  "cat": "Naked",
+  "seg": [
+   "seguridad",
+   "gobierno"
+  ],
+  "top": 0,
+  "precio": "149990.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/675nk-1.avif"
+  ],
+  "desc": "Ficha técnica CFMOTO 675NK: naked de 675 cc y 93.8 HP con suspensión KYB ajustable y doble disco radial. Cotiza en Ferbel; preaprobación de crédito en 3 min.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/675nk/",
+  "specs": {
+   "Motor": "Tricilíndrico en línea DOHC",
+   "Cilindrada": "675 cc",
+   "Alimentación": "EFI",
+   "Potencia": "93.8HP @ 11000 RPM",
+   "Torque Máximo": "70NM @ 8250 RPM",
+   "Capacidad de combustible": "15.L",
+   "Transmisión": "6 velocidades",
+   "Suspensión delantera": "KYB barras invertidas de 41 mm totalmente ajustables",
+   "Suspensión trasera": "Monoshock trasero ajustable en precarga y rebote",
+   "Freno delantero": "Disco dobe de 300mm, pinza de 4 pistones en anclaje radial J.Juan",
+   "Freno trasero": "Disco Trasero de 240mm, pinza monopiston J.Juan",
+   "Neumático delantero": "120/70 R17 (SCT S3N) M/C 58W",
+   "Neumático trasero": "180/55 R17 (SCT S3N) M/C 73W",
+   "Longitud total": "2020 mm",
+   "Ancho total": "849 mm",
+   "Altura total": "1155 mm",
+   "Altura del asiento": "810 mm",
+   "Distancia entre ejes": "1400 mm",
+   "Distancia mínima al suelo": "140 mm",
+   "Peso total con líquidos": "189 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/08/cfmoto-675-nk-naked-catalogo.avif"
+  ]
+ },
+ {
   "id": "800mt-x",
   "marca": "CFMOTO",
   "n": "CFMOTO 800MT-X",
@@ -1756,52 +1847,6 @@
   "oculto": true,
   "fotos_origen": [
    "https://ferbelpowersports.com/wp-content/uploads/2026/08/cfmoto-800-mt-x-multi-touring-catalogo.avif"
-  ]
- },
- {
-  "id": "700mt",
-  "marca": "CFMOTO",
-  "n": "CFMOTO 700 MT G2",
-  "anio": "2027",
-  "cat": "Doble propósito",
-  "seg": [
-   "rescate",
-   "seguridad"
-  ],
-  "top": 0,
-  "precio": "168800.00",
-  "antes": null,
-  "fotos": [
-   "img/modelos/700mt-1.avif"
-  ],
-  "desc": "Ficha técnica CFMOTO 700MT G2: doble propósito de 693 cc con motor bicilíndrico y tanque de 18 L. Cotiza en Ferbel con preaprobación de crédito en 3 minutos.",
-  "colores": "",
-  "url": "https://ferbelpowersports.com/moto/700mt/",
-  "specs": {
-   "Motor": "2 cilindros, 4 tiempos, refrigeración líquida, DOHC",
-   "Cilindrada": "693 cc",
-   "Diámetro x Carrera": "83 x 64.0 mm",
-   "Potencia": "67 HP/9500 RPM",
-   "Torque Máximo": "60 NM/6000 RPM",
-   "Capacidad de combustible": "20L",
-   "Transmisión": "6 velocidades",
-   "Suspensión delantera": "Barras invertidas de 43mm regulables",
-   "Suspensión trasera": "Basculante de doble brazo con monoshock regulable en precarga y rebote",
-   "Freno delantero": "Doble disco de 300mm, pinza de 4 pistones opuestos.",
-   "Freno trasero": "Disco simple de 240mm, pinza de un pistón.",
-   "Neumático delantero": "110/80 R19",
-   "Neumático trasero": "150/70 R17",
-   "Longitud total": "2244 mm",
-   "Ancho total": "932 mm",
-   "Altura total": "1435 mm",
-   "Altura del asiento": "800 mm",
-   "Distancia entre ejes": "1445 mm",
-   "Distancia mínima al suelo": "192 mm",
-   "Peso total con líquidos": "240 kg"
-  },
-  "oculto": true,
-  "fotos_origen": [
-   "https://ferbelpowersports.com/wp-content/uploads/2026/08/cfmoto-700-mt-g2-multi-touring-catalogo.avif"
   ]
  }
 ]
