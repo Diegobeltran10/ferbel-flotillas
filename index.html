@@ -512,7 +512,6 @@ footer a:hover{color:#fff}
   <a href="#federal">Federal Signal</a>
   <a href="#descargas">Fichas y descargas</a>
   <a href="#proyectos">Proyectos</a>
-  <a href="#notas">Notas</a>
   <a href="#cotizar">Cotizar</a>
 </nav></div>
 
@@ -658,19 +657,8 @@ footer a:hover{color:#fff}
   </div>
 </section>
 
-<!-- ============ NOTAS ============ -->
-<section id="notas" class="fondo">
-  <div class="wrap">
-    <div class="cabeza">
-      <div><span class="eyebrow">Notas recomendadas</span><h2>Guías para comprar y operar tus unidades</h2></div>
-      <a class="btn btn-borde" href="https://ferbelpowersports.com/blog/" target="_blank">Ver todas las notas <svg class="ic ic-mover"><use href="#i-flecha"/></svg></a>
-    </div>
-    <div class="notas" id="notasGrid"></div>
-  </div>
-</section>
-
 <!-- ============ PROCESO ============ -->
-<section>
+<section class="fondo">
   <div class="wrap">
     <div class="cabeza"><div><span class="eyebrow">Cómo trabajamos</span><h2>De la cotización a la entrega</h2></div></div>
     <div class="pasos">
@@ -798,13 +786,6 @@ const FS=[
  {id:"fs-inst-sirena",cod:"Servicio",cat:"Instalación",ic:"llave",t:"Instalación o cambio de sirena y altoparlante",d:"Instalación de sirena, bocina y controlador, o cambio en unidades de tu flotilla.",b:["Taller Ferbel","Para flotillas en operación"]},
 ];
 const KITS={patrulla:["fs-co400ra","fs-ba6","fs-scs1000","fs-400423301","fs-mps31u","fs-bgw60","fs-inst-torreta"],bomberos:["fs-co400r","fs-ba6","fs-scs1000","fs-400423301","fs-mps31u","fs-inst-torreta"]};
-const NOTAS=[
- {c:"Trámites",t:"Qué necesitas para comprar una moto en CDMX y Estado de México (2026)",d:"Documentos, placas, licencia y seguro: costos 2026, pasos y cómo te ayudamos en Ferbel.",img:"img/notas/nota-requisitos.webp",url:"https://ferbelpowersports.com/requisitos-comprar-moto-cdmx/"},
- {c:"Financiamiento",t:"Cómo aprovechar promociones y financiamiento al comprar tu moto nueva",d:"",img:"img/notas/nota-financiamiento.webp",url:"https://ferbelpowersports.com/promociones-financiamiento-moto-nueva/"},
- {c:"Mantenimiento",t:"El mantenimiento que tu moto necesita después de una ruta larga",d:"",img:"img/notas/nota-mantenimiento.png",url:"https://ferbelpowersports.com/el-mantenimiento-que-tu-moto-necesita-despues-de-una-ruta-larga/"},
- {c:"Guía de compra",t:"Qué considerar antes de elegir una motocicleta",d:"",img:"img/notas/nota-primera.png",url:"https://ferbelpowersports.com/que-considerar-antes-de-elegir-tu-primera-motocicleta/"},
- {c:"Operación",t:"Cómo preparar tu moto para una ruta de montaña",d:"",img:"img/notas/nota-montana.png",url:"https://ferbelpowersports.com/como-preparar-tu-moto-para-una-ruta-de-montana-2/"},
-];
 const FAQS=[
  ["¿Desde cuántas unidades se considera flotilla?","Desde 3 unidades te atiende un asesor de flotillas con precio por volumen. Para proyectos grandes armamos una propuesta a la medida."],
  ["¿Participan en licitaciones de gobierno?","Sí. Hemos entregado proyectos por licitación. Te apoyamos con fichas técnicas, cartas de respaldo de marca, garantías y anexos técnicos."],
@@ -1109,10 +1090,6 @@ function mover(d){const n=lb.lista.length;lb.k=(lb.k+d+n)%n;pintarLb()}
 addEventListener("keydown",e=>{if(e.key==="Escape"){cerrar("mLb");cerrar("mFicha")}if(!$("#mLb").classList.contains("on"))return;if(e.key==="ArrowRight")mover(1);if(e.key==="ArrowLeft")mover(-1)});
 $("#galeria").innerHTML=MODELOS.filter(m=>m.fotos.length).flatMap(m=>m.fotos.slice(0,2).map(f=>({f,m}))).slice(0,24)
  .map(({f,m})=>`<div class="g contain" onclick="verFicha('${m.id}')" title="${nombre(m)}"><img src="${f}" alt="${nombre(m)}" loading="lazy"></div>`).join("");
-
-/* Notas */
-$("#notasGrid").innerHTML=`<a class="nota" href="${NOTAS[0].url}" target="_blank"><div class="im"><img src="${NOTAS[0].img}" alt=""></div><div class="cuerpo"><span class="cat">${NOTAS[0].c}</span><h3>${NOTAS[0].t}</h3><p>${NOTAS[0].d}</p></div></a>
- <div class="lista-notas">${NOTAS.slice(1).map(n=>`<a class="nota-h" href="${n.url}" target="_blank"><img src="${n.img}" alt="" loading="lazy"><div class="cuerpo"><span class="cat" style="font-size:11px">${n.c}</span><h4>${n.t}</h4><p>Leer nota →</p></div></a>`).join("")}</div>`;
 
 /* FAQ */
 $("#faqs").innerHTML=FAQS.map(([q,a])=>`<details><summary>${q}${ic("mas")}</summary><p>${a}</p></details>`).join("");
