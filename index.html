@@ -1084,18 +1084,16 @@ const DOCS=[
  ...FLOTILLA.map(m=>({cat:"Motos para flotillas",t:`Ficha técnica ${nombre(m)}`,sub:m.ficha?"PDF oficial de la marca":"PDF con especificaciones completas",tipo:"PDF",m:m.id,of:!!m.ficha,acc:()=>fichaPDF(m.id)})),
  {cat:"Motopatrullas equipadas",t:"Las 10 fichas de motopatrullas equipadas",sub:"PDF · un solo archivo con todas las configuraciones",tipo:"PDF",of:true,acc:()=>window.open("docs/motopatrullas/fichas-motopatrullas-ferbel.pdf","_blank")},
  ...FICHAS_PAT.map(f=>({cat:"Motopatrullas equipadas",t:`Ficha ${f.n} · ${f.t}`,sub:f.sub,tipo:"PDF",of:true,foto:(M(f.m)||{fotos:[]}).fotos[0],acc:()=>window.open(f.pdf,"_blank")})),
- {cat:"Catálogos",t:"Catálogo de flotillas Ferbel (todos los modelos)",sub:`PDF · ${FLOTILLA.length} fichas técnicas`,tipo:"PDF",acc:catalogoPDF},
- {cat:"Catálogos",t:"Comparativo técnico de todos los modelos",sub:"CSV para Excel · ideal para anexos técnicos",tipo:"CSV",acc:()=>comparativo()},
  {cat:"Licitaciones",t:"Carta de distribuidor autorizado",sub:"Te la enviamos firmada por correo",tipo:"MAIL",acc:()=>pedirDoc("Carta de distribuidor autorizado")},
  {cat:"Licitaciones",t:"Carta de garantía y soporte postventa",sub:"Te la enviamos firmada por correo",tipo:"MAIL",acc:()=>pedirDoc("Carta de garantía y soporte postventa")},
  {cat:"Licitaciones",t:"Anexo técnico a la medida de tus bases",sub:"Mándanos las bases y lo preparamos",tipo:"MAIL",acc:()=>pedirDoc("Anexo técnico para licitación")},
- {cat:"Federal Signal",t:"Catálogo torreta telescópica serie CO400",sub:"PDF oficial del fabricante",tipo:"PDF",of:true,acc:()=>window.open("docs/federal-signal-co400.pdf","_blank")},
- {cat:"Federal Signal",t:"Carta de distribuidor Federal Signal",sub:"Te la enviamos firmada por correo",tipo:"MAIL",acc:()=>pedirDoc("Carta de distribuidor Federal Signal")},
- {cat:"Federal Signal",t:"Fichas técnicas de códigos, sirena y torreta",sub:"PDF · MPS31U, SCS1000 y CO400RA",tipo:"PDF",acc:()=>{imprimir([EQUIPO.mps("ra"),EQUIPO.sirena(),EQUIPO.torreta("ra")].map(hojaEquipo).join(""),"Fichas técnicas Federal Signal");toast("Fichas listas: elige “Guardar como PDF”")}},
+ {cat:"Federal Signal",t:"Ficha técnica torreta telescópica CO400",sub:"PDF oficial de Federal Signal",tipo:"PDF",of:true,acc:()=>window.open("docs/federal-signal-co400.pdf","_blank")},
+ {cat:"Federal Signal",t:"Ficha técnica códigos MicroPulse Ultra",sub:"PDF oficial de Federal Signal · en español",tipo:"PDF",of:true,acc:()=>window.open("docs/federal-signal/ficha-micropulse-ultra.pdf","_blank")},
+ {cat:"Federal Signal",t:"Ficha técnica sirena compacta SCS1000",sub:"PDF oficial de Federal Signal · manual SoundStar",tipo:"PDF",of:true,acc:()=>window.open("docs/federal-signal/ficha-sirena-scs1000.pdf","_blank")},
  {cat:"Postventa",t:"Plan de mantenimiento por kilometraje",sub:"Por modelo, te lo enviamos por correo",tipo:"MAIL",acc:()=>pedirDoc("Plan de mantenimiento por kilometraje")},
 ];
 let catDoc="Motopatrullas equipadas",sel=new Set();
-function pintarCats(){const ORD=["Motopatrullas equipadas","Motos para flotillas","Catálogos","Licitaciones"];const cats=[...new Set(DOCS.map(d=>d.cat))].sort((a,b)=>((ORD.indexOf(a)+1)||99)-((ORD.indexOf(b)+1)||99));cats.push("Todos");
+function pintarCats(){const ORD=["Motopatrullas equipadas","Motos para flotillas","Licitaciones","Federal Signal"];const cats=[...new Set(DOCS.map(d=>d.cat))].sort((a,b)=>((ORD.indexOf(a)+1)||99)-((ORD.indexOf(b)+1)||99));cats.push("Todos");
  $("#cats").innerHTML=cats.map(c=>`<button class="${c===catDoc?"on":""}" onclick="catDoc='${c}';pintarCats();pintarDocs()">${c}<small>${c==="Todos"?DOCS.length:DOCS.filter(d=>d.cat===c).length}</small></button>`).join("")}
 function pintarDocs(){
  const q=$("#buscaDoc").value.toLowerCase().trim();
