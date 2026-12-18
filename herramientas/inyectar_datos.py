@@ -4,6 +4,7 @@ import json, pathlib, re
 datos = json.loads(pathlib.Path("datos-modelos.json").read_text(encoding="utf-8"))
 datos += json.loads(pathlib.Path("herramientas/extras.json").read_text(encoding="utf-8"))
 for m in datos:  # quita la marca repetida al inicio del nombre ("CFMOTO CFMOTO 450MT")
+    m["n"] = __import__("html").unescape(m["n"])
     while m["n"].upper().startswith(m["marca"].upper() + " "):
         m["n"] = m["n"][len(m["marca"]) + 1:]
 datos.sort(key=lambda m: (m.get("top") or 99))

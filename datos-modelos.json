@@ -1805,6 +1805,54 @@
   ]
  },
  {
+  "id": "kawasaki-brute-force-450-4x4",
+  "marca": "Kawasaki",
+  "n": "Kawasaki Kawasaki Brute Force 450 4&#215;4",
+  "anio": "2027",
+  "cat": "ATV",
+  "seg": [
+   "agro",
+   "seguridad",
+   "gobierno",
+   "rescate"
+  ],
+  "top": 0,
+  "precio": "159990.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/kawasaki-brute-force-450-4x4-1.webp"
+  ],
+  "desc": "Ficha técnica Kawasaki Brute Force 450 4x4: cuatrimoto 4x4 de 443 cc y 32 CV. Cotiza en Ferbel; preaprobación de crédito en 3 min.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/kawasaki-brute-force-450-4x4/",
+  "specs": {
+   "Motor": "4 tiempos, monocilíndrico, SOHC, enfriado por líquido",
+   "Cilindrada": "443 cc",
+   "Alimentación": "EFI",
+   "Diámetro x Carrera": "89.0 x 71.2 mm",
+   "Potencia": "32 CV a 7,000 RPM",
+   "Torque Máximo": "33.35 Nm a 6,500 RPM",
+   "Arranque": "Eléctrico",
+   "Capacidad de combustible": "15.89 L",
+   "Transmisión": "CVT automática",
+   "Suspensión delantera": "Independiente de doble brazo, 193 mm de recorrido",
+   "Suspensión trasera": "Brazo en A doble, precarga de resorte ajustable, 201 mm de recorrido",
+   "Freno delantero": "Doble disco de 202 mm",
+   "Freno trasero": "Disco de 202 mm",
+   "Neumático delantero": "AT 24 x 8-12",
+   "Neumático trasero": "AT 24 x 10-12",
+   "Longitud total": "2,035 mm",
+   "Ancho total": "1,100 mm",
+   "Altura total": "1,186 mm",
+   "Distancia entre ejes": "1,214 mm",
+   "Distancia mínima al suelo": "236 mm",
+   "Peso total con líquidos": "312.1 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/12/kawasaki-brute-force-450-4x4-2027-gris-smoky-1024x576.webp"
+  ]
+ },
+ {
   "id": "800mt-x",
   "marca": "CFMOTO",
   "n": "CFMOTO 800MT-X",

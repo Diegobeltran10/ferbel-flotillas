@@ -112,6 +112,140 @@
   ]
  },
  {
+  "marca": "Can-Am",
+  "anio": "2027",
+  "cat": "ATV",
+  "seg": [
+   "agro",
+   "seguridad",
+   "gobierno",
+   "rescate"
+  ],
+  "top": 0,
+  "antes": null,
+  "colores": "",
+  "id": "outlander-max-dps-500",
+  "n": "Outlander MAX DPS 500",
+  "precio": 229900,
+  "url": "https://www.ferbelrp.com.mx/can-am-atv-outlander-500-700",
+  "fotos": [
+   "img/modelos/outlander-max-dps-500-1.jpg"
+  ],
+  "ficha": "docs/ficha-outlander-max-dps-500-700.pdf",
+  "desc": "Cuatrimoto biplaza con dirección asistida DPS y tracción 4X4: lleva a dos elementos con equipo para vigilancia rural, protección civil y trabajo de campo.",
+  "specs": {
+   "Motor": "Rotax ACE monocilíndrico, enfriado por líquido",
+   "Cilindrada": "650 cc",
+   "Potencia": "40 hp",
+   "Torque": "37 lb-pie",
+   "Tracción": "2WD/4WD seleccionable, diferencial Visco-Lok QE",
+   "Transmisión": "CVT pDrive (L/H/N/R/P)",
+   "Dirección": "Asistida DPS de 3 modos",
+   "Suspensión": "Brazo A doble, 24.8 / 26 cm de recorrido",
+   "Frenos": "Doble disco 214 mm adelante, disco 214 mm atrás",
+   "Llantas": "25 x 8/10 x 12 plg, rin de acero",
+   "Peso en seco": "356 kg",
+   "Capacidad de arrastre": "830 kg",
+   "Portaequipajes": "54 kg adelante / 109 kg atrás",
+   "Tanque": "19.5 L",
+   "Asientos": "2 (asiento de pasajero removible)",
+   "Iluminación": "LED"
+  },
+  "fotos_origen": [
+   "img/modelos/outlander-max-dps-500-1.jpg"
+  ]
+ },
+ {
+  "marca": "Can-Am",
+  "anio": "2027",
+  "cat": "ATV",
+  "seg": [
+   "agro",
+   "seguridad",
+   "gobierno",
+   "rescate"
+  ],
+  "top": 0,
+  "antes": null,
+  "colores": "",
+  "id": "outlander-max-dps-700",
+  "n": "Outlander MAX DPS 700",
+  "precio": 247900,
+  "url": "https://www.ferbelrp.com.mx/can-am-atv-outlander-500-700",
+  "fotos": [
+   "img/modelos/outlander-max-dps-700-1.jpg"
+  ],
+  "ficha": "docs/ficha-outlander-max-dps-500-700.pdf",
+  "desc": "La biplaza de 50 hp con dirección asistida DPS, modos de manejo y freno de motor inteligente: más fuerza para remolque, pendientes y patrullaje con pasajero.",
+  "specs": {
+   "Motor": "Rotax ACE monocilíndrico, enfriado por líquido",
+   "Cilindrada": "650 cc",
+   "Potencia": "50 hp",
+   "Torque": "41 lb-pie",
+   "Modos de manejo": "Trabajo / Estándar / Deportivo, freno de motor iEB",
+   "Tracción": "2WD/4WD seleccionable, diferencial Visco-Lok QE",
+   "Transmisión": "CVT pDrive (L/H/N/R/P)",
+   "Dirección": "Asistida DPS de 3 modos",
+   "Suspensión": "Brazo A doble, 24.8 / 26 cm de recorrido",
+   "Frenos": "Doble disco 214 mm adelante, disco 214 mm atrás",
+   "Llantas": "25 x 8/10 x 12 plg, rin de acero",
+   "Peso en seco": "356 kg",
+   "Capacidad de arrastre": "830 kg",
+   "Portaequipajes": "54 kg adelante / 109 kg atrás",
+   "Tanque": "19.5 L",
+   "Asientos": "2 (asiento de pasajero removible)",
+   "Iluminación": "LED"
+  },
+  "fotos_origen": [
+   "img/modelos/outlander-max-dps-700-1.jpg"
+  ]
+ },
+ {
+  "marca": "Can-Am",
+  "anio": "2027",
+  "cat": "ATV",
+  "seg": [
+   "agro",
+   "seguridad",
+   "gobierno",
+   "rescate"
+  ],
+  "top": 0,
+  "antes": null,
+  "colores": "",
+  "id": "outlander-max-xt-1000",
+  "n": "Outlander MAX XT 1000",
+  "precio": 341900,
+  "url": "https://www.ferbelrp.com.mx/can-am-atv-outlander-oem.html",
+  "fotos": [
+   "img/modelos/outlander-max-xt-1000-1.jpg"
+  ],
+  "ficha": "docs/ficha-outlander-max-xt-1000.pdf",
+  "desc": "La Outlander más equipada para trabajo pesado: V-Twin de 1000 cc, malacate de 1,588 kg, defensas delantera y trasera y dirección asistida DPS, para rescate y zonas de difícil acceso.",
+  "specs": {
+   "Motor": "Rotax bicilíndrico en V, DOHC, enfriado por líquido",
+   "Cilindrada": "1001 cc",
+   "Potencia": "82 hp",
+   "Torque": "66 lb-pie",
+   "Tracción": "2WD/4WD seleccionable, diferencial Visco-Lok QE",
+   "Transmisión": "CVT pDrive (L/H/N/R/P)",
+   "Dirección": "Asistida DPS de 3 modos",
+   "Modos de manejo": "Trabajo / Estándar / Deportivo, freno de motor iEB",
+   "Suspensión": "Brazo A de doble arco, 27.4 / 30.5 cm de recorrido",
+   "Frenos": "Doble disco 214 mm adelante, disco 214 mm atrás",
+   "Llantas": "XPS Trail King 2 de 26 plg, rin de aluminio 14 plg",
+   "Malacate": "Can-Am HD3500, 1,588 kg, cable sintético",
+   "Protección": "Placa protectora completa, defensas delantera y trasera, cubremanos",
+   "Peso en seco": "453 kg",
+   "Capacidad de arrastre": "830 kg",
+   "Tanque": "19.5 L",
+   "Asientos": "2 (asiento de pasajero desmontable)"
+  },
+  "fotos_origen": [
+   "img/modelos/outlander-max-xt-1000-1.jpg"
+  ]
+ },
+ {
   "id": "outlander-max-700-orugas",
   "marca": "Can-Am",
   "n": "Outlander MAX DPS 700 con orugas Apache XC",

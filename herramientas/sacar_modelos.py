@@ -48,6 +48,7 @@ MODELOS = {
     "v-strom-1050-de": (["seguridad", "gobierno", "rescate"], 0),
     "700mt": (["seguridad", "rescate", "gobierno"], 0),
     "675nk": (["seguridad", "gobierno"], 0),
+    "kawasaki-brute-force-450-4x4": (["agro", "seguridad", "gobierno", "rescate"], 0),
 }
 # Motos que entregamos como motopatrulla pero no van en el catálogo: solo se usan
 # para el PDF de cada proyecto (ficha de la moto + MPS + sirena + torreta).
