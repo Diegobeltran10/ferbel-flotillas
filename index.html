@@ -1105,8 +1105,8 @@ const DOCS=[
  {cat:"Federal Signal",t:"Fichas técnicas de códigos, sirena y torreta",sub:"PDF · MPS31U, SCS1000 y CO400RA",tipo:"PDF",acc:()=>{imprimir([EQUIPO.mps("ra"),EQUIPO.sirena(),EQUIPO.torreta("ra")].map(hojaEquipo).join(""),"Fichas técnicas Federal Signal");toast("Fichas listas: elige “Guardar como PDF”")}},
  {cat:"Postventa",t:"Plan de mantenimiento por kilometraje",sub:"Por modelo, te lo enviamos por correo",tipo:"MAIL",acc:()=>pedirDoc("Plan de mantenimiento por kilometraje")},
 ];
-let catDoc="Todos",sel=new Set();
-function pintarCats(){const cats=["Todos",...new Set(DOCS.map(d=>d.cat))];
+let catDoc="Motopatrullas equipadas",sel=new Set();
+function pintarCats(){const ORD=["Motopatrullas equipadas","Motos para flotillas","Catálogos","Licitaciones"];const cats=[...new Set(DOCS.map(d=>d.cat))].sort((a,b)=>((ORD.indexOf(a)+1)||99)-((ORD.indexOf(b)+1)||99));cats.push("Todos");
  $("#cats").innerHTML=cats.map(c=>`<button class="${c===catDoc?"on":""}" onclick="catDoc='${c}';pintarCats();pintarDocs()">${c}<small>${c==="Todos"?DOCS.length:DOCS.filter(d=>d.cat===c).length}</small></button>`).join("")}
 function pintarDocs(){
  const q=$("#buscaDoc").value.toLowerCase().trim();
