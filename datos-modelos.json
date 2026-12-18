@@ -978,6 +978,742 @@
   ]
  },
  {
+  "id": "fz-s-fi-2-0",
+  "marca": "Yamaha",
+  "n": "Yamaha FZ-S FI 2.0",
+  "anio": "2026",
+  "cat": "Ciudad",
+  "seg": [
+   "reparto",
+   "seguridad",
+   "gobierno"
+  ],
+  "top": 0,
+  "precio": "54999.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/fz-s-fi-2-0-1.png"
+  ],
+  "desc": "Ficha técnica Yamaha FZ-S FI 2.0: moto urbana de 149 cc con inyección, motor Blue Core y diagnóstico YDT. Cotiza en Ferbel; preaprobación de crédito en 3 min.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/fz-s-fi-2-0/",
+  "specs": {
+   "Motor": "Blue Core, 4 Tiempos, SOHC monocilíndrico, enfriado por aire",
+   "Cilindrada": "149 cc",
+   "Alimentación": "EFI",
+   "Diámetro x Carrera": "57.3 mm x 57.9 mm",
+   "Potencia": "9.7 kW a 8,000 RPM",
+   "Torque Máximo": "12,8 Nm a 6,000 RPM",
+   "Arranque": "Eléctrico",
+   "Capacidad de combustible": "12 L",
+   "Transmisión": "5 Velocidades, manual",
+   "Suspensión delantera": "Horquilla telescópica",
+   "Suspensión trasera": "Basculante",
+   "Freno delantero": "Disco hidráulico",
+   "Freno trasero": "Tambor",
+   "Neumático delantero": "100/80-17M/C 52P",
+   "Neumático trasero": "140/60-R 17M/C 63P",
+   "Longitud total": "2,073 mm",
+   "Ancho total": "770 mm",
+   "Altura total": "1,050 mm",
+   "Altura del asiento": "790 mm",
+   "Distancia entre ejes": "1,330 mm",
+   "Distancia mínima al suelo": "160 mm",
+   "Peso total con líquidos": "131 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/08/fb412438-3a63-422b-86d0-f9964abaa5ff-1024x614.png"
+  ]
+ },
+ {
+  "id": "fz-3-0-fi",
+  "marca": "Yamaha",
+  "n": "Yamaha FZ 3.0 FI",
+  "anio": "2025",
+  "cat": "Ciudad",
+  "seg": [
+   "reparto",
+   "seguridad",
+   "gobierno"
+  ],
+  "top": 0,
+  "precio": "62999.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/fz-3-0-fi-1.png"
+  ],
+  "desc": "Ficha técnica Yamaha FZ 3.0 FI: moto urbana de 149 cc con inyección, motor Blue Core y frenos de disco. Cotiza en Ferbel; preaprobación de crédito en 3 min.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/fz-3-0-fi/",
+  "specs": {
+   "Motor": "Blue Core, 4 Tiempos, SOHC monocilíndrico, enfriado por aire",
+   "Cilindrada": "149 cc",
+   "Alimentación": "EFI",
+   "Diámetro x Carrera": "57.3 mm x 57.9 mm",
+   "Potencia": "9.1 kW a 7,250 RPM",
+   "Torque Máximo": "13,6 Nm a 5,500 RPM",
+   "Arranque": "Eléctrico",
+   "Capacidad de combustible": "13 L",
+   "Transmisión": "5 Velocidades, manual",
+   "Suspensión delantera": "Horquilla telescópica",
+   "Suspensión trasera": "Amortiguador hidráulico monoshock",
+   "Freno delantero": "Disco hidráulico ABS",
+   "Freno trasero": "Disco hidráulico",
+   "Neumático delantero": "100/80-17M/C 52P",
+   "Neumático trasero": "140/60-R 17M/C 63P",
+   "Longitud total": "2,000 mm",
+   "Ancho total": "780 mm",
+   "Altura total": "1,080 mm",
+   "Altura del asiento": "790 mm",
+   "Distancia entre ejes": "1,330 mm",
+   "Distancia mínima al suelo": "165 mm",
+   "Peso total con líquidos": "137 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/08/1bd9c6ea-fa24-459e-9627-46181e5b703f-1024x597.png"
+  ]
+ },
+ {
+  "id": "fz-s4-0-fi-abs",
+  "marca": "Yamaha",
+  "n": "Yamaha FZ-S 4.0 FI ABS",
+  "anio": "2026",
+  "cat": "Ciudad",
+  "seg": [
+   "reparto",
+   "seguridad",
+   "gobierno"
+  ],
+  "top": 0,
+  "precio": "67999.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/fz-s4-0-fi-abs-1.png"
+  ],
+  "desc": "Ficha técnica Yamaha FZ-S 4.0 FI ABS: moto urbana de 149 cc con ABS Bosch, luces LED y frenos de disco. Cotiza en Ferbel; preaprobación de crédito en 3 min.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/fz-s4-0-fi-abs/",
+  "specs": {
+   "Motor": "Blue Core, 4 Tiempos, SOHC monocilíndrico, enfriado por aire",
+   "Cilindrada": "149 cc",
+   "Alimentación": "EFI",
+   "Diámetro x Carrera": "57.3 mm x 57.9 mm",
+   "Potencia": "9.1 kW a 7,250 RPM",
+   "Torque Máximo": "13,3 Nm a 5,500 RPM",
+   "Arranque": "Eléctrico",
+   "Capacidad de combustible": "13 L",
+   "Transmisión": "5 Velocidades, manual",
+   "Suspensión delantera": "Horquilla telescópica",
+   "Suspensión trasera": "Amortiguador hidráulico monoshock",
+   "Freno delantero": "Disco hidráulico ABS",
+   "Freno trasero": "Disco hidráulico",
+   "Neumático delantero": "100/80-17M/C 52P",
+   "Neumático trasero": "140/60-R 17M/C 63P",
+   "Longitud total": "2,000 mm",
+   "Ancho total": "780 mm",
+   "Altura total": "1,080 mm",
+   "Altura del asiento": "790 mm",
+   "Distancia entre ejes": "1,330 mm",
+   "Distancia mínima al suelo": "165 mm",
+   "Peso total con líquidos": "137 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/08/7c24dc94-4eeb-4652-87b7-f1b754c0e5f2.png"
+  ]
+ },
+ {
+  "id": "230-dual",
+  "marca": "CFLITE",
+  "n": "CFLITE 230 DUAL",
+  "anio": "2026",
+  "cat": "Doble propósito",
+  "seg": [
+   "gobierno",
+   "agro",
+   "seguridad"
+  ],
+  "top": 0,
+  "precio": "31990.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/230-dual-1.png"
+  ],
+  "desc": "Ficha técnica CFLITE 230 Dual: doble propósito de 229 cc y 14 HP con caja de 6 velocidades y tanque de 12 L. Cotiza en Ferbel; preaprobación de crédito en 3 min.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/230-dual/",
+  "specs": {
+   "Motor": "Monocilíndrico",
+   "Cilindrada": "229 cc",
+   "Alimentación": "Carburada",
+   "Potencia": "14HP@7000RPM",
+   "Torque Máximo": "16.5NM@5500RPM",
+   "Capacidad de combustible": "12 L",
+   "Transmisión": "6 velocidades",
+   "Suspensión delantera": "Barras convencionales 31mm",
+   "Suspensión trasera": "Monoshock central",
+   "Freno delantero": "De 265 MM",
+   "Freno trasero": "De 220 MM",
+   "Neumático delantero": "80/100 R21",
+   "Neumático trasero": "120/80 R18",
+   "Longitud total": "2113 mm",
+   "Ancho total": "855 mm",
+   "Altura total": "1190 mm",
+   "Altura del asiento": "840 mm",
+   "Distancia entre ejes": "1350 mm",
+   "Distancia mínima al suelo": "265 mm",
+   "Peso total con líquidos": "132 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/08/imagen_2026-10-21_093606176-1024x698.png"
+  ]
+ },
+ {
+  "id": "250-dual-fi-abs",
+  "marca": "CFLITE",
+  "n": "CFLITE 250 DUAL FI +ABS",
+  "anio": "2027",
+  "cat": "Doble propósito",
+  "seg": [
+   "gobierno",
+   "agro",
+   "seguridad"
+  ],
+  "top": 0,
+  "precio": "56990.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/250-dual-fi-abs-1.png"
+  ],
+  "desc": "Ficha técnica CFLITE 250 Dual FI ABS: doble propósito de 249 cc y 25.4 HP con inyección electrónica y ABS. Cotiza en Ferbel; preaprobación de crédito en 3 min.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/250-dual-fi-abs/",
+  "specs": {
+   "Motor": "Monocilíndrico",
+   "Cilindrada": "249.2 cc",
+   "Alimentación": "EFI",
+   "Potencia": "25.4HP@9000RPM",
+   "Torque Máximo": "22.5NM@7500RPM",
+   "Capacidad de combustible": "13 L",
+   "Transmisión": "6 velocidades",
+   "Suspensión delantera": "Barras invertidas de 37mm",
+   "Suspensión trasera": "Monoshock central",
+   "Freno delantero": "265 MM, de doble piston",
+   "Freno trasero": "220 MM",
+   "Neumático delantero": "80/100 R21 M/C 51P",
+   "Neumático trasero": "120/80 R18 M/C 62P",
+   "Longitud total": "2115 mm",
+   "Ancho total": "910 mm",
+   "Altura total": "1220 mm",
+   "Altura del asiento": "840 mm",
+   "Distancia entre ejes": "1412 mm",
+   "Distancia mínima al suelo": "245 mm",
+   "Peso total con líquidos": "150 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/08/cflite-250-dual-verde-vista-lateral-derecha-1024x768.png"
+  ]
+ },
+ {
+  "id": "gixxer-250-abs",
+  "marca": "Suzuki",
+  "n": "Suzuki GIXXER 250 ABS",
+  "anio": "2027",
+  "cat": "Naked",
+  "seg": [
+   "seguridad",
+   "gobierno"
+  ],
+  "top": 0,
+  "precio": "84999.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/gixxer-250-abs-1.webp"
+  ],
+  "desc": "Ficha técnica Suzuki Gixxer 250 ABS: naked de 249 cc y 26 CV con ABS en ambas ruedas y EFI. Cotiza en Ferbel con preaprobación de crédito en 3 minutos.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/gixxer-250-abs/",
+  "specs": {
+   "Motor": "4 tiempos, refrigeración por aceite, SOHC, 4 válvulas, 1 cilindro",
+   "Cilindrada": "249 cc",
+   "Alimentación": "EFI",
+   "Diámetro x Carrera": "76 mm x 54.9 mm",
+   "Potencia": "26 CV",
+   "Arranque": "Eléctrico",
+   "Capacidad de combustible": "12 L",
+   "Transmisión": "6 velocidades",
+   "Suspensión delantera": "Telescópica, muelle helicoidal",
+   "Suspensión trasera": "Monoamortiguador, brazo oscilante",
+   "Freno delantero": "Disco ventilado con ABS",
+   "Freno trasero": "Disco ventilado con ABS",
+   "Neumático delantero": "110 / 70R-17 M/C",
+   "Neumático trasero": "150 / 60R-17 M/C",
+   "Longitud total": "2010 mm",
+   "Ancho total": "740 mm",
+   "Altura total": "1035 mm",
+   "Altura del asiento": "800 mm",
+   "Distancia entre ejes": "1345 mm",
+   "Distancia mínima al suelo": "165 mm",
+   "Peso total con líquidos": "156 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/08/gixxer-250-abs-1024x893.webp"
+  ]
+ },
+ {
+  "id": "450-nk-g2",
+  "marca": "CFMOTO",
+  "n": "CFMOTO 450 NK G2",
+  "anio": "2027",
+  "cat": "Naked",
+  "seg": [
+   "seguridad",
+   "gobierno"
+  ],
+  "top": 0,
+  "precio": "119900.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/450-nk-g2-1.avif"
+  ],
+  "desc": "Ficha técnica CFMOTO 450NK G2: naked de 449 cc y 51 HP con ABS y control de tracción. Cotiza en Ferbel con preaprobación de crédito en 3 minutos.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/450-nk-g2/",
+  "specs": {
+   "Motor": "2 cilindros, refrigerado por liquido, DOHC",
+   "Cilindrada": "449 cc",
+   "Alimentación": "EFI",
+   "Potencia": "51 HP /9500rpm",
+   "Torque Máximo": "40N.m/7750rpm",
+   "Capacidad de combustible": "14L",
+   "Transmisión": "6 velocidades",
+   "Suspensión delantera": "Barras invertidas de Ø37mm",
+   "Suspensión trasera": "Basculante de doble brazo",
+   "Freno delantero": "Ø320mm Con pinza de 2 pistones",
+   "Freno trasero": "Ø220mm Con pinza monopistón",
+   "Neumático delantero": "110/70-R17",
+   "Neumático trasero": "150/60-R17",
+   "Longitud total": "2000 mm",
+   "Ancho total": "810 mm",
+   "Altura total": "1130 mm",
+   "Altura del asiento": "795 mm",
+   "Distancia entre ejes": "1370 mm",
+   "Distancia mínima al suelo": "192 mm",
+   "Peso total con líquidos": "173 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/08/cfmoto-450-nk-g2-naked-catalogo.avif"
+  ]
+ },
+ {
+  "id": "kawasaki-versys-x-300-abs",
+  "marca": "Kawasaki",
+  "n": "Kawasaki Kawasaki Versys-X 300 ABS",
+  "anio": "2027",
+  "cat": "Adventure Touring",
+  "seg": [
+   "seguridad",
+   "gobierno",
+   "rescate"
+  ],
+  "top": 0,
+  "precio": "117990.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/kawasaki-versys-x-300-abs-1.webp"
+  ],
+  "desc": "Ficha técnica Kawasaki Versys-X 300 ABS: adventure ligera de 296 cc y 39 CV. Cotiza en Ferbel; preaprobación de crédito en 3 min.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/kawasaki-versys-x-300-abs/",
+  "specs": {
+   "Motor": "4 tiempos, 2 cilindros, DOHC, enfriado por líquido",
+   "Cilindrada": "296 cc",
+   "Alimentación": "EFI",
+   "Diámetro x Carrera": "62.0 x 49.0 mm",
+   "Potencia": "39 CV a 11,500 RPM",
+   "Torque Máximo": "26 Nm a 10,000 RPM",
+   "Arranque": "Eléctrico",
+   "Capacidad de combustible": "17 L",
+   "Transmisión": "6 velocidades",
+   "Suspensión delantera": "Horquilla telescópica de 41 mm, 130 mm de recorrido",
+   "Suspensión trasera": "Monoamortiguador Uni-Trak, 147 mm de recorrido",
+   "Freno delantero": "Disco de 290 mm, ABS",
+   "Freno trasero": "Disco de 220 mm, ABS",
+   "Neumático delantero": "100/90-19",
+   "Neumático trasero": "130/80-17",
+   "Longitud total": "2,169 mm",
+   "Ancho total": "861 mm",
+   "Altura total": "1,389 mm",
+   "Altura del asiento": "815 mm",
+   "Distancia entre ejes": "1,450 mm",
+   "Distancia mínima al suelo": "180 mm",
+   "Peso total con líquidos": "175 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/12/kawasaki-versys-x-300-abs-2027-verde-candy-lime-negro-metallic-flat-spark-1024x576.webp"
+  ]
+ },
+ {
+  "id": "kawasaki-kle500-abs",
+  "marca": "Kawasaki",
+  "n": "Kawasaki Kawasaki KLE500 ABS",
+  "anio": "2027",
+  "cat": "Adventure Touring",
+  "seg": [
+   "seguridad",
+   "gobierno",
+   "rescate"
+  ],
+  "top": 0,
+  "precio": "159990.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/kawasaki-kle500-abs-1.webp"
+  ],
+  "desc": "Ficha técnica Kawasaki KLE500 ABS: adventure ligera de 451 cc y 51 HP. Cotiza en Ferbel; preaprobación de crédito en 3 min.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/kawasaki-kle500-abs/",
+  "specs": {
+   "Motor": "4 tiempos, bicilíndrico en paralelo, DOHC, enfriado por líquido",
+   "Cilindrada": "451 cc",
+   "Alimentación": "EFI",
+   "Diámetro x Carrera": "70.0 x 58.6 mm",
+   "Potencia": "51 hp a 10,000 RPM",
+   "Torque Máximo": "42.9 Nm a 7,500 RPM",
+   "Arranque": "Eléctrico",
+   "Capacidad de combustible": "15.89 L",
+   "Transmisión": "6 velocidades",
+   "Suspensión delantera": "Horquilla invertida de 43 mm KYB, 210 mm de recorrido",
+   "Suspensión trasera": "Monoamortiguador Uni-Trak, 195 mm de recorrido",
+   "Freno delantero": "Disco de 300 mm, pinza de 2 pistones, ABS",
+   "Freno trasero": "Disco de 230 mm, pinza de 2 pistones, ABS",
+   "Neumático delantero": "IRC GP-410 90/90-21",
+   "Neumático trasero": "IRC GP-410 140/70-17",
+   "Longitud total": "2,301 mm",
+   "Ancho total": "939 mm",
+   "Altura total": "1,404 mm",
+   "Altura del asiento": "871 mm",
+   "Distancia entre ejes": "1,554 mm",
+   "Distancia mínima al suelo": "185 mm",
+   "Peso total con líquidos": "193 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/12/kawasaki-kle500-abs-2027-gris-metallic-carbon-negro-ebony-1024x576.webp"
+  ]
+ },
+ {
+  "id": "kawasaki-klr650",
+  "marca": "Kawasaki",
+  "n": "Kawasaki Kawasaki KLR650",
+  "anio": "2026",
+  "cat": "Doble propósito",
+  "seg": [
+   "seguridad",
+   "rescate",
+   "gobierno"
+  ],
+  "top": 0,
+  "precio": "169990.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/kawasaki-klr650-1.webp"
+  ],
+  "desc": "Ficha técnica Kawasaki KLR650: doble propósito de 652 cc y 40 CV. Cotiza en Ferbel; preaprobación de crédito en 3 min.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/kawasaki-klr650/",
+  "specs": {
+   "Motor": "4 tiempos, monocilíndrico, DOHC",
+   "Cilindrada": "652 cc",
+   "Alimentación": "EFI",
+   "Diámetro x Carrera": "100.0 x 83.0 mm",
+   "Potencia": "40 CV a 6,000 RPM",
+   "Torque Máximo": "53 Nm a 4,500 RPM",
+   "Arranque": "Eléctrico",
+   "Capacidad de combustible": "23 l",
+   "Transmisión": "5 velocidades",
+   "Suspensión delantera": "Horquilla telescópica de 41 mm, 201 mm de recorrido",
+   "Suspensión trasera": "Monoamortiguador Uni-Trak, 203 mm de recorrido",
+   "Freno delantero": "Disco de 300 mm, pinza de 2 pistones, ABS",
+   "Freno trasero": "Disco de 240 mm, ABS",
+   "Neumático delantero": "90/90-21",
+   "Neumático trasero": "130/80-17",
+   "Longitud total": "2,281 mm",
+   "Ancho total": "970 mm",
+   "Altura total": "1,465 mm",
+   "Altura del asiento": "871 mm",
+   "Distancia entre ejes": "1,539 mm",
+   "Distancia mínima al suelo": "211 mm",
+   "Peso total con líquidos": "209 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/12/kawasaki-klr650-2026-negro-metallic-spark-1024x576.webp"
+  ]
+ },
+ {
+  "id": "kawasaki-versys-650-abs",
+  "marca": "Kawasaki",
+  "n": "Kawasaki Kawasaki Versys 650 ABS",
+  "anio": "2027",
+  "cat": "Adventure Touring",
+  "seg": [
+   "seguridad",
+   "gobierno"
+  ],
+  "top": 0,
+  "precio": "205990.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/kawasaki-versys-650-abs-1.webp"
+  ],
+  "desc": "Ficha técnica Kawasaki Versys 650 ABS: adventure touring de 649 cc y 66 HP. Cotiza en Ferbel; preaprobación de crédito en 3 min.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/kawasaki-versys-650-abs/",
+  "specs": {
+   "Motor": "4 tiempos, 2 cilindros, DOHC, 8 válvulas, enfriado por líquido",
+   "Cilindrada": "649 cc",
+   "Alimentación": "EFI",
+   "Diámetro x Carrera": "83.0 x 60.0 mm",
+   "Potencia": "66 hp a 8,500 RPM",
+   "Torque Máximo": "61 Nm a 7,000 RPM",
+   "Arranque": "Eléctrico",
+   "Capacidad de combustible": "20.8 L",
+   "Transmisión": "6 velocidades",
+   "Suspensión delantera": "Horquilla telescópica de 41 mm, 150 mm de recorrido",
+   "Suspensión trasera": "Monoamortiguador, 145 mm de recorrido",
+   "Freno delantero": "Doble disco de 300 mm, pinza de 2 pistones, ABS",
+   "Freno trasero": "Disco de 250 mm, ABS",
+   "Neumático delantero": "120/70 ZR-17",
+   "Neumático trasero": "160/60 ZR-17",
+   "Longitud total": "2,164 mm",
+   "Ancho total": "841 mm",
+   "Altura total": "1,359 mm",
+   "Altura del asiento": "846 mm",
+   "Distancia entre ejes": "1,415 mm",
+   "Distancia mínima al suelo": "170 mm",
+   "Peso total con líquidos": "219 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/12/kawasaki-versys-650-abs-2027-gris-metallic-carbon-negro-metallic-spark-1024x576.webp"
+  ]
+ },
+ {
+  "id": "790-duke",
+  "marca": "KTM",
+  "n": "KTM 790 Duke",
+  "anio": "2026",
+  "cat": "Naked",
+  "seg": [
+   "seguridad"
+  ],
+  "top": 0,
+  "precio": "199200.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/790-duke-1.webp"
+  ],
+  "desc": "Ficha técnica KTM 790 Duke: naked de 799 cc y 95 PS con pantalla TFT y suspensión WP APEX. Cotiza en Ferbel con preaprobación de crédito en 3 minutos.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/790-duke/",
+  "specs": {
+   "Motor": "Bicilíndrico paralelo de 4 tiempos",
+   "Cilindrada": "799 cc",
+   "Alimentación": "EFI",
+   "Potencia": "95 PS",
+   "Torque Máximo": "87 Nm",
+   "Arranque": "Arranque eléctrico",
+   "Capacidad de combustible": "13.5 l",
+   "Transmisión": "6 velocidades",
+   "Suspensión delantera": "WP APEX open cartridge 43mm",
+   "Suspensión trasera": "WP APEX MONOSHOCK",
+   "Freno delantero": "2 pinzas radiales de 4 pistones, disco de freno",
+   "Freno trasero": "Pinza de 1 pistón, disco de freno",
+   "Neumático delantero": "3.5 x 17\"",
+   "Neumático trasero": "5.5 x 17\"",
+   "Altura del asiento": "825 mm",
+   "Distancia entre ejes": "1475 mm",
+   "Distancia mínima al suelo": "186 mm",
+   "Peso total con líquidos": "167 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/09/ktm-790-duke-2026-naranja-lateral-derecha.webp"
+  ]
+ },
+ {
+  "id": "790-adventure",
+  "marca": "KTM",
+  "n": "KTM 790 Adventure",
+  "anio": "2026",
+  "cat": "Doble propósito",
+  "seg": [
+   "seguridad",
+   "rescate"
+  ],
+  "top": 0,
+  "precio": "234199.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/790-adventure-1.png"
+  ],
+  "desc": "Ficha técnica KTM 790 Adventure: doble propósito de 799 cc y 95 PS con ABS en curvas y control de tracción. Cotiza en Ferbel; preaprobación de crédito en 3 min.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/790-adventure/",
+  "specs": {
+   "Motor": "Bicilíndrico paralelo de 4 tiempos",
+   "Cilindrada": "799 cc",
+   "Potencia": "95 PS",
+   "Torque Máximo": "87 Nm",
+   "Capacidad de combustible": "20 L",
+   "Transmisión": "6 marchas",
+   "Suspensión delantera": "WP APEX 43",
+   "Suspensión trasera": "Amortiguador WP APEX",
+   "Freno delantero": "2 pinzas de 4 pistones montadas radialmente, disco de freno",
+   "Freno trasero": "Pinza flotante de 2 pistones, disco de freno",
+   "Neumático delantero": "2.50 x 21\"",
+   "Neumático trasero": "4.50 x 18\"",
+   "Altura del asiento": "840/860 mm",
+   "Distancia entre ejes": "1509 mm",
+   "Distancia mínima al suelo": "233 mm",
+   "Peso total con líquidos": "203 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/08/PHO_BIKE_90_RE_KTM-travel-790-adventure-2025-studio-image-right-side-view_SALL_AEPI_V1.png"
+  ]
+ },
+ {
+  "id": "890-adventure-r",
+  "marca": "KTM",
+  "n": "KTM 890 Adventure R",
+  "anio": "2026",
+  "cat": "Doble propósito",
+  "seg": [
+   "seguridad",
+   "rescate"
+  ],
+  "top": 0,
+  "precio": "329200.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/890-adventure-r-1.png"
+  ],
+  "desc": "Ficha técnica KTM 890 Adventure R: doble propósito de 889 cc y 105 PS, ABS en curvas y control de tracción. Cotiza en Ferbel; preaprobación de crédito en 3 min.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/890-adventure-r/",
+  "specs": {
+   "Motor": "Bicilíndrico paralelo de 4 tiempos",
+   "Cilindrada": "889 cc",
+   "Potencia": "105 PS",
+   "Torque Máximo": "100 Nm",
+   "Capacidad de combustible": "20 L",
+   "Transmisión": "6 marchas",
+   "Suspensión delantera": "WP XPLOR-USD Ø 48 mm, 240 mm de recorrido",
+   "Suspensión trasera": "Monoamortiguador WP XPLOR, 240 mm de recorrido",
+   "Freno delantero": "2 pinzas de 4 pistones montadas radialmente",
+   "Freno trasero": "Pinza flotante de 2 pistones, disco de freno",
+   "Neumático delantero": "2.50 x 21\"",
+   "Neumático trasero": "4.50 x 18\"",
+   "Altura del asiento": "880 mm",
+   "Distancia entre ejes": "1.528 mm",
+   "Distancia mínima al suelo": "263 mm",
+   "Peso total con líquidos": "215 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/08/PHO_BIKE_90_RE_KTM-travel-bikes-890-adventure-r-eu-dakar-winner-logo-us_SALL_AEPI_V1.png"
+  ]
+ },
+ {
+  "id": "kawasaki-versys-1100-se-abs",
+  "marca": "Kawasaki",
+  "n": "Kawasaki Kawasaki Versys 1100 SE ABS",
+  "anio": "2027",
+  "cat": "Adventure Touring",
+  "seg": [
+   "seguridad",
+   "gobierno"
+  ],
+  "top": 0,
+  "precio": "397600.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/kawasaki-versys-1100-se-abs-1.webp"
+  ],
+  "desc": "Ficha técnica Kawasaki Versys 1100 SE ABS: adventure touring tetracilíndrica de 1,099 cc y 133 HP. Cotiza en Ferbel; preaprobación de crédito en 3 min.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/kawasaki-versys-1100-se-abs/",
+  "specs": {
+   "Motor": "4 tiempos, 4 cilindros en línea, DOHC, enfriado por líquido",
+   "Cilindrada": "1099 cc",
+   "Alimentación": "EFI",
+   "Diámetro x Carrera": "77.0 x 59.0 mm",
+   "Potencia": "133 hp a 9,000 RPM",
+   "Torque Máximo": "111.9 Nm a 7,600 RPM",
+   "Arranque": "Eléctrico",
+   "Capacidad de combustible": "20.8 L",
+   "Transmisión": "6 velocidades",
+   "Suspensión delantera": "Horquilla invertida de 43 mm Showa, 150 mm de recorrido",
+   "Suspensión trasera": "Monoamortiguador Horizontal Back-link Showa, 150 mm de recorrido",
+   "Freno delantero": "Doble disco de 310 mm, pinza de 4 pistones radial",
+   "Freno trasero": "Disco de 260 mm",
+   "Neumático delantero": "120/70-17",
+   "Neumático trasero": "180/55-17",
+   "Longitud total": "2,271 mm",
+   "Ancho total": "950 mm",
+   "Altura total": "1,529 mm",
+   "Altura del asiento": "841 mm",
+   "Distancia entre ejes": "1,519 mm",
+   "Distancia mínima al suelo": "150 mm",
+   "Peso total con líquidos": "259 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/12/kawasaki-versys-1100-se-abs-2027-metallic-deep-blue-metallic-carbon-gray-1024x576.webp"
+  ]
+ },
+ {
+  "id": "v-strom-1050-de",
+  "marca": "Suzuki",
+  "n": "Suzuki V-STROM 1050 DE",
+  "anio": "2025",
+  "cat": "Doble propósito",
+  "seg": [
+   "seguridad",
+   "gobierno",
+   "rescate"
+  ],
+  "top": 0,
+  "precio": "340999.00",
+  "antes": null,
+  "fotos": [
+   "img/modelos/v-strom-1050-de-1.webp"
+  ],
+  "desc": "Ficha técnica Suzuki V-Strom 1050 DE: doble propósito de 1037 cc y 106 CV con ABS y quickshifter. Cotiza en Ferbel con preaprobación de crédito en 3 minutos.",
+  "colores": "",
+  "url": "https://ferbelpowersports.com/moto/v-strom-1050-de/",
+  "specs": {
+   "Motor": "4 tiempos, refrigerado por líquido, DOHC, V-Twin 90°",
+   "Cilindrada": "1037 cc",
+   "Alimentación": "EFI",
+   "Diámetro x Carrera": "100 mm x 66 mm",
+   "Potencia": "106 CV",
+   "Arranque": "Eléctrico",
+   "Capacidad de combustible": "20 L",
+   "Transmisión": "6 velocidades",
+   "Suspensión delantera": "Telescópica invertida, muelle helicoidal, amortiguado por aceite",
+   "Suspensión trasera": "Tipo enlace, muelle helicoidal, amortiguado por aceite",
+   "Freno delantero": "Disco doble con Sistema ABS",
+   "Freno trasero": "Disco con sistema ABS desconectable",
+   "Neumático delantero": "Dunlop TRAILMAX MIXTOUR 90/90-21M/C 54H con cámara",
+   "Neumático trasero": "Dunlop TRAILMAX MIXTOUR 150/70R17M/C 69H sin cámara",
+   "Longitud total": "2390 mm",
+   "Ancho total": "960 mm",
+   "Altura total": "1505 mm",
+   "Altura del asiento": "880 mm",
+   "Distancia entre ejes": "1595 mm",
+   "Distancia mínima al suelo": "190 mm",
+   "Peso total con líquidos": "252 kg"
+  },
+  "fotos_origen": [
+   "https://ferbelpowersports.com/wp-content/uploads/2026/08/v-strom-1050.webp"
+  ]
+ },
+ {
   "id": "800mt-x",
   "marca": "CFMOTO",
   "n": "CFMOTO 800MT-X",
@@ -1066,47 +1802,6 @@
   "oculto": true,
   "fotos_origen": [
    "https://ferbelpowersports.com/wp-content/uploads/2026/08/cfmoto-700-mt-g2-multi-touring-catalogo.avif"
-  ]
- },
- {
-  "id": "890-adventure-r",
-  "marca": "KTM",
-  "n": "KTM 890 Adventure R",
-  "anio": "2026",
-  "cat": "Doble propósito",
-  "seg": [
-   "seguridad"
-  ],
-  "top": 0,
-  "precio": "329200.00",
-  "antes": null,
-  "fotos": [
-   "img/modelos/890-adventure-r-1.png"
-  ],
-  "desc": "Ficha técnica KTM 890 Adventure R: doble propósito de 889 cc y 105 PS, ABS en curvas y control de tracción. Cotiza en Ferbel; preaprobación de crédito en 3 min.",
-  "colores": "",
-  "url": "https://ferbelpowersports.com/moto/890-adventure-r/",
-  "specs": {
-   "Motor": "Bicilíndrico paralelo de 4 tiempos",
-   "Cilindrada": "889 cc",
-   "Potencia": "105 PS",
-   "Torque Máximo": "100 Nm",
-   "Capacidad de combustible": "20 L",
-   "Transmisión": "6 marchas",
-   "Suspensión delantera": "WP XPLOR-USD Ø 48 mm, 240 mm de recorrido",
-   "Suspensión trasera": "Monoamortiguador WP XPLOR, 240 mm de recorrido",
-   "Freno delantero": "2 pinzas de 4 pistones montadas radialmente",
-   "Freno trasero": "Pinza flotante de 2 pistones, disco de freno",
-   "Neumático delantero": "2.50 x 21\"",
-   "Neumático trasero": "4.50 x 18\"",
-   "Altura del asiento": "880 mm",
-   "Distancia entre ejes": "1.528 mm",
-   "Distancia mínima al suelo": "263 mm",
-   "Peso total con líquidos": "215 kg"
-  },
-  "oculto": true,
-  "fotos_origen": [
-   "https://ferbelpowersports.com/wp-content/uploads/2026/08/PHO_BIKE_90_RE_KTM-travel-bikes-890-adventure-r-eu-dakar-winner-logo-us_SALL_AEPI_V1.png"
   ]
  }
 ]

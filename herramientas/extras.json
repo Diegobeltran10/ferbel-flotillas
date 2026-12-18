@@ -250,6 +250,9 @@
    "Altura del asiento": "835 mm",
    "Peso en orden de marcha": "216 kg",
    "Tanque": "20 L"
-  }
+  },
+  "fotos_origen": [
+   "fotos/proyectos/vstrom650-2.jpg"
+  ]
  }
 ]

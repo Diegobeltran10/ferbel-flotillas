@@ -29,13 +29,29 @@ MODELOS = {
     "ax4": (["reparto", "gobierno", "agro"], 0),
     "ntorq-125-re": (["reparto"], 0),
     "hlx-150-f-5-gear": (["reparto"], 0),
+    # Agregados 17-dic-2026 (pedido de Diego, por categoría de motor)
+    "fz-s-fi-2-0": (["reparto", "seguridad", "gobierno"], 0),
+    "fz-3-0-fi": (["reparto", "seguridad", "gobierno"], 0),
+    "fz-s4-0-fi-abs": (["reparto", "seguridad", "gobierno"], 0),
+    "230-dual": (["gobierno", "agro", "seguridad"], 0),
+    "250-dual-fi-abs": (["gobierno", "agro", "seguridad"], 0),
+    "gixxer-250-abs": (["seguridad", "gobierno"], 0),
+    "450-nk-g2": (["seguridad", "gobierno"], 0),
+    "kawasaki-versys-x-300-abs": (["seguridad", "gobierno", "rescate"], 0),
+    "kawasaki-kle500-abs": (["seguridad", "gobierno", "rescate"], 0),
+    "kawasaki-klr650": (["seguridad", "rescate", "gobierno"], 0),
+    "kawasaki-versys-650-abs": (["seguridad", "gobierno"], 0),
+    "790-duke": (["seguridad"], 0),
+    "790-adventure": (["seguridad", "rescate"], 0),
+    "890-adventure-r": (["seguridad", "rescate"], 0),
+    "kawasaki-versys-1100-se-abs": (["seguridad", "gobierno"], 0),
+    "v-strom-1050-de": (["seguridad", "gobierno", "rescate"], 0),
 }
 # Motos que entregamos como motopatrulla pero no van en el catálogo: solo se usan
 # para el PDF de cada proyecto (ficha de la moto + MPS + sirena + torreta).
 OCULTOS = {
     "800mt-x": (["rescate", "seguridad"], 0),
     "700mt": (["rescate", "seguridad"], 0),
-    "890-adventure-r": (["seguridad"], 0),
 }
 MODELOS.update(OCULTOS)
 
