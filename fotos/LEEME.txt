@@ -1,0 +1,19 @@
+FOTOS PROPIAS (las de IA de proyectos y motos arregladas)
+Guárdalas en JPG con estos nombres y aparecen solas en la página:
+
+fotos/hero.jpg                          Foto grande de portada (si no existe, usa la del showroom)
+fotos/giros/<giro>.jpg                  seguridad, gobierno, reparto, agro, rescate, electrica
+fotos/flotilla/<modelo>-1.jpg ... -6    Motos arregladas/equipadas de ese modelo (salen en su ficha)
+                                         ej. fotos/flotilla/v-strom-250-sx-1.jpg
+fotos/proyectos/<proyecto>-1.jpg ... -8 Fotos de cada proyecto entregado
+                                         proyectos: gl150, vstrom, fz25, outlander, tracer, rayzr
+
+Claves de modelo: v-strom-250-sx, gl150-cargo, fz25-abs-connected, outlander-500-2x4, outlander-std-500,
+ray-zr, tracer-9-gt, xtz-125-e, yb125, ybr125c-express, gixxer-sf-250, 390-adventure-x, xtz-150,
+cforce-450l, cforce-450, kodiak-450, dr160, burgman-street-125, ax4, ntorq-125-re, hlx-150-f-5-gear, iqube-electrica
+
+ACTUALIZAR PRECIOS Y SPECS desde ferbelpowersports.com (desde la carpeta ferbel-flotillas):
+  python herramientas/sacar_modelos.py
+  python herramientas/bajar_imagenes.py
+  python herramientas/inyectar_datos.py
+Modelos fuera del sitio (Honda GL150 Cargo, Can-Am Outlander): herramientas/extras.json

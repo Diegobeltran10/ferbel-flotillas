@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flotillas y especiales | Ferbel PowerSports</title>
+<meta name="description" content="Flotillas de motos, cuatrimotos y vehículos especiales para empresas y gobierno. Fichas técnicas, equipamiento, licitaciones y postventa en 5 sucursales en CDMX y Edomex.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --rojo:#ff0a00;--naranja:#ff7b22;--negro:#0d0d0d;--g9:#18181b;--g7:#3f3f46;--g5:#71717a;--g4:#a1a1aa;--g3:#d4d4d8;--g2:#e4e4e7;--g1:#f4f4f5;--g0:#fafafa;
+  --r:12px;--sombra:0 1px 2px rgba(0,0,0,.04),0 8px 24px -12px rgba(0,0,0,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:150px}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--negro);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{line-height:1.12;letter-spacing:-.02em;font-weight:700}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font-family:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 28px}
+.ic{width:18px;height:18px;flex-shrink:0;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.no-scroll::-webkit-scrollbar{display:none}.no-scroll{scrollbar-width:none}
+
+/* ===== Botones ===== */
+.btn{--h:48px;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:var(--h);padding:0 22px;border-radius:6px;border:1px solid transparent;
+  font-size:15px;font-weight:600;letter-spacing:.005em;cursor:pointer;white-space:nowrap;transition:transform .15s ease,box-shadow .2s ease,background-color .2s,border-color .2s,color .2s}
+.btn .ic{transition:transform .2s ease}
+.btn:hover .ic-mover{transform:translateX(3px)}
+.btn:active{transform:translateY(1px)}
+.btn-primario{color:#fff;background:radial-gradient(circle at 50% 0%,var(--naranja) 0,rgba(255,123,34,0) 100%),var(--rojo);box-shadow:0 8px 20px -8px rgba(255,10,0,.65),inset 0 1px 0 rgba(255,255,255,.18)}
+.btn-primario:hover{box-shadow:0 12px 26px -8px rgba(255,10,0,.75),inset 0 1px 0 rgba(255,255,255,.25);transform:translateY(-1px)}
+.btn-oscuro{color:#fff;background:var(--negro)}.btn-oscuro:hover{background:#27272a;transform:translateY(-1px)}
+.btn-claro{color:var(--negro);background:#fff}.btn-claro:hover{background:var(--g1);transform:translateY(-1px)}
+.btn-borde{color:var(--negro);background:#fff;border-color:var(--g3)}.btn-borde:hover{border-color:var(--negro)}
+.btn-vidrio{color:#fff;background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.35);backdrop-filter:blur(8px)}.btn-vidrio:hover{background:rgba(255,255,255,.2)}
+.btn-sm{--h:40px;padding:0 16px;font-size:14px}
+.btn-xs{--h:34px;padding:0 12px;font-size:13px;gap:6px}
+.btn-bloque{width:100%}
+.contador{min-width:22px;height:22px;padding:0 6px;border-radius:11px;background:#fff;color:var(--rojo);font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
+
+/* ===== Header (como el sitio) ===== */
+.header{position:fixed;top:16px;left:0;right:0;z-index:60;transition:top .25s}
+.barra{display:flex;align-items:center;gap:8px;background:#fff;border-radius:10px;padding:8px 10px 8px 18px;box-shadow:0 10px 30px -12px rgba(0,0,0,.35)}
+.barra .logo{height:52px;width:auto;margin-right:14px}
+.menu{display:flex;gap:2px;flex:1;overflow-x:auto}
+.menu a{font-size:14px;font-weight:500;padding:10px 12px;border-radius:6px;white-space:nowrap;color:var(--g9);position:relative}
+.menu a:hover{background:var(--g1)}
+.menu a.activo{color:var(--rojo);font-weight:600}
+.menu a.activo::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:2px;border-radius:2px;background:var(--rojo)}
+.header.chico{top:8px}
+
+/* ===== Hero ===== */
+.hero{position:relative;color:#fff;padding:170px 0 0;overflow:hidden;background:#0b0b0b}
+.hero-bg{position:absolute;inset:0;background:url('fotos/hero.jpg') center/cover,url('img/hero-showroom.webp') center/cover}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(8,8,8,.92) 0%,rgba(8,8,8,.72) 42%,rgba(8,8,8,.25) 100%),linear-gradient(0deg,rgba(8,8,8,.9) 0%,rgba(8,8,8,0) 40%)}
+.hero .wrap{position:relative;z-index:2}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:end}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);padding:7px 12px;border-radius:30px;backdrop-filter:blur(6px)}
+.kicker i{width:7px;height:7px;border-radius:50%;background:var(--rojo);box-shadow:0 0 0 4px rgba(255,10,0,.25)}
+.hero h1{font-size:clamp(38px,5vw,64px);margin:22px 0 18px;max-width:760px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--naranja),var(--rojo));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:19px;color:#d4d4d8;max-width:600px}
+.hero .acciones{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.top-card{background:rgba(255,255,255,.96);color:var(--negro);border-radius:14px;padding:18px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);margin-bottom:8px}
+.top-card .et{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--rojo)}
+.top-card img{height:170px;width:100%;object-fit:contain;margin:6px 0}
+.top-card h4{font-size:18px}
+.top-card .sub{font-size:13px;color:var(--g5)}
+.top-card .fila{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:64px;border-top:1px solid rgba(255,255,255,.14)}
+.stats div{padding:26px 24px 30px 0}
+.stats b{display:block;font-size:34px;font-weight:800;letter-spacing:-.03em}
+.stats span{font-size:14px;color:#a1a1aa}
+
+/* ===== Navegación de sección (sin barra de scroll) ===== */
+.secnav{position:sticky;top:92px;z-index:50;display:flex;justify-content:center;pointer-events:none;margin-top:-26px}
+.secnav nav{pointer-events:auto;display:flex;gap:2px;padding:5px;background:rgba(255,255,255,.88);backdrop-filter:saturate(1.6) blur(14px);border:1px solid var(--g2);border-radius:40px;box-shadow:var(--sombra);overflow-x:auto;max-width:calc(100% - 32px)}
+.secnav a{font-size:13.5px;font-weight:600;padding:9px 16px;border-radius:30px;white-space:nowrap;color:var(--g7);transition:.2s}
+.secnav a:hover{color:var(--negro);background:var(--g1)}
+.secnav a.on{background:var(--negro);color:#fff}
+
+/* ===== Marcas ===== */
+.marcas{padding:64px 0 10px}
+.marcas p{text-align:center;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--g5);margin-bottom:22px}
+.marcas-fila{display:grid;grid-template-columns:repeat(12,1fr);align-items:center;gap:18px}
+.marcas-fila span{height:46px;display:flex;align-items:center;justify-content:center}
+.marcas-fila img{max-height:34px;max-width:100%;width:auto;object-fit:contain;opacity:.7;filter:grayscale(1);transition:.2s}
+.marcas-fila img:hover{opacity:1;filter:none}
+
+/* ===== Secciones ===== */
+section{padding:96px 0}
+.cabeza{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+.cabeza h2{font-size:clamp(30px,3.4vw,44px);max-width:720px}
+.cabeza p{color:var(--g5);max-width:600px;margin-top:12px;font-size:17px}
+.eyebrow{display:inline-block;color:var(--rojo);font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+.fondo{background:var(--g0)}
+.oscuro{background:#0b0b0b;color:#fff}.oscuro .cabeza p{color:#a1a1aa}
+
+/* Segmentos */
+.segs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.seg{position:relative;border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--g2);cursor:pointer;min-height:300px;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.seg:hover{transform:translateY(-4px);box-shadow:0 24px 40px -24px rgba(0,0,0,.35)}
+.seg .foto{flex:1;position:relative;min-height:190px}
+.seg .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.seg .foto img.contain{object-fit:contain;padding:18px 28px 0;inset:0}
+.seg .txt{padding:18px 20px 20px;background:#fff;border-top:1px solid var(--g2)}
+.seg h3{font-size:19px;display:flex;justify-content:space-between;align-items:center}
+.seg h3 .ic{color:var(--rojo);transition:transform .2s}.seg:hover h3 .ic{transform:translateX(4px)}
+.seg p{font-size:14px;color:var(--g5);margin-top:4px}
+.seg .n{position:absolute;top:14px;left:14px;font-size:12px;font-weight:700;background:#fff;border-radius:20px;padding:4px 10px;box-shadow:var(--sombra)}
+
+/* Catálogo */
+.herr{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:26px;flex-wrap:wrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{height:38px;padding:0 16px;border-radius:30px;border:1px solid var(--g3);background:#fff;font-size:14px;font-weight:500;cursor:pointer;transition:.15s;color:var(--g7)}
+.chip:hover{border-color:var(--negro);color:var(--negro)}
+.chip.on{background:var(--negro);border-color:var(--negro);color:#fff}
+.select{height:38px;border:1px solid var(--g3);border-radius:8px;padding:0 12px;font-size:14px;background:#fff;font-family:inherit}
+.modelos{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--g2);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .25s,transform .25s}
+.card:hover{box-shadow:0 24px 44px -26px rgba(0,0,0,.35);transform:translateY(-3px)}
+.card .img{position:relative;height:210px;background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;border-bottom:1px solid var(--g1)}
+.card .img img{max-height:180px;width:auto;max-width:88%;object-fit:contain;transition:transform .35s}
+.card:hover .img img{transform:scale(1.04)}
+.badge{position:absolute;top:12px;left:12px;font-size:11.5px;font-weight:700;color:#fff;padding:5px 10px;border-radius:20px;background:radial-gradient(circle at 50% 0%,var(--naranja),rgba(255,123,34,0)),var(--rojo);display:inline-flex;gap:5px;align-items:center}
+.badge.promo{left:auto;right:12px;background:#6d28d9}
+.card .cuerpo{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card .marca{font-size:12.5px;color:var(--g5);font-weight:600}
+.card h3{font-size:19px}
+.precio .antes{font-size:13px;color:var(--g4);text-decoration:line-through;margin-right:6px}
+.precio b{font-size:20px;letter-spacing:-.02em}
+.precio small{font-size:11px;color:var(--g5);font-weight:600;margin-left:3px}
+.precio .cot{font-size:15px;font-weight:700;color:var(--g7)}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tags span{font-size:12px;background:var(--g1);color:var(--g7);padding:4px 9px;border-radius:6px;font-weight:500}
+.card .acc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto;padding-top:8px}
+.card .acc .ancho{grid-column:1/-1}
+.card .acc .btn{min-width:0;overflow:hidden}
+
+/* Servicios / equipamiento */
+.servicios{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#262626;border:1px solid #262626;border-radius:16px;overflow:hidden;margin-bottom:56px}
+.serv{background:#111;padding:26px}
+.serv .ic{width:28px;height:28px;color:var(--naranja);margin-bottom:16px;stroke-width:1.6}
+.serv h4{font-size:17px;margin-bottom:6px}
+.serv p{font-size:14px;color:#a1a1aa}
+.equip{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.eq{border:1px solid #262626;border-radius:14px;padding:22px;background:linear-gradient(180deg,#141414,#0e0e0e);transition:border-color .2s}
+.eq:hover{border-color:#3f3f46}
+.eq .bola{width:44px;height:44px;border-radius:10px;background:rgba(255,10,0,.12);border:1px solid rgba(255,10,0,.3);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.eq .bola .ic{color:var(--naranja);width:22px;height:22px;stroke-width:1.7}
+.eq h4{font-size:16px;margin-bottom:6px}
+.eq p{font-size:13.5px;color:#a1a1aa}
+
+/* Federal Signal */
+.fs-logo{height:38px;width:auto}.fs-logo.m3{height:22px}.fs-sello .esc img{width:100%;height:100%;object-fit:contain}
+.fs-tira{display:flex;justify-content:center;margin-top:26px}
+.fs-tira a{display:inline-flex;align-items:center;gap:14px;padding:10px 12px 10px 18px;border:1px solid var(--g2);border-radius:40px;background:#fff;box-shadow:var(--sombra);font-size:14px;color:var(--g7);transition:.2s}
+.fs-tira a:hover{border-color:#0b1f45}
+.fs-marca{font-weight:900;letter-spacing:.08em;color:#0b1f45;font-size:15px;white-space:nowrap}
+.fs-marca i{font-style:normal;color:#c8102e}
+.fs-tira .pill{background:#0b1f45;color:#fff;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:20px}
+#federal{background:linear-gradient(180deg,#f4f6fa,#fff 420px)}
+.fs-cab{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:end;margin-bottom:40px}
+.fs-sello{display:flex;gap:18px;align-items:center;background:#0b1f45;color:#fff;border-radius:16px;padding:22px 24px;box-shadow:0 20px 40px -18px rgba(11,31,69,.6)}
+.fs-sello .esc{width:84px;height:84px;flex:none;border-radius:14px;background:#fff;padding:8px;display:flex;align-items:center;justify-content:center}
+.fs-sello .esc .ic{width:28px;height:28px;color:#fff}
+.fs-sello b{display:block;font-size:17px;margin-bottom:2px}
+.fs-sello span{font-size:13.5px;color:#c7d2e6}
+.fs-sello .fs-marca{color:#fff;font-size:13px}
+.eqp{margin:34px 0 30px}
+.eqp-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.eqp-tabs button{border:1px solid var(--g2);background:#fff;border-radius:30px;padding:10px 18px;font:600 14px/1 inherit;color:var(--g7);cursor:pointer;transition:.2s}
+.eqp-tabs button.on{background:#0b1f45;border-color:#0b1f45;color:#fff}
+.eqp-panel{display:grid;grid-template-columns:1.05fr 1fr;gap:34px;align-items:center;background:#fff;border:1px solid var(--g2);border-radius:18px;padding:18px}
+.eqp-panel img{width:100%;height:380px;object-fit:cover;border-radius:12px;display:block}
+.eqp-panel .tag{font-size:13px;font-weight:700;color:var(--rojo);letter-spacing:.02em}
+.eqp-panel h3{font-size:30px;line-height:1.1;letter-spacing:-.02em;margin:6px 0 12px;text-transform:uppercase}
+.eqp-panel p{color:var(--g5);font-size:15px;margin:0 0 16px}
+.eqp-panel ul{list-style:none;padding:0;margin:0 0 20px;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.eqp-panel li{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:#111;padding-left:22px;position:relative}
+.eqp-panel li:before{content:"";position:absolute;left:0;top:3px;width:12px;height:12px;border-radius:3px;background:var(--rojo)}
+.eqp-panel .btns{display:flex;gap:10px;flex-wrap:wrap}
+@media (max-width:820px){.eqp-panel{grid-template-columns:1fr}.eqp-panel img{height:260px}.eqp-panel ul{grid-template-columns:1fr}}
+.fs-num{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.fs-num div{background:#fff;border:1px solid var(--g2);border-radius:12px;padding:14px 16px}
+.fs-num b{display:block;font-size:24px;letter-spacing:-.02em}
+.fs-num span{font-size:12.5px;color:var(--g5)}
+.fs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.fsc{background:#fff;border:1px solid var(--g2);border-radius:16px;padding:22px;display:flex;flex-direction:column;transition:.2s}
+.fsc:hover{border-color:#b6c2d9;box-shadow:0 18px 36px -20px rgba(11,31,69,.35);transform:translateY(-2px)}
+.fsc .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.fsc .luz{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,rgba(200,16,46,.12),rgba(11,31,69,.14));border:1px solid #dde3ee}
+.fsc .luz .ic{width:22px;height:22px;color:#0b1f45}
+.fsc .cod{font:600 12px/1 ui-monospace,SFMono-Regular,Consolas,monospace;background:var(--g1);border:1px solid var(--g2);padding:6px 9px;border-radius:6px;color:var(--g7)}
+.fsc .cat{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#c8102e;margin-bottom:6px}
+.fsc h4{font-size:17px;margin-bottom:8px;line-height:1.3}
+.fsc p{font-size:14px;color:var(--g5);margin-bottom:14px}
+.fsc ul{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:6px;font-size:13px;color:var(--g7)}
+.fsc li{display:flex;gap:8px}.fsc li::before{content:"";width:5px;height:5px;border-radius:50%;background:#0b1f45;margin-top:7px;flex:none}
+.fsc .acc{margin-top:auto;display:flex;gap:8px}
+.fsc .acc .btn{flex:1;min-width:0}
+.kits{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:56px}
+.kit{background:#0b1f45;color:#fff;border-radius:18px;padding:28px;position:relative;overflow:hidden}
+.kit.rojo{background:linear-gradient(135deg,#7f0d1c,#c8102e)}
+.kit::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.06)}
+.kit .et{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+.kit h3{font-size:24px;margin:8px 0 14px}
+.kit ol{margin:0 0 22px;padding-left:18px;display:grid;gap:7px;font-size:14px;color:rgba(255,255,255,.86)}
+.kit ol code{font:600 12px ui-monospace,Consolas,monospace;background:rgba(255,255,255,.12);padding:2px 6px;border-radius:4px;margin-right:4px}
+.kit .btns{display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:1}
+.bomb{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;margin-top:72px;background:#fff;border:1px solid var(--g2);border-radius:22px;padding:28px;box-shadow:var(--sombra)}
+.bomb .fotos{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:440px}
+.bomb .fotos div{border-radius:14px;overflow:hidden;cursor:pointer;background:var(--g1)}
+.bomb .fotos div:first-child{grid-row:span 2}
+.bomb .fotos img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.bomb .fotos div:hover img{transform:scale(1.04)}
+.bomb h3{font-size:30px;letter-spacing:-.02em;margin:6px 0 12px;line-height:1.15}
+.bomb p{color:var(--g5);margin-bottom:18px}
+.bomb .lista{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;margin-bottom:22px;font-size:14px}
+.bomb .lista div{display:flex;gap:8px;align-items:flex-start}
+.bomb .lista .ic{width:18px;height:18px;color:#c8102e;flex:none;margin-top:2px}
+.bomb .datos{display:flex;gap:28px;margin-bottom:22px;padding:16px 0;border-top:1px solid var(--g2);border-bottom:1px solid var(--g2)}
+.bomb .datos b{display:block;font-size:22px}.bomb .datos span{font-size:12.5px;color:var(--g5)}
+.fs-nota{font-size:12.5px;color:var(--g5);margin-top:18px}
+@media (max-width:1080px){.fs-cab,.bomb,.kits{grid-template-columns:1fr}.fs-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.fs-grid,.bomb .lista,.fs-num{grid-template-columns:1fr}.bomb .fotos{height:320px}.bomb{padding:16px}}
+
+/* Descargas */
+.desc{display:grid;grid-template-columns:270px 1fr;gap:28px}
+.cats{display:flex;flex-direction:column;gap:4px;position:sticky;top:160px;align-self:start}
+.cats button{display:flex;justify-content:space-between;align-items:center;text-align:left;background:none;border:0;padding:12px 14px;border-radius:8px;font-size:14.5px;font-weight:500;cursor:pointer;color:var(--g7)}
+.cats button:hover{background:var(--g1)}
+.cats button.on{background:#fff;color:var(--negro);font-weight:600;box-shadow:var(--sombra)}
+.cats button small{font-size:12px;color:var(--g5);background:var(--g1);border-radius:20px;padding:1px 8px}
+.buscar{position:relative;margin-bottom:16px}
+.buscar input{width:100%;height:50px;padding:0 16px 0 46px;border:1px solid var(--g3);border-radius:10px;font-size:15px;font-family:inherit;background:#fff}
+.buscar input:focus{outline:none;border-color:var(--negro);box-shadow:0 0 0 4px rgba(0,0,0,.06)}
+.buscar .ic{position:absolute;left:16px;top:16px;color:var(--g5)}
+.doc{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--g2);border-radius:12px;padding:12px 14px;margin-bottom:10px;transition:border-color .2s}
+.doc:hover{border-color:var(--g3)}
+.doc input{width:18px;height:18px;accent-color:var(--rojo)}
+.doc .mini{width:64px;height:48px;border-radius:8px;background:var(--g1);display:flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0}
+.doc .mini img{max-height:44px;object-fit:contain}
+.doc .tipo{width:46px;height:52px;flex-shrink:0;border-radius:6px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:7px;font-size:10.5px;font-weight:800;color:#fff;background:var(--rojo);clip-path:polygon(0 0,72% 0,100% 22%,100% 100%,0 100%)}
+.doc .tipo.csv{background:#15803d}.doc .tipo.mail{background:var(--g7)}
+.doc .info{flex:1;min-width:0}
+.doc h4{font-size:15px;font-weight:600;letter-spacing:0}
+.doc p{font-size:12.5px;color:var(--g5)}
+.doc .of{font-size:11px;font-weight:700;color:#15803d;background:#dcfce7;border-radius:4px;padding:1px 6px;margin-left:6px}
+.pie-desc{display:flex;justify-content:space-between;align-items:center;margin-top:16px;color:var(--g5);font-size:14px;gap:12px;flex-wrap:wrap}
+
+/* Proyectos */
+.proys{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.proy{border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--g2);cursor:pointer;transition:.25s}
+.proy:hover{transform:translateY(-4px);box-shadow:0 24px 44px -26px rgba(0,0,0,.35)}
+.collage{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:3px;height:250px;background:var(--g2)}
+.collage .c{position:relative;background:#fff;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.collage .c:first-child{grid-row:1/3}
+.collage.una{grid-template-columns:1fr}
+.collage.dos{grid-template-columns:1fr 1fr;grid-template-rows:1fr}
+.collage.dos .c:first-child{grid-row:auto}
+.collage.dos .c:nth-child(3){display:none}
+.collage.una .c:not(:first-child){display:none}
+.collage .c img{width:100%;height:100%;object-fit:cover}
+.collage .c img.contain{object-fit:contain;padding:10px}
+.collage .mas{position:absolute;inset:0;background:rgba(0,0,0,.55);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:17px;gap:6px}
+.proy .cuerpo{padding:20px}
+.proy .seg-tag{font-size:12px;font-weight:700;color:var(--rojo);letter-spacing:.06em;text-transform:uppercase}
+.proy h3{font-size:19px;margin:6px 0 10px}
+.datos{display:flex;gap:18px;border-top:1px solid var(--g1);padding-top:12px;margin-top:12px}
+.datos div{font-size:12px;color:var(--g5)}
+.datos b{display:block;font-size:17px;color:var(--negro)}
+.galeria{columns:4 240px;column-gap:12px;margin-top:28px}
+.galeria .g{break-inside:avoid;margin-bottom:12px;border-radius:12px;overflow:hidden;background:#fff;border:1px solid var(--g2);cursor:zoom-in}
+.galeria .g img{width:100%;transition:transform .4s}
+.galeria .g:hover img{transform:scale(1.03)}
+.galeria .g.contain img{padding:14px;height:200px;object-fit:contain}
+
+/* Notas */
+.notas{display:grid;grid-template-columns:1.3fr 1fr;gap:24px}
+.nota{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--g2);transition:.25s}
+.nota:hover{box-shadow:0 24px 44px -26px rgba(0,0,0,.35)}
+.nota .im{aspect-ratio:16/9;overflow:hidden}.nota .im img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.nota:hover .im img{transform:scale(1.04)}
+.nota .cuerpo{padding:22px}
+.cat{font-size:12px;color:var(--rojo);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.nota h3{margin:8px 0;font-size:22px}
+.nota p{font-size:15px;color:var(--g5)}
+.lista-notas{display:flex;flex-direction:column;gap:14px}
+.nota-h{display:grid;grid-template-columns:150px 1fr;background:#fff;border:1px solid var(--g2);border-radius:14px;overflow:hidden;transition:.2s}
+.nota-h:hover{border-color:var(--g3);box-shadow:var(--sombra)}
+.nota-h img{width:100%;height:100%;object-fit:cover;min-height:112px}
+.nota-h .cuerpo{padding:14px 16px}
+.nota-h h4{font-size:15.5px;margin:5px 0;letter-spacing:-.01em}
+.nota-h p{font-size:12.5px;color:var(--g5)}
+
+/* Proceso */
+.pasos{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.paso{position:relative;padding:26px;border-radius:16px;border:1px solid var(--g2);background:#fff}
+.paso .num{font-size:13px;font-weight:800;color:#fff;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 0%,var(--naranja),rgba(255,123,34,0)),var(--rojo);margin-bottom:16px}
+.paso h4{font-size:18px;margin-bottom:6px}
+.paso p{font-size:14px;color:var(--g5)}
+
+/* Cotizador */
+.cotiz{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.cotiz h2{font-size:clamp(32px,3.6vw,46px);margin-bottom:20px}
+.ventajas li{list-style:none;display:flex;gap:14px;margin-bottom:20px}
+.ventajas .ok{width:26px;height:26px;border-radius:50%;background:rgba(255,10,0,.15);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ventajas .ok .ic{width:14px;height:14px;color:var(--naranja);stroke-width:3}
+.ventajas b{display:block;font-size:16px}
+.ventajas span{color:#a1a1aa;font-size:14.5px}
+.contacto-dir{margin-top:30px;padding-top:24px;border-top:1px solid #262626;display:grid;gap:10px;color:#d4d4d8;font-size:15px}
+.contacto-dir a{display:flex;gap:10px;align-items:center}.contacto-dir .ic{color:var(--naranja)}
+.form{background:#fff;color:var(--negro);border-radius:18px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:16px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.form h3{grid-column:1/-1;font-size:22px}
+.form label{font-size:13px;font-weight:600;display:flex;flex-direction:column;gap:7px;color:var(--g7)}
+.form .ancho{grid-column:1/-1}
+.form input,.form select,.form textarea{height:46px;padding:0 14px;border:1px solid var(--g3);border-radius:8px;font-size:15px;font-family:inherit;color:var(--negro);background:#fff}
+.form textarea{height:auto;padding:12px 14px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--negro);box-shadow:0 0 0 4px rgba(0,0,0,.06)}
+.carrito{background:var(--g0);border:1px dashed var(--g3);border-radius:12px;padding:14px 16px}
+.carrito .tit{display:flex;justify-content:space-between;font-size:14px;font-weight:700;margin-bottom:4px}
+.item{display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--g2);font-size:14px}
+.item:last-child{border:0}
+.item img{width:52px;height:38px;object-fit:contain;background:#fff;border-radius:6px}
+.item span{flex:1;font-weight:500}
+.item input{width:72px;height:36px}
+.item button{background:none;border:0;cursor:pointer;color:var(--g5);width:30px;height:30px;border-radius:6px}
+.item button:hover{background:var(--g1);color:var(--negro)}
+.vacio{font-size:13.5px;color:var(--g5)}
+
+/* FAQ */
+.faq{max-width:880px;margin:0 auto}
+details{border-bottom:1px solid var(--g2)}
+summary{font-weight:600;font-size:17.5px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;padding:22px 0;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary .ic{transition:transform .25s;color:var(--g5)}
+details[open] summary .ic{transform:rotate(45deg);color:var(--rojo)}
+details p{padding:0 0 22px;color:var(--g5);font-size:15.5px;max-width:760px}
+
+/* CTA final + footer */
+.cta{border-radius:22px;padding:56px;color:#fff;background:radial-gradient(120% 140% at 100% 0%,rgba(255,123,34,.55),rgba(255,10,0,0) 55%),linear-gradient(120deg,#151515,#0b0b0b);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.cta h2{font-size:clamp(28px,3vw,40px);max-width:620px}
+.cta p{color:#d4d4d8;margin-top:10px}
+footer{background:#0b0b0b;color:#a1a1aa;padding:70px 0 30px;font-size:14px;margin-top:96px}
+.pie{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:36px}
+.pie .logo-blanco{background:#fff;border-radius:10px;padding:8px 14px;display:inline-block;margin-bottom:16px}
+.pie .logo-blanco img{height:44px}
+footer h5{color:#fff;font-size:14px;margin-bottom:14px}
+footer li{list-style:none;margin-bottom:9px}
+footer a:hover{color:#fff}
+.pie-b{border-top:1px solid #222;margin-top:48px;padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px}
+
+/* Modales */
+.modal{position:fixed;inset:0;background:rgba(9,9,11,.72);backdrop-filter:blur(4px);z-index:100;display:none;align-items:center;justify-content:center;padding:24px}
+.modal.on{display:flex;animation:fade .2s}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.caja{background:#fff;border-radius:20px;max-width:1040px;width:100%;max-height:92vh;overflow:auto;position:relative;animation:sube .25s ease}
+@keyframes sube{from{transform:translateY(14px);opacity:.6}to{transform:none;opacity:1}}
+.cerrar{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:1px solid var(--g2);background:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:5}
+.cerrar:hover{background:var(--g1)}
+.ficha{display:grid;grid-template-columns:1.05fr 1fr}
+.ficha .galer{background:var(--g0);padding:30px;display:flex;flex-direction:column;gap:14px;border-right:1px solid var(--g2)}
+.ficha .principal{height:360px;display:flex;align-items:center;justify-content:center;background:#fff;border-radius:14px;border:1px solid var(--g2);overflow:hidden}
+.ficha .principal img{max-height:330px;max-width:92%;object-fit:contain}
+.ficha .principal img.cover{max-height:none;max-width:none;width:100%;height:100%;object-fit:cover}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap}
+.thumbs button{width:74px;height:56px;border-radius:8px;border:1px solid var(--g2);background:#fff;cursor:pointer;padding:3px;overflow:hidden}
+.thumbs button img{width:100%;height:100%;object-fit:contain}
+.thumbs button.on{border:2px solid var(--rojo)}
+.ficha .det{padding:34px 34px 30px}
+.ficha .det h2{font-size:30px;margin:4px 0 8px}
+.ficha .desc-m{color:var(--g5);font-size:14.5px;margin:10px 0 0}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--g2);margin:20px 0 10px}
+.tabs button{background:none;border:0;padding:11px 12px;font-weight:600;font-size:14px;cursor:pointer;border-bottom:2px solid transparent;color:var(--g5);margin-bottom:-1px}
+.tabs button.on{color:var(--negro);border-color:var(--rojo)}
+.tabla{width:100%;border-collapse:collapse;font-size:14px}
+.tabla td{padding:10px 0;border-bottom:1px solid var(--g1);vertical-align:top}
+.tabla td:first-child{color:var(--g5);width:44%;padding-right:12px}
+.tp{max-height:300px;overflow:auto}
+.ficha .botones{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.lb{background:rgba(5,5,5,.94)}
+.lb .contenido{width:min(1120px,100%);color:#fff;text-align:center}
+.lb .grande{height:min(68vh,640px);display:flex;align-items:center;justify-content:center;background:#141414;border-radius:14px;overflow:hidden}
+.lb .grande img,.lb .grande video{max-width:100%;max-height:100%;object-fit:contain}
+.collage .vid{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.7);color:#fff;font-size:12.5px;font-weight:700;padding:5px 10px;border-radius:999px;display:flex;gap:6px;align-items:center}
+.vids-cab{display:flex;justify-content:space-between;align-items:baseline;margin-top:34px}
+.vids-cab h4{font-size:20px}
+.vids-cab span{font-size:13.5px;color:var(--g5)}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:10px;margin-top:14px}
+.vids button{position:relative;border:0;padding:0;border-radius:12px;overflow:hidden;cursor:pointer;aspect-ratio:9/12;background:#111}
+.vids img{width:100%;height:100%;object-fit:cover;opacity:.85;transition:.3s}
+.vids button:hover img{opacity:1;transform:scale(1.04)}
+.vids .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.vids .play span{width:46px;height:46px;border-radius:50%;background:rgba(255,10,0,.92);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+.vids .play span:after{content:"";border-left:14px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.lb .nav{display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:12px}
+.lb .nav span{color:#a1a1aa;font-size:14px}
+.lb .cerrar{background:#1f1f1f;border-color:#333;color:#fff}
+.toast{position:fixed;bottom:26px;left:50%;transform:translate(-50%,140px);background:var(--negro);color:#fff;padding:14px 18px;border-radius:12px;font-size:14px;z-index:200;transition:transform .35s cubic-bezier(.2,.9,.3,1.2);box-shadow:0 20px 40px -12px rgba(0,0,0,.45);display:flex;gap:10px;align-items:center;max-width:92vw}
+.toast.on{transform:translate(-50%,0)}
+.toast .ic{color:#4ade80}
+.demo{position:fixed;left:16px;bottom:16px;z-index:70;font-size:11.5px;font-weight:600;color:var(--g7);background:rgba(255,255,255,.92);border:1px solid var(--g2);border-radius:20px;padding:6px 12px;box-shadow:var(--sombra);backdrop-filter:blur(8px)}
+
+@media (max-width:1080px){
+  .marcas-fila{grid-template-columns:repeat(6,1fr)}
+  .menu{display:none}.barra{justify-content:space-between}
+  .hero-grid,.notas,.cotiz,.ficha,.desc{grid-template-columns:1fr}
+  .top-card{display:none}
+  .segs,.proys{grid-template-columns:1fr 1fr}
+  .equip,.servicios,.pasos{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .pie{grid-template-columns:1fr 1fr}
+  .cats{position:static;flex-direction:row;overflow-x:auto}
+  .ficha .galer{border-right:0;border-bottom:1px solid var(--g2)}
+  .secnav{top:84px}
+}
+@media (max-width:640px){
+  .wrap{padding:0 18px}
+  .segs,.proys,.equip,.servicios,.pasos{grid-template-columns:1fr}
+  .form{grid-template-columns:1fr;padding:22px}
+  .barra .logo{height:38px}
+  .barra .btn .txt-largo{display:none}
+  .cta{padding:32px}
+  section{padding:72px 0}
+}
+</style>
+</head>
+<body>
+
+<!-- Iconos -->
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-bajar" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+  <symbol id="i-mas" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-lista" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+  <symbol id="i-buscar" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+  <symbol id="i-carrito" viewBox="0 0 24 24"><path d="M4 5h2l2 10h10l2-7H7"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></symbol>
+  <symbol id="i-sirena" viewBox="0 0 24 24"><path d="M7 18v-6a5 5 0 0110 0v6M5 18h14v3H5zM12 3v2M4.5 6l1.4 1.4M19.5 6l-1.4 1.4"/></symbol>
+  <symbol id="i-caja" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4-9-4zM3 7v10l9 4 9-4V7M12 11v10"/></symbol>
+  <symbol id="i-pincel" viewBox="0 0 24 24"><path d="M14 4l6 6-9 9H5v-6l9-9zM12 6l6 6"/></symbol>
+  <symbol id="i-gps" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-campo" viewBox="0 0 24 24"><path d="M3 20h18M6 20V10l6-5 6 5v10M10 20v-5h4v5"/></symbol>
+  <symbol id="i-cruz" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></symbol>
+  <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/></symbol>
+  <symbol id="i-llave" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.6 2.6-2.4-.6-.6-2.4 2.6-2.6z"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V3h9l9 9-9 9-9-9z"/><circle cx="7.5" cy="7.5" r="1.5"/></symbol>
+  <symbol id="i-llavero" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2M3 13h18"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H6v18h12V7l-4-4zM14 3v4h4M9 13h6M9 17h6"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-foto" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 5l1.5-2h5L16 5"/></symbol>
+  <symbol id="i-externo" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"/></symbol>
+  <symbol id="i-trofeo" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 01-8 0V4zM8 6H4v1a4 4 0 004 4M16 6h4v1a4 4 0 01-4 4M12 13v4M8 21h8M9 17h6v4H9z"/></symbol>
+</svg>
+<script>function ic(n,c=""){return `<svg class="ic ${c}"><use href="#i-${n}"/></svg>`}</script>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="wrap">
+    <div class="barra">
+      <a href="https://ferbelpowersports.com/" aria-label="Ferbel PowerSports"><img class="logo" src="img/logo-ferbel.svg" alt="Ferbel PowerSports"></a>
+      <nav class="menu no-scroll">
+        <a href="https://ferbelpowersports.com/">Inicio</a>
+        <a href="https://ferbelpowersports.com/#marcas">Nuestras marcas</a>
+        <a href="https://ferbelpowersports.com/seminuevos/">Seminuevos</a>
+        <a class="activo" href="#top">Flotillas y especiales</a>
+        <a href="https://ferbelpowersports.com/postventa/">Postventa</a>
+        <a href="https://ferbelpowersports.com/sucursales/">Sucursales</a>
+        <a href="https://ferbelpowersports.com/nosotros/">Nosotros</a>
+        <a href="https://ferbelpowersports.com/blog/">Noticias y eventos</a>
+      </nav>
+      <a class="btn btn-primario" href="#cotizar"><span class="txt-largo">Cotizar flotilla</span><span class="contador" id="contador">0</span></a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top" style="padding-bottom:0">
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="kicker"><i></i>Flotillas · Gobierno · Empresas</span>
+        <h1>Flotillas y vehículos especiales <em>listos para trabajar</em></h1>
+        <p class="lead">Motos de trabajo, patrullas y cuatrimotos con equipamiento especial, precio por volumen, apoyo en licitaciones y postventa en nuestras 5 sucursales de CDMX y Edomex.</p>
+        <div class="acciones">
+          <a class="btn btn-primario" href="#cotizar">Solicitar cotización <svg class="ic ic-mover"><use href="#i-flecha"/></svg></a>
+          <a class="btn btn-claro" href="#descargas"><svg class="ic"><use href="#i-bajar"/></svg> Fichas técnicas</a>
+          <a class="btn btn-vidrio" href="#proyectos">Ver proyectos</a>
+        </div>
+      </div>
+      <div id="topCard"></div>
+    </div>
+    <div class="stats">
+      <div><b>+4,400</b><span>unidades vendidas en flotilla desde 2022</span></div>
+      <div><b>+170</b><span>empresas y dependencias atendidas</span></div>
+      <div><b>12</b><span>marcas con un solo proveedor</span></div>
+      <div><b>5</b><span>sucursales con taller y refacciones</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="secnav"><nav class="no-scroll" id="secnav">
+  <a href="#segmentos">Soluciones</a>
+  <a href="#modelos">Modelos</a>
+  <a href="#especiales">Especiales</a>
+  <a href="#federal">Federal Signal</a>
+  <a href="#descargas">Fichas y descargas</a>
+  <a href="#proyectos">Proyectos</a>
+  <a href="#notas">Notas</a>
+  <a href="#cotizar">Cotizar</a>
+</nav></div>
+
+<div class="marcas"><div class="wrap">
+  <p>Distribuidor autorizado</p>
+  <div class="marcas-fila" id="marcas"></div>
+  <div class="fs-tira"><a href="#federal"><img class="fs-logo" src="img/marcas/federal-signal.png" alt="Federal Signal"><img class="fs-logo m3" src="img/marcas/3m.svg" alt="3M"><span>Torretas, sirenas, códigos y vinil reflejante para unidades de emergencia</span><span class="pill">Distribuidor</span></a></div>
+</div></div>
+
+<!-- ============ SEGMENTOS ============ -->
+<section id="segmentos">
+  <div class="wrap">
+    <div class="cabeza">
+      <div><span class="eyebrow">Soluciones por giro</span><h2>¿Para qué necesitas tu flotilla?</h2>
+      <p>Elige tu operación y te mostramos los modelos que más nos piden para ese trabajo.</p></div>
+    </div>
+    <div class="segs" id="segs"></div>
+  </div>
+</section>
+
+<!-- ============ MODELOS ============ -->
+<section id="modelos" class="fondo">
+  <div class="wrap">
+    <div class="cabeza">
+      <div><span class="eyebrow">Catálogo flotillas</span><h2>Los modelos que más se venden en flotilla</h2>
+      <p>Ordenados por lo que más nos compran empresas y dependencias. Cada uno con ficha técnica y especificaciones completas.</p></div>
+    </div>
+    <div class="herr">
+      <div class="chips" id="chips"></div>
+      <select class="select" id="orden" aria-label="Ordenar">
+        <option value="top">Más vendidos en flotilla</option>
+        <option value="precio-asc">Precio: menor a mayor</option>
+        <option value="precio-desc">Precio: mayor a menor</option>
+      </select>
+    </div>
+    <div class="modelos" id="modelosGrid"></div>
+  </div>
+</section>
+
+<!-- ============ ESPECIALES ============ -->
+<section id="especiales" class="oscuro">
+  <div class="wrap">
+    <div class="cabeza">
+      <div><span class="eyebrow">Especiales</span><h2>Equipamiento, conversiones y servicios para flotilla</h2>
+      <p>Entregamos las unidades listas para operar: equipadas, rotuladas y con la papelería en regla.</p></div>
+      <a class="btn btn-primario" href="#cotizar">Pedir un especial <svg class="ic ic-mover"><use href="#i-flecha"/></svg></a>
+    </div>
+    <div class="servicios">
+      <div class="serv"><svg class="ic"><use href="#i-tag"/></svg><h4>Venta por volumen</h4><p>Precio especial por número de unidades y factura a empresa o dependencia.</p></div>
+      <div class="serv"><svg class="ic"><use href="#i-llavero"/></svg><h4>Arrendamiento</h4><p>Renta de unidades para tu operación, sin descapitalizarte.</p></div>
+      <div class="serv"><svg class="ic"><use href="#i-doc"/></svg><h4>Licitaciones</h4><p>Fichas técnicas, cartas de respaldo de marca y anexos para licitaciones públicas.</p></div>
+      <div class="serv"><svg class="ic"><use href="#i-llave"/></svg><h4>Postventa para flotillas</h4><p>Servicio, refacciones y garantía en 5 sucursales con citas prioritarias.</p></div>
+    </div>
+    <div class="equip">
+      <div class="eq"><div class="bola"><svg class="ic"><use href="#i-sirena"/></svg></div><h4>Patrulla y seguridad</h4><p>Torretas LED, sirena y altavoz, defensas, porta-radio y balizado oficial.</p></div>
+      <div class="eq"><div class="bola"><svg class="ic"><use href="#i-caja"/></svg></div><h4>Reparto y carga</h4><p>Cajas térmicas o secas, parrillas reforzadas y porta-celular con USB.</p></div>
+      <div class="eq"><div class="bola"><svg class="ic"><use href="#i-pincel"/></svg></div><h4>Cascos rotulados</h4><p>Cascos integrales con la leyenda de tu corporación, franjas reflejantes y escudo.</p></div>
+      <div class="eq"><div class="bola"><svg class="ic"><use href="#i-pincel"/></svg></div><h4>Rotulado corporativo</h4><p>Vinil con tu imagen, número económico y reflejantes.</p></div>
+      <div class="eq"><div class="bola"><svg class="ic"><use href="#i-gps"/></svg></div><h4>GPS y rastreo</h4><p>Rastreo satelital, paro de motor y reportes de ruta.</p></div>
+      <div class="eq"><div class="bola"><svg class="ic"><use href="#i-campo"/></svg></div><h4>Orugas para nieve y ceniza</h4><p>Outlander MAX con orugas Apache XC y recalibración para operar en alta montaña.</p></div>
+      <div class="eq"><div class="bola"><svg class="ic"><use href="#i-campo"/></svg></div><h4>Campo y agro</h4><p>Cuatrimotos con malacate, remolque, aspersores y portaherramientas.</p></div>
+      <div class="eq"><div class="bola"><svg class="ic"><use href="#i-cruz"/></svg></div><h4>Rescate y protección civil</h4><p>Iluminación perimetral, botiquín y accesorios de primer respondiente.</p></div>
+      <div class="eq"><div class="bola"><svg class="ic"><use href="#i-escudo"/></svg></div><h4>Protección de la unidad</h4><p>Defensas, cubre-cárter, protectores de manos y de motor.</p></div>
+      <div class="eq"><div class="bola"><svg class="ic"><use href="#i-llave"/></svg></div><h4>Plan de mantenimiento</h4><p>Pólizas de servicio por kilometraje con refacciones en stock.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEDERAL SIGNAL ============ -->
+<section id="federal">
+  <div class="wrap">
+    <div class="fs-cab">
+      <div><span class="eyebrow">Equipo de emergencia</span><h2>Distribuidores de Federal Signal</h2>
+      <p>Equipamos motos, cuatrimotos y vehículos de patrulla, tránsito, bomberos y protección civil con torretas, sirenas, códigos y controladores Federal Signal. Lo instalamos en nuestro taller y entregamos con carta de distribuidor y fichas técnicas del fabricante para tu licitación.</p></div>
+      <div>
+        <div class="fs-sello"><div class="esc"><img src="img/marcas/federal-signal.png" alt="Federal Signal"></div><div class="esc"><img src="img/marcas/3m.svg" alt="3M"></div>
+          <div><b>Distribuidor en México</b><span>Carta de distribuidor, fichas oficiales y garantía del fabricante.</span></div></div>
+        <div class="fs-num"><div><b>+260</b><span>instalaciones de torreta y sirena</span></div><div><b>100%</b><span>instalado en taller Ferbel</span></div></div>
+      </div>
+    </div>
+    <div class="eqp"><div class="eqp-tabs" id="eqpTabs"></div><div class="eqp-panel" id="eqpPanel"></div></div>
+    <div class="herr"><div class="chips" id="chipsFs"></div>
+      <a class="btn btn-borde btn-sm" href="docs/federal-signal-co400.pdf" target="_blank"><svg class="ic"><use href="#i-bajar"/></svg> Catálogo torreta CO400 (PDF)</a></div>
+    <div class="fs-grid" id="fsGrid"></div>
+
+    <div class="kits">
+      <div class="kit"><span class="et">Kit moto-patrulla · el más pedido</span><h3>Torreta, sirena y códigos rojo/azul</h3>
+        <ol><li><code>CO400RA</code>Torreta telescópica rojo/azul con kit de montaje</li><li><code>SCS1000</code>Sirena y bocina compacta de 30 W</li><li><code>400-423-301</code>Controlador de luces y sirena para moto</li><li><code>MPS31U</code>Códigos MicroPulse Ultra rojo y azul</li><li><code>BGW-60</code>Protector de descarga de batería</li></ol>
+        <div class="btns"><button class="btn btn-primario btn-sm" onclick="agregarKit('patrulla')">Agregar kit a cotización</button><a class="btn btn-vidrio btn-sm" href="docs/federal-signal-co400.pdf" target="_blank">Ver ficha CO400</a></div></div>
+      <div class="kit rojo"><span class="et">Kit bomberos y rescate</span><h3>Torreta roja, doble sirena y códigos rojos</h3>
+        <ol><li><code>CO-400R</code>Torreta telescópica roja de 3 secciones</li><li><code>BA-6</code>Kit de montaje para torreta telescópica</li><li><code>SCS1000</code>Doble sirena y bocina de 30 W</li><li><code>MPS31U-R</code>Códigos perimetrales rojos al frente y atrás</li><li>Extintor, caja trasera y rotulado de la corporación</li></ol>
+        <div class="btns"><button class="btn btn-claro btn-sm" onclick="agregarKit('bomberos')">Agregar kit a cotización</button><a class="btn btn-vidrio btn-sm" href="#bomberos">Ver proyecto</a></div></div>
+    </div>
+
+    <div class="bomb" id="bomberos">
+      <div class="fotos">
+        <div onclick="abrirGalId('bomberos',0)"><img src="fotos/proyectos/bomberos-1.jpg" alt="Motos de reacción inmediata para bomberos" loading="lazy"></div>
+        <div onclick="abrirGalId('bomberos',1)"><img src="fotos/proyectos/bomberos-2.jpg" alt="" loading="lazy"></div>
+        <div onclick="abrirGalId('bomberos',2)"><img src="fotos/proyectos/bomberos-3.jpg" alt="" loading="lazy"></div>
+      </div>
+      <div>
+        <span class="eyebrow">Proyecto reciente · Bomberos</span>
+        <h3>Motos de reacción inmediata para el Heroico Cuerpo de Bomberos de la CDMX</h3>
+        <p>CFMOTO 800MT-X doble propósito, equipadas en nuestro taller para llegar primero a la emergencia entre el tráfico y atacar el fuego desde el inicio.</p>
+        <div class="lista">
+          <div><svg class="ic"><use href="#i-sirena"/></svg>Torreta telescópica roja</div>
+          <div><svg class="ic"><use href="#i-sirena"/></svg>Doble sirena y bocina</div>
+          <div><svg class="ic"><use href="#i-ok"/></svg>Códigos LED rojos perimetrales</div>
+          <div><svg class="ic"><use href="#i-cruz"/></svg>Extintores montados en defensa</div>
+          <div><svg class="ic"><use href="#i-caja"/></svg>Caja trasera para equipo</div>
+          <div><svg class="ic"><use href="#i-pincel"/></svg>Rotulado y número económico</div>
+        </div>
+        <div class="datos"><div><b>800MT-X</b><span>CFMOTO · 799 cc</span></div><div><b>Rojo</b><span>torreta, sirena y códigos</span></div></div>
+        <div class="btns" style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-primario" onclick="abrirGalId('bomberos',0)"><svg class="ic"><use href="#i-foto"/></svg> Ver galería</button><button class="btn btn-borde" onclick="agregarKit('bomberos')">Quiero algo así</button></div>
+      </div>
+    </div>
+    <div class="vids-cab"><h4>Videos de la entrega</h4><span>Toca uno para verlo</span></div>
+    <div class="vids" id="vidsBomberos"></div>
+    <p class="fs-nota">Federal Signal es marca registrada de su fabricante. Precios de equipo e instalación sobre cotización según cantidad y vehículo.</p>
+  </div>
+</section>
+
+<!-- ============ DESCARGAS ============ -->
+<section id="descargas" class="fondo">
+  <div class="wrap">
+    <div class="cabeza">
+      <div><span class="eyebrow">Centro de descargas</span><h2>Fichas técnicas, especificaciones y documentos</h2>
+      <p>Lo que tu área de compras o de licitaciones necesita, en un solo lugar.</p></div>
+      <button class="btn btn-oscuro" onclick="catalogoPDF()"><svg class="ic"><use href="#i-bajar"/></svg> Catálogo completo (PDF)</button>
+    </div>
+    <div class="desc">
+      <div class="cats" id="cats"></div>
+      <div>
+        <div class="buscar"><svg class="ic"><use href="#i-buscar"/></svg><input id="buscaDoc" placeholder="Busca por modelo, marca o documento (ej. “V-Strom”, “Outlander”, “licitación”)"></div>
+        <div id="docs"></div>
+        <div class="pie-desc"><span id="selCuenta">Selecciona fichas para bajarlas juntas</span>
+          <button class="btn btn-oscuro btn-sm" onclick="bajarSeleccion()"><svg class="ic"><use href="#i-bajar"/></svg> Descargar seleccionadas</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROYECTOS ============ -->
+<section id="proyectos">
+  <div class="wrap">
+    <div class="cabeza">
+      <div><span class="eyebrow">Proyectos entregados</span><h2>Flotillas que ya están rodando</h2>
+      <p>Algunos de los proyectos que hemos entregado. Da clic para ver la galería.</p></div>
+      <div class="chips" id="chipsProy"></div>
+    </div>
+    <div class="proys" id="proys"></div>
+    <div class="cabeza" style="margin:80px 0 0"><div><span class="eyebrow">Galería</span><h2 style="font-size:32px">Unidades, entregas y equipamiento</h2></div></div>
+    <div class="galeria" id="galeria"></div>
+  </div>
+</section>
+
+<!-- ============ NOTAS ============ -->
+<section id="notas" class="fondo">
+  <div class="wrap">
+    <div class="cabeza">
+      <div><span class="eyebrow">Notas recomendadas</span><h2>Guías para comprar y operar tus unidades</h2></div>
+      <a class="btn btn-borde" href="https://ferbelpowersports.com/blog/" target="_blank">Ver todas las notas <svg class="ic ic-mover"><use href="#i-flecha"/></svg></a>
+    </div>
+    <div class="notas" id="notasGrid"></div>
+  </div>
+</section>
+
+<!-- ============ PROCESO ============ -->
+<section>
+  <div class="wrap">
+    <div class="cabeza"><div><span class="eyebrow">Cómo trabajamos</span><h2>De la cotización a la entrega</h2></div></div>
+    <div class="pasos">
+      <div class="paso"><div class="num">1</div><h4>Diagnóstico</h4><p>Un asesor de flotillas entiende tu operación: rutas, carga, terreno y presupuesto.</p></div>
+      <div class="paso"><div class="num">2</div><h4>Propuesta</h4><p>Modelos recomendados, equipamiento, fichas técnicas y opciones de compra o arrendamiento.</p></div>
+      <div class="paso"><div class="num">3</div><h4>Preparación</h4><p>Equipamos, rotulamos y tramitamos placas en nuestro taller.</p></div>
+      <div class="paso"><div class="num">4</div><h4>Entrega y postventa</h4><p>Entrega con capacitación a operadores y plan de mantenimiento en 5 sucursales.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COTIZADOR ============ -->
+<section id="cotizar" class="oscuro">
+  <div class="wrap cotiz">
+    <div>
+      <span class="eyebrow">Cotizador de flotillas</span>
+      <h2>Arma tu cotización en 2 minutos</h2>
+      <ul class="ventajas">
+        <li><span class="ok"><svg class="ic"><use href="#i-ok"/></svg></span><div><b>Precio por volumen</b><span>Mientras más unidades, mejor precio por unidad.</span></div></li>
+        <li><span class="ok"><svg class="ic"><use href="#i-ok"/></svg></span><div><b>Factura</b><span>Facturación a nombre de tu empresa o dependencia.</span></div></li>
+        <li><span class="ok"><svg class="ic"><use href="#i-ok"/></svg></span><div><b>Licitaciones</b><span>Te apoyamos con fichas, cartas de garantía y anexos técnicos.</span></div></li>
+        <li><span class="ok"><svg class="ic"><use href="#i-ok"/></svg></span><div><b>Compra o arrendamiento</b><span>Elige la opción que mejor le queda a tu operación.</span></div></li>
+      </ul>
+      <div class="contacto-dir">
+        <a href="tel:5588816493"><svg class="ic"><use href="#i-tel"/></svg> 55 8881 6493</a>
+        <a href="mailto:hola@ferbelpowersports.com"><svg class="ic"><use href="#i-mail"/></svg> hola@ferbelpowersports.com</a>
+        <a href="https://ferbelpowersports.com/sucursales/" target="_blank"><svg class="ic"><use href="#i-pin"/></svg> Roma Norte · Satélite · Aeropuerto · Coapa · Patriotismo</a>
+      </div>
+    </div>
+    <form class="form" id="form" onsubmit="enviar(event)">
+      <h3>Solicitud de cotización</h3>
+      <div class="ancho carrito"><div class="tit"><span>Modelos seleccionados</span><span id="totalU"></span></div><div id="carrito"></div></div>
+      <label>Empresa o dependencia<input name="empresa" required placeholder="Nombre de la empresa"></label>
+      <label><span>RFC <span style="font-weight:400;color:var(--g4)">(opcional)</span></span><input name="rfc" placeholder="RFC"></label>
+      <label>Nombre de contacto<input name="nombre" required placeholder="Nombre y apellido"></label>
+      <label>Teléfono o WhatsApp<input name="tel" required type="tel" placeholder="55 0000 0000"></label>
+      <label>Correo<input name="correo" required type="email" placeholder="compras@empresa.com"></label>
+      <label>Giro<select name="giro" id="giroSel"></select></label>
+      <label>Forma de compra<select name="forma"><option>Contado</option><option>Arrendamiento</option><option>Licitación pública</option></select></label>
+      <label>¿Para cuándo las necesitas?<input name="fecha" type="month"></label>
+      <label class="ancho">Equipamiento o comentarios<textarea name="comentarios" id="coment" rows="3" placeholder="Ej. 20 motos con caja de reparto y rotulado, entrega en marzo"></textarea></label>
+      <button class="btn btn-primario btn-bloque ancho" type="submit">Enviar solicitud <svg class="ic ic-mover"><use href="#i-flecha"/></svg></button>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="cabeza" style="justify-content:center;text-align:center"><div><span class="eyebrow">Preguntas frecuentes</span><h2>Lo que más nos preguntan</h2></div></div>
+    <div class="faq" id="faqs"></div>
+  </div>
+</section>
+
+<div class="wrap"><div class="cta">
+  <div><h2>¿Tienes una licitación o un proyecto de flotilla?</h2><p>Mándanos las bases o tu requerimiento y te respondemos con propuesta y fichas técnicas.</p></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-primario" href="#cotizar">Cotizar ahora <svg class="ic ic-mover"><use href="#i-flecha"/></svg></a><a class="btn btn-vidrio" href="tel:5588816493"><svg class="ic"><use href="#i-tel"/></svg> Llamar</a></div>
+</div></div>
+
+<footer>
+  <div class="wrap">
+    <div class="pie">
+      <div><span class="logo-blanco"><img src="img/logo-ferbel.svg" alt="Ferbel PowerSports"></span><p>Distribuidores de las mejores marcas de motocicletas. Flotillas y vehículos especiales para empresas y gobierno en CDMX y Estado de México.</p></div>
+      <div><h5>Flotillas</h5><ul><li><a href="#modelos">Modelos</a></li><li><a href="#especiales">Especiales</a></li><li><a href="#descargas">Fichas técnicas</a></li><li><a href="#proyectos">Proyectos</a></li></ul></div>
+      <div><h5>Ferbel</h5><ul><li><a href="https://ferbelpowersports.com/sucursales/">Sucursales</a></li><li><a href="https://ferbelpowersports.com/postventa/">Postventa</a></li><li><a href="https://ferbelpowersports.com/seminuevos/">Seminuevos</a></li><li><a href="https://ferbelpowersports.com/nosotros/">Nosotros</a></li></ul></div>
+      <div><h5>Contacto</h5><ul><li><a href="tel:5588816493">55 8881 6493</a></li><li><a href="mailto:hola@ferbelpowersports.com">hola@ferbelpowersports.com</a></li><li>Roma Norte · Satélite · Aeropuerto · Coapa · Patriotismo</li></ul></div>
+    </div>
+    <div class="pie-b"><span>© 2026 Ferbel PowerSports. Precios con IVA, sujetos a cambio sin previo aviso.</span><a href="https://ferbelpowersports.com/aviso-de-privacidad/">Aviso de privacidad</a></div>
+  </div>
+</footer>
+
+<div class="demo">Vista previa · no publicada</div>
+
+<div class="modal" id="mFicha" onclick="if(event.target===this)cerrar('mFicha')"><div class="caja"><button class="cerrar" onclick="cerrar('mFicha')"><svg class="ic"><use href="#i-x"/></svg></button><div id="fichaCont"></div></div></div>
+<div class="modal lb" id="mLb" onclick="if(event.target===this)cerrar('mLb')"><button class="cerrar" style="position:fixed" onclick="cerrar('mLb')"><svg class="ic"><use href="#i-x"/></svg></button><div class="contenido" id="lbCont"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* =====================================================================
+   DATOS
+   - MODELOS: lo genera herramientas/inyectar_datos.py con los datos reales
+     de ferbelpowersports.com (precio, fotos, specs) + herramientas/extras.json.
+   - Fotos propias (IA) de cada modelo: fotos/flotilla/<id>-1.jpg ... -6.jpg
+   - Fotos de proyectos: fotos/proyectos/<id>-1.jpg ... (ver fotos/LEEME.txt)
+   ===================================================================== */
+/*MODELOS-INICIO*/const MODELOS=[{"id": "v-strom-250-sx", "marca": "Suzuki", "n": "V-STROM 250 SX", "anio": "2027", "cat": "Doble propósito", "seg": ["seguridad", "gobierno", "rescate"], "top": 1, "precio": "106999.00", "antes": null, "fotos": ["img/modelos/v-strom-250-sx-1.webp"], "desc": "Ficha técnica Suzuki V-Strom 250 SX: doble propósito de 249 cc y 26 CV con ABS y enfriamiento por aceite. Cotiza en Ferbel; preaprobación de crédito en 3 min.", "colores": "", "url": "https://ferbelpowersports.com/moto/v-strom-250-sx/", "specs": {"Motor": "4 tiempos, 1 cilindro, refrigerado por aceite, SOHC", "Cilindrada": "249 cc", "Alimentación": "EFI", "Diámetro x Carrera": "76 mm x 54.9 mm", "Potencia": "26 CV", "Arranque": "Eléctrico", "Capacidad de combustible": "12 L", "Transmisión": "Engranaje constante de 6 velocidades", "Suspensión delantera": "Suspensión telescópica con aceite", "Suspensión trasera": "Monoamortiguador hidráulico ajustable", "Freno delantero": "Disco sencillo", "Freno trasero": "Disco", "Neumático delantero": "100/90-19 M/C57, Tubeless", "Neumático trasero": "140/70-17M/C 66S, Tubeless", "Longitud total": "2180 mm", "Ancho total": "880 mm", "Altura total": "1355 mm", "Altura del asiento": "835 mm", "Distancia entre ejes": "1440 mm", "Distancia mínima al suelo": "205 mm", "Peso total con líquidos": "167 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/v-strom-250-1024x873.webp"]}, {"id": "gl150-cargo", "marca": "Honda", "n": "GL150 Cargo", "anio": "2027", "cat": "Trabajo", "seg": ["reparto", "gobierno"], "top": 2, "precio": null, "antes": null, "fotos": ["img/modelos/gl150-cargo-1.png", "img/modelos/gl150-cargo-2.png"], "desc": "Moto de trabajo de 149.2 cc con parrilla de carga, arranque eléctrico y de pedal, y frenos de tambor de bajo mantenimiento. Carga hasta 120 kg.", "colores": "Blanco, Rojo", "url": "", "specs": {"Motor": "4 tiempos, monocilíndrico, SOHC", "Cilindrada": "149.2 cc", "Potencia": "11.2 hp / 7,000 rpm", "Torque": "11.9 N·m / 5,000 rpm", "Transmisión": "5 velocidades tipo retorno", "Enfriamiento": "Por aire natural", "Lubricación": "Forzada por bomba trocoidal, cárter húmedo", "Encendido": "DC-CDI", "Arranque": "Eléctrico y de pedal", "Suspensión delantera": "Horquilla telescópica, 107 mm de carrera", "Suspensión trasera": "Brazo oscilante con doble amortiguador, 91 mm de carrera", "Freno delantero": "Tambor mecánico", "Freno trasero": "Tambor mecánico", "Peso en orden de marcha": "128 kg", "Largo / ancho / alto": "2,037 / 778 / 1,068 mm", "Altura del asiento": "768 mm", "Distancia entre ejes": "1,306 mm", "Distancia libre al piso": "163 mm", "Llantas": "80/100-18 (del.) · 90/90-18 (tras.), con cámara", "Capacidad de carga": "120 kg (conductor, carga y accesorios)", "Tanque": "14.3 L (2.0 L de reserva)", "Pasajeros": "1 (solo conductor)"}, "ficha": "", "fotos_origen": ["https://www.comotohonda.mx/wp-content/uploads/2022/12/GL150_CARGO_blanco.png", "https://www.comotohonda.mx/wp-content/uploads/2022/12/GL150_CARGO_rojo.png"]}, {"id": "fz25-abs-connected", "marca": "Yamaha", "n": "FZ25 ABS CONNECTED", "anio": "2026", "cat": "Ciudad", "seg": ["seguridad", "gobierno", "reparto"], "top": 3, "precio": "89999.00", "antes": null, "fotos": ["img/modelos/fz25-abs-connected-1.png"], "desc": "Ficha técnica Yamaha FZ25 ABS Connected: moto urbana de 249 cc y 15.4 kW con ABS de 3 modos y luces LED. Cotiza en Ferbel; preaprobación de crédito en 3 min.", "colores": "", "url": "https://ferbelpowersports.com/moto/fz25-abs-connected/", "specs": {"Motor": "Blue Core, 4 tiempos, SOHC, enfriado por aire y aceite, monocilíndrico, inyección de combustible", "Cilindrada": "249 cc", "Alimentación": "EFI", "Diámetro x Carrera": "74.0 mm x 58 mm", "Potencia": "15.4 kW a 8,000 RPM", "Torque Máximo": "20.0 Nm a 6,000 RPM", "Arranque": "Eléctrico", "Capacidad de combustible": "14 L", "Transmisión": "5 Velocidades, manual", "Suspensión delantera": "Horquilla telescópica", "Suspensión trasera": "Hidráulico basculante Monoshock", "Freno delantero": "Disco hidráulico con ABS", "Freno trasero": "Disco hidráulico con ABS", "Neumático delantero": "100/80-17M/C 52P", "Neumático trasero": "140/70-17M/C 66S", "Longitud total": "2,015 mm", "Ancho total": "770 mm", "Altura total": "1,075 mm", "Altura del asiento": "795 mm", "Distancia entre ejes": "1,360 mm", "Distancia mínima al suelo": "160 mm", "Peso total con líquidos": "146 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/66543732-0038-47c6-bb6f-b49227fb49aa-1024x597.png"]}, {"id": "outlander-500-2x4", "marca": "Can-Am", "n": "Outlander 500 2X4", "anio": "2027", "cat": "ATV", "seg": ["agro", "seguridad", "gobierno", "rescate"], "top": 4, "precio": 167900, "antes": null, "fotos": ["img/modelos/outlander-500-2x4-1.jpg"], "desc": "Construida para trabajar: motor Rotax, embrague CVT pDrive de bajo mantenimiento, almacenamiento frontal impermeable y plataforma de rejilla trasera.", "colores": "", "url": "https://www.ferbelrp.com.mx/can-am-atv-outlander-500-700", "specs": {"Motor": "Rotax 500", "Transmisión": "CVT pDrive", "Tracción": "2X4"}, "ficha": "docs/ficha-outlander-500-2x4.pdf", "fotos_origen": ["https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/OUTLANDER_500_700/Outlander-500-2X4.jpg"]}, {"id": "outlander-std-500", "marca": "Can-Am", "n": "Outlander STD 500", "anio": "2027", "cat": "ATV", "seg": ["agro", "seguridad", "gobierno", "rescate"], "top": 4, "precio": 183900, "antes": null, "fotos": ["img/modelos/outlander-std-500-1.jpg"], "desc": "La cuatrimoto 500 más vendida en flotillas: tracción 4X4, motor Rotax y embrague CVT pDrive para trabajo pesado en campo, vigilancia y protección civil.", "colores": "", "url": "https://www.ferbelrp.com.mx/can-am-atv-outlander-500-700", "specs": {"Motor": "Rotax 500", "Transmisión": "CVT pDrive", "Tracción": "4X4"}, "ficha": "docs/ficha-outlander-500.pdf", "fotos_origen": ["https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/OUTLANDER_500_700/Outlander-STD-500.jpg"]}, {"id": "ray-zr", "marca": "Yamaha", "n": "RAY ZR", "anio": "2027", "cat": "Scooter", "seg": ["reparto", "gobierno"], "top": 5, "precio": "37999.00", "antes": null, "fotos": ["img/modelos/ray-zr-1.png"], "desc": "Ficha técnica Yamaha Ray ZR 115: scooter de 113 cc con motor Blue Core, CVT y 21 L bajo el asiento. Cotiza en Ferbel; preaprobación de crédito en 3 min.", "colores": "", "url": "https://ferbelpowersports.com/moto/ray-zr/", "specs": {"Motor": "Blue Core, 4 Tiempos, SOHC monocilíndrico, enfriado por aire", "Cilindrada": "113 cc", "Alimentación": "EFI", "Diámetro x Carrera": "50.0 mm x 57.8 mm", "Potencia": "5.3 kW a 6,500 RPM", "Torque Máximo": "8.1 Nm a 4,500 RPM", "Arranque": "Eléctrico y pedal", "Capacidad de combustible": "5.2 L", "Transmisión": "CVT", "Suspensión delantera": "Horquilla telescópica", "Suspensión trasera": "Basculante", "Freno delantero": "Tambor", "Freno trasero": "Tambor", "Neumático delantero": "90/100-10 53J", "Neumático trasero": "90/100-10 53J", "Longitud total": "1,820 mm", "Ancho total": "690 mm", "Altura total": "1,115 mm", "Altura del asiento": "775 mm", "Distancia entre ejes": "1,270 mm", "Distancia mínima al suelo": "130 mm", "Peso total con líquidos": "105 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/dacee3ec-7d23-4860-a9ca-849844427c06-1024x614.png"]}, {"id": "tracer-9-gt", "marca": "Yamaha", "n": "Tracer 9 GT", "anio": "2026", "cat": "Doble propósito", "seg": ["seguridad", "gobierno"], "top": 6, "precio": "399999.00", "antes": null, "fotos": ["img/modelos/tracer-9-gt-1.png"], "desc": "Ficha técnica Yamaha Tracer 9 GT: sport touring de 890 cc y 117 HP con suspensión semiactiva y Matrix LED. Cotiza en Ferbel; preaprobación de crédito en 3 min.", "colores": "", "url": "https://ferbelpowersports.com/moto/tracer-9-gt/", "specs": {"Motor": "4 tiempos, refrigeración por líquido, DOHC, 3 cilindros en línea", "Cilindrada": "890 cc", "Alimentación": "EFI", "Diámetro x Carrera": "78.0 mm x 62.1 mm", "Potencia": "87.5 kW a 10,000 RPM", "Torque Máximo": "93 Nm a 7,000 RPM", "Arranque": "TCI", "Capacidad de combustible": "19 L", "Transmisión": "6 velocidades, manual", "Suspensión delantera": "Horquilla telescópica", "Suspensión trasera": "Suspensión basculante de unión", "Freno delantero": "Doble disco hidráulico", "Freno trasero": "Disco hidráulico", "Neumático delantero": "120/70 ZR 17 M", "Neumático trasero": "180/55 ZR 17 M", "Longitud total": "2,175 mm", "Ancho total": "900 mm", "Altura total": "1,440 mm", "Altura del asiento": "845 mm", "Distancia entre ejes": "1,500 mm", "Distancia mínima al suelo": "135 mm", "Peso total con líquidos": "227 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/eb4261f8-afa4-4280-b3ea-70959e8a3593-1024x597.png"]}, {"id": "xtz-125-e", "marca": "Yamaha", "n": "XTZ 125 E", "anio": "2027", "cat": "Doble propósito", "seg": ["gobierno", "agro", "seguridad"], "top": 7, "precio": "48999.00", "antes": null, "fotos": ["img/modelos/xtz-125-e-1.png"], "desc": "Ficha técnica Yamaha XTZ 125E: doble propósito de 124 cc con freno de disco y suspensión Monocross. Cotiza en Ferbel; preaprobación de crédito en 3 min.", "colores": "", "url": "https://ferbelpowersports.com/moto/xtz-125-e/", "specs": {"Motor": "4 Tiempos, SOHC, enfriado por aire, monocilíndrico", "Cilindrada": "124 cc", "Alimentación": "PZ", "Diámetro x Carrera": "54.0 mm x 54.0 mm", "Potencia": "7.3 kW a 8,000 RPM", "Torque Máximo": "9.5 Nm a 6,500 RPM", "Arranque": "Eléctrico y pedal", "Capacidad de combustible": "11 L", "Transmisión": "5 Velocidades, manual", "Suspensión delantera": "Horquilla telescópica", "Suspensión trasera": "Basculante, neumático hidráulico", "Freno delantero": "Disco hidráulico", "Freno trasero": "Tambor", "Neumático delantero": "80/90-21M/C 48P", "Neumático trasero": "110/80-18M/C 58P", "Longitud total": "2,090 mm", "Ancho total": "830 mm", "Altura total": "1,115 mm", "Altura del asiento": "840 mm", "Distancia entre ejes": "1,340 mm", "Distancia mínima al suelo": "260 mm", "Peso total con líquidos": "118 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/8bdb20bb-250e-4384-9e38-298f20b6c93f-1024x512.png"]}, {"id": "yzf-r3", "marca": "Yamaha", "n": "YZF-R3", "anio": "2026", "cat": "Deportivas", "seg": ["seguridad", "gobierno"], "top": 0, "precio": "134800.00", "antes": null, "fotos": ["img/modelos/yzf-r3-1.png"], "desc": "Ficha técnica Yamaha YZF-R3: deportiva de 321 cc y 30.9 kW con ABS, clutch asistido y Y-Connect. Cotiza en Ferbel con preaprobación de crédito en 3 minutos.", "colores": "", "url": "https://ferbelpowersports.com/moto/yzf-r3/", "specs": {"Motor": "4 Tiempos, refrigeración por líquido, DOHC, 2 cilindros en línea, 4 válvulas", "Cilindrada": "321 cc", "Alimentación": "EFI", "Diámetro x Carrera": "68.0 mm x 44.1 mm", "Potencia": "30.9 kW a 10,750 RPM", "Torque Máximo": "29.6 Nm a 9,000 RPM", "Arranque": "Eléctrico", "Capacidad de combustible": "14 L", "Transmisión": "6 velocidades, manual", "Suspensión delantera": "Horquilla invertida", "Suspensión trasera": "Amortiguador hidráulico, Basculante", "Freno delantero": "Disco hidráulico con ABS", "Freno trasero": "Disco hidráulico con ABS", "Neumático delantero": "110/70-17M/C 54H", "Neumático trasero": "140/70-17M/C 66H", "Longitud total": "2,090 mm", "Ancho total": "730 mm", "Altura total": "1,140 mm", "Altura del asiento": "780 mm", "Distancia entre ejes": "1,380 mm", "Distancia mínima al suelo": "160 mm", "Peso total con líquidos": "169 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/938601ca-3656-4270-837a-db0e387df6c9-1024x576.png"]}, {"id": "mt-03", "marca": "Yamaha", "n": "MT-03", "anio": "2027", "cat": "Naked", "seg": ["seguridad", "gobierno"], "top": 0, "precio": "149990.00", "antes": null, "fotos": ["img/modelos/mt-03-1.webp"], "desc": "Ficha técnica Yamaha MT-03: naked de 321 cc y 30.9 kW con ABS, clutch asistido antirrebote y Y-Connect. Cotiza en Ferbel; preaprobación de crédito en 3 min.", "colores": "", "url": "https://ferbelpowersports.com/moto/mt-03/", "specs": {"Motor": "4 tiempos, refrigeración por líquido, DOHC, 2 cilindros, inyección de combustible", "Cilindrada": "321 cc", "Alimentación": "EFI", "Diámetro x Carrera": "68.0 mm x 44.1 mm", "Potencia": "30.9 kW a 10,750 RPM", "Torque Máximo": "29.6 Nm a 9,000 RPM", "Arranque": "Eléctrico", "Capacidad de combustible": "14 L", "Transmisión": "6 velocidades, manual", "Suspensión delantera": "Horquilla invertida", "Suspensión trasera": "Hidráulico basculante Monoshock", "Freno delantero": "Disco hidráulico con ABS", "Freno trasero": "Disco hidráulico con ABS", "Neumático delantero": "110/70-17M/C 54H", "Neumático trasero": "140/70-17M/C 66H", "Longitud total": "2,090 mm", "Ancho total": "755 mm", "Altura total": "1,070 mm", "Altura del asiento": "780 mm", "Distancia entre ejes": "1,380 mm", "Distancia mínima al suelo": "160 mm", "Peso total con líquidos": "165 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/yamaha-mt-03-2027-negra-1024x576.webp"]}, {"id": "mt-07", "marca": "Yamaha", "n": "MT-07", "anio": "2026", "cat": "Naked", "seg": ["seguridad", "gobierno"], "top": 0, "precio": "259999.00", "antes": null, "fotos": ["img/modelos/mt-07-1.png"], "desc": "Ficha técnica Yamaha MT-07: naked de 689 cc y 54.7 kW con pantalla TFT, control de tracción y ABS. Cotiza en Ferbel con preaprobación de crédito en 3 minutos.", "colores": "", "url": "https://ferbelpowersports.com/moto/mt-07/", "specs": {"Motor": "4 tiempos, refrigeración por líquido, DOHC, 2 cilindros, inyección de combustible", "Cilindrada": "689 cc", "Alimentación": "EFI", "Diámetro x Carrera": "80 mm x 68.6 mm", "Potencia": "54.7 kW a 8,750 RPM", "Torque Máximo": "68.0 Nm a 6,500 RPM", "Arranque": "Eléctrico", "Capacidad de combustible": "14 L", "Transmisión": "6 velocidades, manual", "Suspensión delantera": "Horquilla telescópica", "Suspensión trasera": "Basculante, Monoshock Progresivo", "Freno delantero": "Disco doble hidráulico con ABS", "Freno trasero": "Disco hidráulico con ABS", "Neumático delantero": "120/70 ZR17M/C 58W", "Neumático trasero": "180/55 ZR17M/C 73W", "Longitud total": "2,085 mm", "Ancho total": "745 mm", "Altura total": "1,090 mm", "Altura del asiento": "805 mm", "Distancia entre ejes": "1,400 mm", "Distancia mínima al suelo": "140 mm", "Peso total con líquidos": "183 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/50ad5cde-3e8d-4923-a510-ea0b7c4be9ef-1024x597.png"]}, {"id": "mt-09", "marca": "Yamaha", "n": "MT-09", "anio": "2026", "cat": "Naked", "seg": ["seguridad", "gobierno"], "top": 0, "precio": "309999.00", "antes": null, "fotos": ["img/modelos/mt-09-1.png"], "desc": "Ficha técnica Yamaha MT-09: naked de 890 cc y 87.5 kW con motor de 3 cilindros, frenos ABS y 189 kg de peso. Cotiza en Ferbel; preaprobación de crédito en 3 min.", "colores": "", "url": "https://ferbelpowersports.com/moto/mt-09/", "specs": {"Motor": "4 tiempos, refrigeración por líquido, DOHC, 3 cilindros, inyección de combustible", "Cilindrada": "890 cc", "Alimentación": "EFI", "Diámetro x Carrera": "78.0 mm x 62.1 mm", "Potencia": "87.5 kW a 10,000 RPM", "Torque Máximo": "93.0 Nm a 7,000 RPM", "Arranque": "Eléctrico", "Capacidad de combustible": "14 L", "Transmisión": "6 velocidades, manual", "Suspensión delantera": "Horquilla telescópica invertida", "Suspensión trasera": "Basculante, monocross ajustable", "Freno delantero": "Disco doble hidráulico con ABS / UBS", "Freno trasero": "Disco hidráulico con ABS / UBS", "Neumático delantero": "120/70 ZR17M/C 58W", "Neumático trasero": "180/55 ZR17M/C 73W", "Longitud total": "2,090 mm", "Ancho total": "795 mm", "Altura total": "1,190 mm", "Altura del asiento": "825 mm", "Distancia entre ejes": "1,430 mm", "Distancia mínima al suelo": "140 mm", "Peso total con líquidos": "189 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/3f5aa815-6ebe-4d54-bd79-94d3cbbed4d3-1024x576.png"]}, {"id": "tenere-700", "marca": "Yamaha", "n": "TÉNÉRÉ 700", "anio": "2027", "cat": "Doble propósito", "seg": ["seguridad", "rescate", "gobierno"], "top": 0, "precio": "343999.00", "antes": null, "fotos": ["img/modelos/tenere-700-1.png"], "desc": "Ficha técnica Yamaha Ténéré 700: doble propósito de 689 cc y 72 HP con ABS y rin delantero de 21\". Cotiza en Ferbel con preaprobación de crédito en 3 minutos.", "colores": "", "url": "https://ferbelpowersports.com/moto/tenere-700/", "specs": {"Motor": "4 tiempos, DOHC, enfriado por líquido, 2 cilindros en línea", "Cilindrada": "689 cc", "Alimentación": "EFI", "Diámetro x Carrera": "80.0 mm x 68.6 mm", "Potencia": "54.0 kW a 9,000 RPM", "Torque Máximo": "68.0 Nm a 6,500 RPM", "Arranque": "Eléctrico", "Capacidad de combustible": "16 L", "Transmisión": "6 velocidades, manual", "Suspensión delantera": "Horquilla telescópica", "Suspensión trasera": "Basculante, monocross ajustable", "Freno delantero": "Doble disco hidráulico ABS", "Freno trasero": "Disco hidráulico ABS", "Neumático delantero": "90/90 R21M/C 54V M+S", "Neumático trasero": "150/70 R18M/C 70V M+S", "Longitud total": "2,370 mm", "Ancho total": "935 mm", "Altura total": "1,455 mm", "Altura del asiento": "875 mm", "Distancia entre ejes": "1,595 mm", "Distancia mínima al suelo": "240 mm", "Peso total con líquidos": "208 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/1df1daf6-a7ec-4b75-9c19-6734f5c3a6c6-1024x597.png"]}, {"id": "gixxer-sf-250", "marca": "Suzuki", "n": "GIXXER SF 250", "anio": "2027", "cat": "Deportivas", "seg": ["seguridad"], "top": 0, "precio": "90999.00", "antes": null, "fotos": ["img/modelos/gixxer-sf-250-1.webp"], "desc": "Ficha técnica Suzuki Gixxer SF 250: deportiva de 249 cc y 26 CV con ABS y refrigeración por aceite. Cotiza en Ferbel; preaprobación de crédito en 3 min.", "colores": "", "url": "https://ferbelpowersports.com/moto/gixxer-sf-250/", "specs": {"Motor": "4 tiempos, refrigeración por aceite, SOHC, 4 válvulas, 1 cilindro", "Cilindrada": "249 cc", "Alimentación": "EFI", "Diámetro x Carrera": "76 mm x 54.9 mm", "Potencia": "26 CV", "Arranque": "Eléctrico", "Capacidad de combustible": "12 L", "Transmisión": "6 velocidades", "Suspensión delantera": "Telescópica, muelle helicoidal", "Suspensión trasera": "Monoamortiguador, brazo oscilante", "Freno delantero": "Disco ventilado con ABS", "Freno trasero": "Disco ventilado con ABS", "Neumático delantero": "110 / 70R-17 M/C", "Neumático trasero": "150 / 60R-17 M/C", "Longitud total": "2010 mm", "Ancho total": "740 mm", "Altura total": "1035 mm", "Altura del asiento": "800 mm", "Distancia entre ejes": "1345 mm", "Distancia mínima al suelo": "165 mm", "Peso total con líquidos": "161 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/Gixxer-250sf-1024x827.webp"]}, {"id": "390-adventure-x", "marca": "KTM", "n": "390 Adventure X", "anio": "2026", "cat": "Doble propósito", "seg": ["seguridad", "rescate"], "top": 0, "precio": "128000.00", "antes": null, "fotos": ["img/modelos/390-adventure-x-1.png"], "desc": "Ficha técnica KTM 390 Adventure X: doble propósito de 398 cc y 45 PS con ABS Offroad y suspensión WP APEX. Cotiza en Ferbel; preaprobación de crédito en 3 min.", "colores": "", "url": "https://ferbelpowersports.com/moto/390-adventure-x/", "specs": {"Motor": "Motor monocilíndrico de 4 tiempos", "Cilindrada": "398 cc", "Potencia": "45 PS", "Torque Máximo": "39 Nm", "Capacidad de combustible": "14 L", "Transmisión": "6 marchas", "Suspensión delantera": "WP APEX open cartridge 43 mm", "Suspensión trasera": "WP APEX Emulsion", "Freno delantero": "Pinzas flotantes axiales Bybre de 2 pistones", "Freno trasero": "Pinza flotante Bybre de 1 pistón", "Neumático delantero": "2.5 x 19\"", "Neumático trasero": "3.5 x 17\"", "Altura del asiento": "825 mm", "Distancia entre ejes": "1464 mm", "Distancia mínima al suelo": "232 mm", "Peso total con líquidos": "176 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/PHO_BIKE_90_RE_KTM-my26-390-adventure-x-right-side-view-pmw-logo_SALL_AEPI_V1.png"]}, {"id": "xtz-150", "marca": "Yamaha", "n": "XTZ-150", "anio": "2026", "cat": "Doble propósito", "seg": ["seguridad", "gobierno", "agro", "rescate"], "top": 0, "precio": "66999.00", "antes": null, "fotos": ["img/modelos/xtz-150-1.png"], "desc": "Ficha técnica Yamaha XTZ 150: doble propósito de 149 cc con inyección y 235 mm de altura al piso. Cotiza en Ferbel con preaprobación de crédito en 3 minutos.", "colores": "", "url": "https://ferbelpowersports.com/moto/xtz-150/", "specs": {"Motor": "Monocilíndrico, 4 tiempos, SOHC, enfriado por aire, inyección de combustible", "Cilindrada": "149 cc", "Alimentación": "EFI", "Diámetro x Carrera": "57.3 mm x 57.9 mm", "Potencia": "9.3 kW a 7,500 RPM", "Torque Máximo": "13.1 Nm a 6,000 RPM", "Arranque": "Eléctrico", "Capacidad de combustible": "12 L", "Transmisión": "5 Velocidades, manual", "Suspensión delantera": "Horquilla telescópica", "Suspensión trasera": "Basculante, monoshock Progresivo", "Freno delantero": "Disco hidráulico", "Freno trasero": "Tambor", "Neumático delantero": "90/90-19M/C 52P", "Neumático trasero": "110/90-17M/C 60P", "Longitud total": "2,050 mm", "Ancho total": "830 mm", "Altura total": "1,140 mm", "Altura del asiento": "835 mm", "Distancia entre ejes": "1,350 mm", "Distancia mínima al suelo": "235 mm", "Peso total con líquidos": "131 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/4deb9260-c875-47bf-bae6-3618aac50fe8-1024x597.png"]}, {"id": "450mt", "marca": "CFMOTO", "n": "450MT", "anio": "2027", "cat": "Doble propósito", "seg": ["seguridad", "gobierno", "rescate"], "top": 0, "precio": "129990.00", "antes": null, "fotos": ["img/modelos/450mt-1.avif"], "desc": "Ficha técnica CFMOTO 450MT: doble propósito de 449.5 cc y 43.5 HP con rin de 21\" y embrague antirrebote. Cotiza en Ferbel; preaprobación de crédito en 3 min.", "colores": "", "url": "https://ferbelpowersports.com/moto/450mt/", "specs": {"Motor": "2 cilindros, 4 tiempos en línea, refrigeración líquida, doble árbol de levas (DOHC), cigüeñal calado a 270°", "Cilindrada": "449.5 cc", "Alimentación": "EFI", "Potencia": "43.5 hp @ 8500 rpm", "Torque Máximo": "44 Nm @ 6250 rpm", "Capacidad de combustible": "17.5 L", "Transmisión": "Embrague deslizante CF-SC, 6 velocidades, húmedo, multidisco", "Suspensión delantera": "Barras invertidas de 41 mm ajustables con 200 mm de recorrido.", "Suspensión trasera": "Monoshock central ajustable con montaje multilink y 200 mm de recorrido.", "Freno delantero": "disco de 320 mm con pinza  de 4 pistones opuestos.", "Freno trasero": "disco simple J.JUAN de 240 mm con pinza de un pistón.", "Neumático delantero": "90/90 R21 CST", "Neumático trasero": "140/70 R18 CST", "Longitud total": "2210 mm", "Ancho total": "870 mm", "Altura total": "1380 mm", "Altura del asiento": "820 mm", "Distancia entre ejes": "1505 mm", "Distancia mínima al suelo": "220 mm", "Peso total con líquidos": "185 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/cfmoto-450-mt-multi-touring-catalogo.avif"]}, {"id": "c4-touring", "marca": "CFMOTO", "n": "C4 TOURING", "anio": "2026", "cat": "ATV", "seg": ["agro", "rescate", "seguridad"], "top": 0, "precio": "149900.00", "antes": null, "fotos": ["img/modelos/c4-touring-1.avif"], "desc": "Ficha técnica CFMOTO CFORCE C4 Touring: cuatrimoto de 33 HP con transmisión CVT y suspensión independiente. Cotiza en Ferbel; preaprobación de crédito en 3 min.", "colores": "", "url": "https://ferbelpowersports.com/moto/c4-touring/", "specs": {"Motor": "Monocilíndrico, 4 tiempos, DOHC, refrigerado por líquido", "Cilindrada": "409 cc", "Alimentación": "EFI", "Diámetro x Carrera": "91 × 61.5 mm", "Potencia": "33 HP @ 7,750 rpm", "Torque Máximo": "34.5 Nm @ 7000 RPM", "Arranque": "Eléctrico", "Capacidad de combustible": "17 L", "Transmisión": "CVT", "Suspensión delantera": "Doble Brazo A independiente con recorrido de 200mm.", "Suspensión trasera": "Doble Brazo A independiente con recorrido de 227mm.", "Freno delantero": "2 Discos 210mm", "Freno trasero": "1 disco de 210mm con pinzas monopiston", "Neumático delantero": "24 × 8.00 - R12", "Neumático trasero": "24 × 10.00 - R12", "Longitud total": "2225 mm", "Ancho total": "1,175 mm", "Altura total": "1348 mm", "Altura del asiento": "569 mm", "Distancia entre ejes": "1,480 mm", "Distancia mínima al suelo": "260 mm", "Peso total con líquidos": "380 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/cfmoto-cforce-c4-touring-atv-catalogo.avif"]}, {"id": "kodiak-450", "marca": "Yamaha", "n": "Kodiak 450", "anio": "2027", "cat": "ATV", "seg": ["agro", "seguridad", "gobierno"], "top": 0, "precio": "199999.00", "antes": null, "fotos": ["img/modelos/kodiak-450-1.png"], "desc": "Ficha técnica Yamaha Kodiak 450: cuatrimoto de 421 cc con tracción 2WD/4WD y transmisión Ultramatic. Cotiza en Ferbel; preaprobación de crédito en 3 min.", "colores": "", "url": "https://ferbelpowersports.com/moto/kodiak-450/", "specs": {"Motor": "4 tiempos, enfriado por líquido, SOHC, monocilíndrico", "Cilindrada": "421 cc", "Alimentación": "EFI", "Diámetro x Carrera": "84.5mm x 75.0mm", "Arranque": "Eléctrico", "Capacidad de combustible": "14 L", "Transmisión": "CVT", "Suspensión delantera": "Horquilla Independiente, Ajustable", "Suspensión trasera": "Horquilla Independiente, Ajustable", "Freno delantero": "Doble Disco hidráulico", "Freno trasero": "Multidisco, sellado, Húmedo", "Neumático delantero": "AT25 X 8-12", "Neumático trasero": "AT25 X 10-12", "Longitud total": "2,035 mm", "Ancho total": "1,180 mm", "Altura total": "1,160 mm", "Altura del asiento": "855 mm", "Distancia entre ejes": "1,240 mm", "Distancia mínima al suelo": "245 mm", "Peso total con líquidos": "288.9 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/6504a922-34b1-4c51-85fb-c706e7db1408-1024x597.png"]}, {"id": "dr160", "marca": "Suzuki", "n": "DR160", "anio": "2027", "cat": "Doble propósito", "seg": ["gobierno", "agro"], "top": 0, "precio": "51499.00", "antes": null, "fotos": ["img/modelos/dr160-1.webp"], "desc": "Ficha técnica Suzuki DR160: moto doble propósito de 162 cc y 12 CV con inyección EFI y ABS delantero. Cotiza en Ferbel; preaprobación de crédito en 3 min.", "colores": "", "url": "https://ferbelpowersports.com/moto/dr160/", "specs": {"Motor": "enfriado por aire", "Cilindrada": "162 cc", "Alimentación": "EFI", "Diámetro x Carrera": "60 mm x 57.4 mm", "Potencia": "12 CV", "Arranque": "Eléctrico", "Capacidad de combustible": "12.2 L", "Transmisión": "5 velocidades", "Suspensión delantera": "Telescópica", "Suspensión trasera": "Monoamortiguador", "Freno delantero": "Disco ABS", "Freno trasero": "Disco", "Neumático delantero": "90/90 - R19", "Neumático trasero": "110/90 - R17", "Longitud total": "2070 mm", "Ancho total": "825 mm", "Altura total": "1150 mm", "Altura del asiento": "845 mm", "Distancia entre ejes": "1365 mm", "Distancia mínima al suelo": "244 mm", "Peso total con líquidos": "138 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/dr160-1-987x1024.webp"]}, {"id": "burgman-street-125", "marca": "Suzuki", "n": "Burgman Street 125", "anio": "2027", "cat": "Scooter", "seg": ["reparto"], "top": 0, "precio": "46999.00", "antes": null, "fotos": ["img/modelos/burgman-street-125-1.webp"], "desc": "Ficha técnica Suzuki Burgman Street 125: scooter de 124 cc y 8.6 CV con transmisión CVT y arranque eléctrico. Cotiza en Ferbel; preaprobación de crédito en 3 min.", "colores": "", "url": "https://ferbelpowersports.com/moto/burgman-street-125/", "specs": {"Motor": "4 tiempos, enfriado por aire SOHC", "Cilindrada": "124 cc", "Alimentación": "Carburador", "Diámetro x Carrera": "52.5 mm x 57.4 mm", "Potencia": "8.6 CV", "Arranque": "Eléctrico + pedal", "Capacidad de combustible": "5.6 L", "Transmisión": "CVT", "Suspensión delantera": "Telescópica", "Suspensión trasera": "Hidráulica", "Freno delantero": "Disco", "Freno trasero": "Tambor", "Neumático delantero": "90/90-12 54j", "Neumático trasero": "90/100-10 53j", "Longitud total": "1880 mm", "Ancho total": "675 mm", "Altura total": "1140 mm", "Altura del asiento": "780 mm", "Distancia entre ejes": "1265 mm", "Distancia mínima al suelo": "160 mm", "Peso total con líquidos": "108 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/suzuki-burgman-125-scooter-catalogo.webp"]}, {"id": "ax4", "marca": "Suzuki", "n": "AX4", "anio": "2026", "cat": "Trabajo", "seg": ["reparto", "gobierno", "agro"], "top": 0, "precio": "28500.00", "antes": null, "fotos": ["img/modelos/ax4-1.webp"], "desc": "Ficha técnica Suzuki AX4: moto de trabajo de 113 cc y 8 CV con suspensión trasera ajustable. Cotiza en Ferbel con preaprobación de crédito en 3 minutos.", "colores": "", "url": "https://ferbelpowersports.com/moto/ax4/", "specs": {"Motor": "4 tiempos, enfriado por aire SOHC", "Cilindrada": "113 cc", "Alimentación": "Carburador MIKUNI BS22", "Diámetro x Carrera": "51 mm x 55.2 mm", "Potencia": "8 CV", "Arranque": "Pedal", "Capacidad de combustible": "9.2 L", "Transmisión": "4 velocidades", "Suspensión delantera": "Telescópica hidráulica con resorte", "Suspensión trasera": "Basculante con doble amortiguador", "Freno delantero": "Tambor", "Freno trasero": "Tambor", "Neumático delantero": "2.50 R17", "Neumático trasero": "2.75 R17", "Longitud total": "1900 mm", "Ancho total": "750 mm", "Altura total": "1050 mm", "Altura del asiento": "766 mm", "Distancia entre ejes": "1215 mm", "Distancia mínima al suelo": "140 mm", "Peso total con líquidos": "108 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/ax4.webp"]}, {"id": "ntorq-125-re", "marca": "TVS", "n": "NTorq 125 Race", "anio": "2025", "cat": "Scooter", "seg": ["reparto"], "top": 0, "precio": "32990.00", "antes": null, "fotos": ["img/modelos/ntorq-125-re-1.webp"], "desc": "Ficha técnica TVS NTorq 125 Race: scooter de 124 cc y 9.25 HP con inyección EFI y SmartXconnect. Cotiza en Ferbel con preaprobación de crédito en 3 minutos.", "colores": "", "url": "https://ferbelpowersports.com/moto/ntorq-125-re/", "specs": {"Motor": "Monocilíndrico, 4 tiempos, 3 válvulas, refrigerado por aire", "Cilindrada": "124 cc", "Alimentación": "EFI", "Diámetro x Carrera": "53.5 mm x 55.5 mm", "Potencia": "9.25 HP @ 7500 rpm", "Torque Máximo": "10.5 Nm @ 5500 rpm", "Arranque": "Eléctrico y de pedal", "Capacidad de combustible": "5 L", "Transmisión": "CVT", "Suspensión delantera": "Horquilla telescópica", "Suspensión trasera": "Monoamortiguador hidráulico", "Freno delantero": "Disco de 220 mm con SBT", "Freno trasero": "Tambor", "Neumático delantero": "100/80-12", "Neumático trasero": "110/80-12", "Longitud total": "1,865 mm", "Ancho total": "710 mm", "Altura total": "1,160 mm", "Altura del asiento": "770 mm", "Distancia entre ejes": "1,285 mm", "Distancia mínima al suelo": "155 mm", "Peso total con líquidos": "118 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/Ntorq-125-RE-Red.webp"]}, {"id": "hlx-150-f-5-gear", "marca": "TVS", "n": "HLX 150 F 5 Gear", "anio": "2026", "cat": "Trabajo", "seg": ["reparto"], "top": 0, "precio": "25990.00", "antes": null, "fotos": ["img/modelos/hlx-150-f-5-gear-1.webp"], "desc": "Ficha técnica TVS HLX 150 F 5 Gear: moto de trabajo de 147 cc y 11.93 HP con freno de disco delantero. Cotiza en Ferbel; preaprobación de crédito en 3 min.", "colores": "", "url": "https://ferbelpowersports.com/moto/hlx-150-f-5-gear/", "specs": {"Motor": "Monocilíndrico, 4 tiempos, refrigerado por aire", "Cilindrada": "147 cc", "Alimentación": "PZ", "Diámetro x Carrera": "57.0 × 57.8 mm", "Potencia": "11.93 HP @ 7,500 rpm", "Torque Máximo": "12.3 Nm @ 5,000 rpm", "Arranque": "Eléctrico y de pedal", "Capacidad de combustible": "12 L", "Transmisión": "MT", "Suspensión delantera": "Horquilla telescópica", "Suspensión trasera": "amortiguador hidráulico", "Freno delantero": "Tambor de 130 mm", "Freno trasero": "Tambor", "Neumático delantero": "2.75 × 17, 41P", "Neumático trasero": "100/90-17, 51P", "Longitud total": "2,040 mm", "Ancho total": "745 mm", "Altura total": "1,150 mm", "Altura del asiento": "834 mm", "Distancia entre ejes": "1,295 mm", "Distancia mínima al suelo": "195 mm", "Peso total con líquidos": "125 kg"}, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/HLX-150-5-Gear-Red.webp"]}, {"id": "outlander-max-700-orugas", "marca": "Can-Am", "n": "Outlander MAX DPS 700 con orugas Apache XC", "anio": "2027", "cat": "ATV", "seg": ["rescate", "gobierno", "agro"], "top": 0, "precio": null, "antes": null, "fotos": ["img/modelos/outlander-max-700-orugas-1.png"], "desc": "Cuatrimoto biplaza con cuatro módulos de oruga Apache XC para ceniza volcánica, nieve, lodo y pendientes. Incluye módulo DPS para orugas, prefiltro de admisión y recalibración de CVT y ECU para operar arriba de 4,000 m.", "colores": "", "url": "", "ficha": "", "fotos_origen": ["img/modelos/outlander-max-700-orugas-1.png"], "specs": {"Motor": "Rotax ACE 650 cc, 4 tiempos, 1 cilindro, enfriado por líquido", "Potencia": "50 hp", "Alimentación": "Inyección electrónica", "Arranque": "Eléctrico", "Transmisión": "CVT con embrague pDrive, posiciones L/H/N/R/P", "Tracción": "2WD/4WD seleccionable, diferencial delantero Visco-Lok QE", "Dirección": "Asistida dinámica DPS de tres modos", "Frenos": "Disco delantero y trasero", "Configuración": "MAX biplaza de fábrica", "Sistema de orugas": "Apache XC, cuatro módulos (715008664)", "Kit de montaje": "Apache XC / XC LT (715008264)", "Módulo DPS para orugas": "715006266", "Prefiltro de admisión": "715008314", "Ancho de banda": "11.5 in delantera · 13 in trasera", "Altura libre al piso con orugas": "404 mm promedio", "Recalibración para altura": "CVT y ECU, coordinada con BRP", "Tanque": "19.5 L", "Parrillas": "54.4 kg delantera · 109 kg trasera", "Carga total nominal": "272 kg (conductor, pasajero, carga y accesorios)", "Capacidad de arrastre": "830 kg con freno · 394 kg sin freno", "Peso seco (modelo base)": "356.1 kg", "Medidas (modelo base)": "239.2 × 120.9 × 137.1 cm"}}, {"id": "1000mt-x", "marca": "CFMOTO", "n": "1000MT-X", "anio": "2027", "cat": "Doble propósito", "seg": ["seguridad", "rescate", "gobierno"], "top": 0, "precio": null, "antes": null, "fotos": ["img/modelos/1000mt-x-1.png"], "fotos_origen": ["https://global.cfmoto.com/content/dam/cfmoto/site/global/product/motorcycle/mt----mult-touring/1000mtx/model/model1.png"], "desc": "Doble propósito de 946 cc y 113 hp con suspensión KYB ajustable, frenos Brembo, ABS y control de tracción en curva, quickshifter y control crucero. Base ideal para escolta y patrullaje de largo alcance.", "colores": "", "url": "", "ficha": "", "specs": {"Motor": "Bicilíndrico en línea, 4 tiempos, DOHC, 8 válvulas", "Cilindrada": "946 cc", "Diámetro x carrera": "92.5 × 70.4 mm", "Potencia": "113 hp / 8,500 rpm", "Torque": "105 N·m / 6,250 rpm", "Alimentación": "Inyección electrónica", "Enfriamiento": "Líquido", "Transmisión": "6 velocidades, embrague antirrebote, quickshifter", "Transmisión final": "Cadena", "Chasis": "Tubular de acero", "Suspensión delantera": "Horquilla invertida KYB de 48 mm, ajustable, 230 mm de recorrido", "Suspensión trasera": "Monoamortiguador KYB ajustable, 230 mm de recorrido", "Freno delantero": "Doble disco de 320 mm, pinzas radiales Brembo de 4 pistones", "Freno trasero": "Disco de 260 mm, pinza Brembo de 2 pistones", "Electrónica": "ABS y control de tracción en curva (IMU Bosch), modos de manejo, control crucero", "Llantas": "90/90-21 (del.) · 150/70-18 (tras.), rin de rayos sin cámara", "Largo / ancho / alto": "2,288 / 945 / 1,476 mm", "Altura del asiento": "870 mm", "Distancia libre al piso": "230 mm", "Tanque": "22.5 L", "Peso en seco": "222 kg", "Instrumentos": "Pantalla TFT"}}];const OCULTOS=[{"id": "800mt-x", "marca": "CFMOTO", "n": "800MT-X", "anio": "2026", "cat": "Doble propósito", "seg": ["rescate", "seguridad"], "top": 0, "precio": "209999.00", "antes": null, "fotos": ["img/modelos/800mt-x-1.avif"], "desc": "Ficha técnica CFMOTO 800MT-X: doble propósito de 799 cc y 94 HP con tanque de 22.5 L y barras invertidas. Cotiza en Ferbel; preaprobación de crédito en 3 min.", "colores": "", "url": "https://ferbelpowersports.com/moto/800mt-x/", "specs": {"Motor": "Bicilíndrico en paralelo, 4 tiempos", "Cilindrada": "799 cc", "Potencia": "94 HP @ 8500 RPM", "Torque Máximo": "87NM @ 6750 RPM", "Capacidad de combustible": "22.5 L", "Transmisión": "6 velocidades", "Suspensión delantera": "Barras invertidas de 48mm", "Suspensión trasera": "Monoshock central ajustable", "Freno delantero": "Disco de 320 mm con pinza de 4 pistones en anclaje radial J.Juan", "Freno trasero": "Disco simple  de 260mm con pinza de doble pistón J.Juan", "Neumático delantero": "90/90-21 M/C 54H", "Neumático trasero": "150/70 R18 M/C 70H", "Longitud total": "2288 mm", "Ancho total": "945 mm", "Altura total": "1426 mm", "Altura del asiento": "830 / 870 mm", "Distancia entre ejes": "1530 mm", "Distancia mínima al suelo": "250 / 210 mm", "Peso total con líquidos": "220 kg"}, "oculto": true, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/cfmoto-800-mt-x-multi-touring-catalogo.avif"]}, {"id": "700mt", "marca": "CFMOTO", "n": "700 MT G2", "anio": "2027", "cat": "Doble propósito", "seg": ["rescate", "seguridad"], "top": 0, "precio": "168800.00", "antes": null, "fotos": ["img/modelos/700mt-1.avif"], "desc": "Ficha técnica CFMOTO 700MT G2: doble propósito de 693 cc con motor bicilíndrico y tanque de 18 L. Cotiza en Ferbel con preaprobación de crédito en 3 minutos.", "colores": "", "url": "https://ferbelpowersports.com/moto/700mt/", "specs": {"Motor": "2 cilindros, 4 tiempos, refrigeración líquida, DOHC", "Cilindrada": "693 cc", "Diámetro x Carrera": "83 x 64.0 mm", "Potencia": "67 HP/9500 RPM", "Torque Máximo": "60 NM/6000 RPM", "Capacidad de combustible": "20L", "Transmisión": "6 velocidades", "Suspensión delantera": "Barras invertidas de 43mm regulables", "Suspensión trasera": "Basculante de doble brazo con monoshock regulable en precarga y rebote", "Freno delantero": "Doble disco de 300mm, pinza de 4 pistones opuestos.", "Freno trasero": "Disco simple de 240mm, pinza de un pistón.", "Neumático delantero": "110/80 R19", "Neumático trasero": "150/70 R17", "Longitud total": "2244 mm", "Ancho total": "932 mm", "Altura total": "1435 mm", "Altura del asiento": "800 mm", "Distancia entre ejes": "1445 mm", "Distancia mínima al suelo": "192 mm", "Peso total con líquidos": "240 kg"}, "oculto": true, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/cfmoto-700-mt-g2-multi-touring-catalogo.avif"]}, {"id": "890-adventure-r", "marca": "KTM", "n": "890 Adventure R", "anio": "2026", "cat": "Doble propósito", "seg": ["seguridad"], "top": 0, "precio": "329200.00", "antes": null, "fotos": ["img/modelos/890-adventure-r-1.png"], "desc": "Ficha técnica KTM 890 Adventure R: doble propósito de 889 cc y 105 PS, ABS en curvas y control de tracción. Cotiza en Ferbel; preaprobación de crédito en 3 min.", "colores": "", "url": "https://ferbelpowersports.com/moto/890-adventure-r/", "specs": {"Motor": "Bicilíndrico paralelo de 4 tiempos", "Cilindrada": "889 cc", "Potencia": "105 PS", "Torque Máximo": "100 Nm", "Capacidad de combustible": "20 L", "Transmisión": "6 marchas", "Suspensión delantera": "WP XPLOR-USD Ø 48 mm, 240 mm de recorrido", "Suspensión trasera": "Monoamortiguador WP XPLOR, 240 mm de recorrido", "Freno delantero": "2 pinzas de 4 pistones montadas radialmente", "Freno trasero": "Pinza flotante de 2 pistones, disco de freno", "Neumático delantero": "2.50 x 21\"", "Neumático trasero": "4.50 x 18\"", "Altura del asiento": "880 mm", "Distancia entre ejes": "1.528 mm", "Distancia mínima al suelo": "263 mm", "Peso total con líquidos": "215 kg"}, "oculto": true, "fotos_origen": ["https://ferbelpowersports.com/wp-content/uploads/2026/08/PHO_BIKE_90_RE_KTM-travel-bikes-890-adventure-r-eu-dakar-winner-logo-us_SALL_AEPI_V1.png"]}, {"id": "v-strom-650-xt", "marca": "Suzuki", "n": "V-Strom 650 XT", "anio": "", "cat": "Doble propósito", "seg": ["seguridad", "gobierno"], "top": 0, "precio": null, "antes": null, "oculto": true, "fotos": ["fotos/proyectos/vstrom650-2.jpg"], "desc": "Doble propósito con motor V-twin de 645 cc, probada por corporaciones de seguridad en todo el país. Cómoda para turnos largos y con tanque de 20 L.", "colores": "", "url": "", "ficha": "", "specs": {"Motor": "Bicilíndrico en V a 90°, 4 tiempos, DOHC, enfriado por líquido", "Cilindrada": "645 cc", "Diámetro x carrera": "81.0 × 62.6 mm", "Relación de compresión": "11.2:1", "Alimentación": "Inyección electrónica", "Arranque": "Eléctrico", "Transmisión": "6 velocidades", "Suspensión delantera": "Telescópica, resorte helicoidal, amortiguada por aceite", "Suspensión trasera": "Tipo link, precarga ajustable", "Freno delantero": "Doble disco", "Freno trasero": "Disco", "Llanta delantera": "110/80R19 sin cámara", "Llanta trasera": "150/70R17 sin cámara", "Largo / ancho / alto": "2,275 / 910 / 1,405 mm", "Distancia entre ejes": "1,560 mm", "Distancia libre al piso": "170 mm", "Altura del asiento": "835 mm", "Peso en orden de marcha": "216 kg", "Tanque": "20 L"}}];/*MODELOS-FIN*/
+
+const SEGMENTOS=[
+ {id:"seguridad",t:"Seguridad pública",d:"Patrullas en moto y cuatrimoto para policía, tránsito y vigilancia.",foto:"v-strom-250-sx"},
+ {id:"gobierno",t:"Gobierno y licitaciones",d:"Unidades para dependencias, municipios y programas sociales.",foto:"tracer-9-gt"},
+ {id:"reparto",t:"Reparto y carga",d:"Motos de trabajo y scooters económicos para última milla.",foto:"ray-zr"},
+ {id:"agro",t:"Campo y agro",d:"Cuatrimotos para ranchos, huertas, plantas y obra.",foto:"outlander-std-500"},
+ {id:"rescate",t:"Rescate y protección civil",d:"Doble propósito y cuatrimotos para llegar a donde sea.",foto:"outlander-std-500"},
+];
+/* Proyectos: cifras de SAP (ventas a clientes con 4+ unidades, 2022–2026). Fotos en fotos/proyectos/ */
+const PROYECTOS=[
+ {pat:"800mt-x",luz:"rojo",id:"bomberos",t:"Motos de reacción inmediata para bomberos",seg:"rescate",modelo:"",mn:"800MT-X",mm:"CFMOTO",u:"7",periodo:"Dic 2026",nf:9,nv:7,d:"Heroico Cuerpo de Bomberos de la CDMX: CFMOTO 800MT-X con torreta roja, doble sirena, códigos rojos, extintores y caja trasera."},
+ {pat:"tracer-9-gt",luz:"ra",id:"tracer",t:"Patrullas Tracer 9 GT para Policía Municipal",seg:"seguridad",modelo:"tracer-9-gt",u:"52",periodo:"2026",nf:14,nv:2,d:"Policía Municipal de Mexicali: Yamaha Tracer 9 GT con maletas y top case rotulados, códigos LED rojo/azul, sirena, defensas y protector de motor."},
+ {pat:"mt-07",luz:"ra",id:"mt07",t:"Yamaha MT-07 para Policía Estatal",seg:"seguridad",modelo:"mt-07",u:"",periodo:"",nf:1,nv:0,d:"Policía Estatal: Yamaha MT-07 rotuladas con número económico, top case y maletas laterales de aluminio, y defensas de motor."},
+ {pat:"890-adventure-r",luz:"ra",id:"ktm890",t:"KTM 890 Adventure para Seguridad Ciudadana",seg:"seguridad",modelo:"",mn:"890 Adventure",mm:"KTM",u:"Lic.",periodo:"2026",nf:11,nv:4,d:"Licitación de Seguridad Ciudadana: KTM 890 Adventure con torreta telescópica, códigos LED rojo/azul, caja trasera rotulada y defensas."},
+ {pat:"yzf-r3",luz:"ra",id:"r3",t:"Motos de tránsito Yamaha R3 para la CDMX",seg:"gobierno",modelo:"",mn:"R3",mm:"Yamaha",u:"+380",periodo:"2025–2026",nf:3,nv:6,d:"Gobierno de la Ciudad de México: Yamaha R3 rotuladas para Tránsito y SSC, con torreta telescópica y códigos LED."},
+ {id:"outlander",t:"Cuatrimotos Can-Am Outlander de patrulla",seg:"seguridad",modelo:"outlander-std-500",u:"+140",periodo:"2024–2026",nf:8,nv:0,d:"Outlander 500 con torreta, códigos LED, caja trasera y rotulado para Guardia Nacional, Policía Estatal y policías municipales; también para ranchos, parques industriales y vigilancia."},
+ {pat:"v-strom-650-xt",luz:"ra",id:"vstrom650",t:"V-Strom 650 para seguridad pública",seg:"seguridad",modelo:"",mn:"V-Strom 650",mm:"Suzuki",u:"185",periodo:"2020–2021",nf:7,nv:0,d:"Policía Municipal de Cuautla (Jaguares), SEDENA y Guardia Nacional: Suzuki V-Strom 650 rotuladas con número económico, códigos LED, torreta, sirena y defensas. Desfilaron en el Zócalo de la CDMX."},
+ {id:"cascos",t:"Cascos rotulados para Policía Municipal",seg:"seguridad",modelo:"",mn:"Casco KOV",mm:"vinil reflejante",u:"",periodo:"",nf:4,nv:0,d:"Cascos integrales negro mate con visor oscuro, rotulados con la leyenda de la corporación, franjas reflejantes y escudo en la parte trasera. Se entregan junto con las motos."},
+ {id:"utv",t:"UTV CFMOTO ZFORCE para Policía Municipal",seg:"seguridad",modelo:"",mn:"ZFORCE",mm:"CFMOTO",u:"",periodo:"",nf:2,nv:0,d:"Vehículos todo terreno de dos plazas con techo, rotulado de policía, torreta y barra de luz LED para patrullaje en parques, cerros y zonas sin pavimento."},
+ {pat:"v-strom-250-sx",luz:"ra",id:"vstrom",t:"V-Strom 250 SX para Policía Municipal",seg:"seguridad",modelo:"v-strom-250-sx",u:"+400",periodo:"2024–2026",nf:12,nv:5,d:"Nuestra moto más vendida en flotilla: maletas de aluminio rotuladas, torreta, códigos y número económico para municipios y empresas de seguridad."},
+ {pat:"700mt",luz:"rojo",id:"bomberos700",t:"Primera flotilla de motos para bomberos",seg:"rescate",modelo:"",mn:"700MT",mm:"CFMOTO",u:"10",periodo:"2025",nf:2,nv:6,d:"Bomberos de la CDMX: CFMOTO 700MT con extintor lateral, caja trasera, torreta y códigos rojos."},
+ {id:"xtz",t:"Yamaha XTZ para la Comisión Estatal de Aguas",seg:"gobierno",modelo:"xtz-125-e",u:"",periodo:"",nf:3,nv:0,d:"Comisión Estatal de Aguas de Querétaro: Yamaha XTZ blancas con top case y logotipo de la dependencia, para cuadrillas de lectura, inspección y mantenimiento de la red."},
+ {id:"expo",t:"Ferbel PowerSports en Expo Seguridad México",seg:"seguridad",modelo:"",mn:"Stand",mm:"con Jomtel y Federal Signal",u:"3",periodo:"2026",nf:5,nv:6,d:"Exhibimos unidades equipadas: Yamaha R3 de Policía CDMX y Can-Am Outlander de Guardia Nacional, con torretas y códigos Federal Signal."},
+];
+
+/* Federal Signal: códigos de SAP (lo que compramos e instalamos normalmente) */
+const FS=[
+ {id:"fs-co400ra",cod:"CO400RA",cat:"Torretas",ic:"sirena",t:"Torreta telescópica CO400 rojo/azul",d:"La torreta de poste que instalamos en moto-patrullas y cuatrimotos. Visible a 360° por encima del tráfico.",b:["LED rojo y azul","Poste telescópico abatible","12 VCD"],ficha:"docs/federal-signal-co400.pdf"},
+ {id:"fs-co400r",cod:"CO-400R",cat:"Torretas",ic:"sirena",t:"Torreta telescópica CO400 roja (bomberos)",d:"Versión roja para bomberos, rescate y protección civil.",b:["3 secciones, 15 LEDs","Rojo","Ideal para doble propósito"],ficha:"docs/federal-signal-co400.pdf"},
+ {id:"fs-ba6",cod:"BA-6",cat:"Montaje y protección",ic:"llave",t:"Kit de montaje para torreta telescópica",d:"Soporte y herrajes para fijar la torreta a la parrilla o caja trasera.",b:["Acero","Para serie CO400"]},
+ {id:"fs-wpa112",cod:"WPA112",cat:"Códigos y perimetrales",ic:"ok",t:"Juego de códigos LED azul/rojo",d:"Luces de advertencia frontales para defensa o carenado.",b:["Azul y rojo","Juego completo","12 VCD"]},
+ {id:"fs-mps31u",cod:"MPS31U-R / -B",cat:"Códigos y perimetrales",ic:"ok",t:"Códigos MicroPulse Ultra 3 LEDs",d:"Luz perimetral compacta de alta intensidad. En rojo o azul, se instala al frente, lados o atrás.",b:["3 LEDs","Rojo o azul","Montaje en superficie"]},
+ {id:"fs-ipx3",cod:"IPX3",cat:"Códigos y perimetrales",ic:"ok",t:"Luz auxiliar Impaxx 3 LEDs",d:"Luz auxiliar delgada para defensas y laterales.",b:["3 LEDs","12 VCD","Juego de 4"]},
+ {id:"fs-pvl",cod:"PVL416139",cat:"Códigos y perimetrales",ic:"ok",t:"Kit de estrobo con balastra",d:"Kit de estrobo para vehículos de emergencia.",b:["Incluye balastra","Kit completo"]},
+ {id:"fs-scs1000",cod:"SCS1000",cat:"Sirenas",ic:"sirena",t:"Sirena y bocina compacta de 30 W",d:"Sirena con tonos de emergencia y bocina, diseñada para el espacio reducido de una moto.",b:["30 W","Tonos de emergencia y voceo","Compacta"]},
+ {id:"fs-400423301",cod:"400-423-301",cat:"Controladores",ic:"lista",t:"Controlador de luces y sirena para motocicleta",d:"Switch de 4 posiciones al alcance del manubrio para operar torreta, códigos y sirena.",b:["4 posiciones","Para motocicleta","Resistente a intemperie"]},
+ {id:"fs-bgw60",cod:"BGW-60",cat:"Montaje y protección",ic:"escudo",t:"Protector de descarga de batería 60 A",d:"Corta el equipo de emergencia antes de que la batería quede sin carga para arrancar.",b:["60 A","12 VCD"]},
+ {id:"fs-inst-torreta",cod:"Servicio",cat:"Instalación",ic:"llave",t:"Instalación de torreta",d:"Montaje, cableado y prueba en nuestro taller, con arnés protegido.",b:["Taller Ferbel","Garantía de instalación"]},
+ {id:"fs-inst-sirena",cod:"Servicio",cat:"Instalación",ic:"llave",t:"Instalación o cambio de sirena y altoparlante",d:"Instalación de sirena, bocina y controlador, o cambio en unidades de tu flotilla.",b:["Taller Ferbel","Para flotillas en operación"]},
+];
+const KITS={patrulla:["fs-co400ra","fs-ba6","fs-scs1000","fs-400423301","fs-mps31u","fs-bgw60","fs-inst-torreta"],bomberos:["fs-co400r","fs-ba6","fs-scs1000","fs-400423301","fs-mps31u","fs-inst-torreta"]};
+const NOTAS=[
+ {c:"Trámites",t:"Qué necesitas para comprar una moto en CDMX y Estado de México (2026)",d:"Documentos, placas, licencia y seguro: costos 2026, pasos y cómo te ayudamos en Ferbel.",img:"img/notas/nota-requisitos.webp",url:"https://ferbelpowersports.com/requisitos-comprar-moto-cdmx/"},
+ {c:"Financiamiento",t:"Cómo aprovechar promociones y financiamiento al comprar tu moto nueva",d:"",img:"img/notas/nota-financiamiento.webp",url:"https://ferbelpowersports.com/promociones-financiamiento-moto-nueva/"},
+ {c:"Mantenimiento",t:"El mantenimiento que tu moto necesita después de una ruta larga",d:"",img:"img/notas/nota-mantenimiento.png",url:"https://ferbelpowersports.com/el-mantenimiento-que-tu-moto-necesita-despues-de-una-ruta-larga/"},
+ {c:"Guía de compra",t:"Qué considerar antes de elegir una motocicleta",d:"",img:"img/notas/nota-primera.png",url:"https://ferbelpowersports.com/que-considerar-antes-de-elegir-tu-primera-motocicleta/"},
+ {c:"Operación",t:"Cómo preparar tu moto para una ruta de montaña",d:"",img:"img/notas/nota-montana.png",url:"https://ferbelpowersports.com/como-preparar-tu-moto-para-una-ruta-de-montana-2/"},
+];
+const FAQS=[
+ ["¿Desde cuántas unidades se considera flotilla?","Desde 3 unidades te atiende un asesor de flotillas con precio por volumen. Para proyectos grandes armamos una propuesta a la medida."],
+ ["¿Participan en licitaciones de gobierno?","Sí. Hemos entregado proyectos por licitación. Te apoyamos con fichas técnicas, cartas de respaldo de marca, garantías y anexos técnicos."],
+ ["¿Pueden entregar las unidades equipadas y rotuladas?","Sí. Instalamos torretas, cajas, defensas, GPS y rotulado en nuestro taller antes de la entrega."],
+ ["¿Son distribuidores de Federal Signal?","Sí, somos distribuidores. Vendemos e instalamos torretas, sirenas, códigos y controladores Federal Signal, y te damos carta de distribuidor y fichas del fabricante para tu licitación."],
+ ["¿Equipan unidades para bomberos y rescate?","Sí. Acabamos de entregar motos de reacción inmediata al Heroico Cuerpo de Bomberos de la CDMX con torreta roja, doble sirena, códigos rojos, extintores y caja trasera."],
+ ["¿Tienen arrendamiento?","Sí, rentamos unidades para tu operación. Pregúntale a tu asesor por plazos y condiciones."],
+ ["¿Cómo funciona el servicio para flotillas?","Planes de mantenimiento por kilometraje, citas prioritarias y refacciones en stock en nuestras 5 sucursales."],
+ ["¿Dónde puedo ver las unidades?","En nuestras sucursales de Roma Norte, Satélite, Aeropuerto, Coapa y Patriotismo."],
+];
+const MARCAS=["suzuki","yamaha","ktm","canam","cfmoto","tvs","kawasaki","ducati","husqvarna","bajaj","qjmotor","cflite"];
+
+/* ===================================================================== */
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const M=id=>MODELOS.find(m=>m.id===id)||OCULTOS.find(m=>m.id===id);
+const peso=n=>n==null?"":"$"+Number(n).toLocaleString("es-MX");
+const nombre=m=>m.cod?`Federal Signal ${m.cod==="Servicio"?"":m.cod+" · "}${m.t}`:`${m.marca} ${m.n}`;
+const item=id=>M(id)||FS.find(x=>x.id===id);
+const fotoItem=m=>m&&m.cod?"img/fs-item.svg":fotoPrincipal(m);
+const segNom=id=>(SEGMENTOS.find(s=>s.id===id)||{}).t||id;
+function fotoPrincipal(m){return (m&&m.fotos&&m.fotos[0])||"img/foto-pendiente.svg"}
+function spec(m,...k){for(const x of k){const e=Object.entries(m.specs||{}).find(([a])=>a.toLowerCase().startsWith(x.toLowerCase()));if(e)return e[1]}return ""}
+function cc(m){const c=spec(m,"Cilindrada");return c?(/cc|c\.c/i.test(c)?c:c+" cc"):(m.cat==="Electric"?"Eléctrica":"")}
+
+/* Header y navegación */
+addEventListener("scroll",()=>{
+  $("#header").classList.toggle("chico",scrollY>40);
+  let act=null;$$("#secnav a").forEach(a=>{const s=$(a.getAttribute("href"));if(s&&s.getBoundingClientRect().top<200)act=a});
+  $$("#secnav a").forEach(a=>a.classList.toggle("on",a===act));
+});
+
+/* Hero: tarjeta del más vendido */
+(()=>{const m=M("v-strom-250-sx");if(!m)return;
+ $("#topCard").innerHTML=`<div class="top-card"><span class="et">${ic("trofeo")} La más vendida en flotillas</span>
+  <img src="${fotoPrincipal(m)}" alt="${nombre(m)}"><h4>${nombre(m)}</h4><div class="sub">Patrullaje · Seguridad · Gobierno</div>
+  <div class="fila"><span class="precio">${m.antes?`<span class="antes">${peso(m.antes)}</span>`:""}<b>${peso(m.precio)}</b><small>MXN</small></span>
+  <button class="btn btn-oscuro btn-xs" onclick="verFicha('${m.id}')">Ver ficha ${ic("flecha","ic-mover")}</button></div></div>`})();
+
+$("#marcas").innerHTML=MARCAS.map(n=>`<span><img src="img/marcas/${n}.png" alt="${n}" onerror="this.parentNode.remove()"></span>`).join("");
+
+/* Segmentos */
+$("#segs").innerHTML=SEGMENTOS.map(s=>{const n=MODELOS.filter(m=>m.seg.includes(s.id)).length;const fm=M(s.foto);
+ return `<div class="seg" onclick="filtrar('${s.id}');location.hash='modelos'">
+  <div class="foto"><span class="n">${n} modelos</span><img src="fotos/giros/${s.id}.jpg" alt="" onerror="this.onerror=null;this.className='contain';this.src='${fotoPrincipal(fm)}'"></div>
+  <div class="txt"><h3>${s.t} ${ic("flecha")}</h3><p>${s.d}</p></div></div>`}).join("");
+
+/* Catálogo */
+let filtro="todos";
+function filtrar(id){filtro=id;pintarChips();pintarModelos()}
+function pintarChips(){$("#chips").innerHTML=[{id:"todos",t:"Todos"},...SEGMENTOS].map(s=>`<button class="chip ${filtro===s.id?"on":""}" onclick="filtrar('${s.id}')">${s.t}</button>`).join("")}
+$("#orden").onchange=pintarModelos;
+function pintarModelos(){
+  let l=MODELOS.filter(m=>filtro==="todos"||m.seg.includes(filtro));
+  const o=$("#orden").value;
+  if(o==="precio-asc")l=[...l].sort((a,b)=>(a.precio??1e9)-(b.precio??1e9));
+  if(o==="precio-desc")l=[...l].sort((a,b)=>(b.precio??-1)-(a.precio??-1));
+  $("#modelosGrid").innerHTML=l.map(m=>`
+   <article class="card">
+    <div class="img" onclick="verFicha('${m.id}')">
+      ${m.top?`<span class="badge">${ic("trofeo")} #${m.top} en flotillas</span>`:""}${m.antes?`<span class="badge promo">Promoción</span>`:""}
+      ${m.fotos.length?`<img src="${m.fotos[0]}" alt="${nombre(m)}" loading="lazy">`:`<div style="text-align:center;color:var(--g4);font-size:13px">${ic("foto")}<br>Foto por cargar</div>`}
+    </div>
+    <div class="cuerpo">
+      <span class="marca">${m.marca}</span>
+      <h3>${m.n} ${m.anio||""}</h3>
+      <div class="precio">${m.precio?`${m.antes?`<span class="antes">${peso(m.antes)}</span>`:""}<b>${peso(m.precio)}</b><small>MXN</small>`:`<span class="cot">Precio de flotilla: cotizar</span>`}</div>
+      <div class="tags"><span>${m.cat==="Electric"?"Eléctrica":m.cat}</span>${cc(m)?`<span>${cc(m)}</span>`:""}${spec(m,"Potencia")?`<span>${spec(m,"Potencia").split(" a ")[0]}</span>`:""}</div>
+      <div class="acc">
+        <button class="btn btn-borde btn-xs" onclick="verFicha('${m.id}')">${ic("lista")} Detalles</button>
+        <button class="btn btn-borde btn-xs" onclick="fichaPDF('${m.id}')">${ic("bajar")} Ficha PDF</button>
+        <button class="btn btn-primario btn-sm ancho" onclick="agregar('${m.id}')">${ic("mas")} Agregar a cotización</button>
+      </div>
+    </div>
+   </article>`).join("");
+}
+
+/* Ficha (modal) */
+function fotosDe(m){return [...m.fotos]}
+function verFicha(id){
+  const m=M(id);const fotos=fotosDe(m);
+  const propias=[1,2,3,4,5,6].map(k=>`fotos/flotilla/${m.id}-${k}.jpg`);
+  const filas=Object.entries(m.specs||{}).map(([k,v])=>`<tr><td>${k}</td><td>${v}</td></tr>`).join("")||`<tr><td colspan="2">Ficha por cargar</td></tr>`;
+  $("#fichaCont").innerHTML=`<div class="ficha">
+   <div class="galer">
+     <div class="principal" id="fPrin">${fotos.length?`<img src="${fotos[0]}" alt="">`:`<span style="color:var(--g4)">${ic("foto")} Fotos por cargar</span>`}</div>
+     <div class="thumbs" id="fThumbs">${fotos.map((f,i)=>`<button class="${i?"":"on"}" onclick="cambiaFoto(this,'${f}',false)"><img src="${f}" alt=""></button>`).join("")}
+       ${propias.map(f=>`<button onclick="cambiaFoto(this,'${f}',true)" hidden><img src="${f}" alt="" onload="this.parentNode.hidden=false" onerror="this.parentNode.remove()"></button>`).join("")}</div>
+   </div>
+   <div class="det">
+     <span class="eyebrow" style="margin:0">${m.marca}${m.top?` · #${m.top} en flotillas`:""}</span>
+     <h2>${m.n} ${m.anio||""}</h2>
+     <div class="precio">${m.precio?`${m.antes?`<span class="antes">${peso(m.antes)}</span>`:""}<b>${peso(m.precio)}</b><small>MXN, IVA incluido · precio público</small>`:`<span class="cot">Precio de flotilla: cotizar</span>`}</div>
+     <p class="desc-m">${(m.desc||"").replace(/\n+/g,"<br>")}</p>
+     <div class="tabs"><button class="on" onclick="tab(this,0)">Especificaciones</button><button onclick="tab(this,1)">Uso en flotilla</button><button onclick="tab(this,2)">Descargas</button></div>
+     <div class="tp"><table class="tabla">${filas}</table></div>
+     <div class="tp" hidden><p style="font-size:14.5px;color:var(--g7)">Recomendada para:</p><div class="tags" style="margin:10px 0 16px">${m.seg.map(s=>`<span>${segNom(s)}</span>`).join("")}</div>
+       <p style="font-size:14.5px;color:var(--g5)">Equipamiento disponible: torreta y sirena, caja de reparto, defensas, GPS, rotulado y plan de mantenimiento. Pregúntale a tu asesor qué aplica para este modelo.</p></div>
+     <div class="tp" hidden>
+       <div class="doc"><div class="tipo">PDF</div><div class="info"><h4>Ficha técnica ${m.ficha?'<span class="of">Oficial de marca</span>':""}</h4><p>${nombre(m)}</p></div><button class="btn btn-oscuro btn-xs" onclick="fichaPDF('${m.id}')">${ic("bajar")} Bajar</button></div>
+       <div class="doc"><div class="tipo csv">CSV</div><div class="info"><h4>Especificaciones para Excel</h4><p>Para comparativos y anexos técnicos</p></div><button class="btn btn-oscuro btn-xs" onclick="comparativo(['${m.id}'])">${ic("bajar")} Bajar</button></div>
+       ${m.url?`<div class="doc"><div class="tipo mail">WEB</div><div class="info"><h4>Ver en el sitio</h4><p>Colores y disponibilidad</p></div><a class="btn btn-borde btn-xs" href="${m.url}" target="_blank">${ic("externo")} Abrir</a></div>`:""}
+     </div>
+     <div class="botones">
+       <button class="btn btn-primario" onclick="agregar('${m.id}');cerrar('mFicha')">${ic("mas")} Agregar a cotización</button>
+       <button class="btn btn-borde" onclick="fichaPDF('${m.id}')">${ic("bajar")} Ficha técnica</button>
+     </div>
+   </div></div>`;
+  abrir("mFicha");
+}
+function cambiaFoto(b,src,cover){$$("#fThumbs button").forEach(x=>x.classList.remove("on"));b.classList.add("on");$("#fPrin").innerHTML=`<img src="${src}" class="${cover?"cover":""}" alt="">`}
+function tab(b,i){const d=b.closest(".det");d.querySelectorAll(".tabs button").forEach((x,j)=>x.classList.toggle("on",j===i));d.querySelectorAll(".tp").forEach((x,j)=>x.hidden=j!==i)}
+
+/* Fichas técnicas en PDF (oficial si existe; si no, se genera con los datos del sitio) */
+const abs=p=>new URL(p,location.href).href;
+function hojaFicha(m){
+  const filas=Object.entries(m.specs||{}).map(([k,v])=>`<tr><td>${k}</td><td>${v}</td></tr>`).join("");
+  return `<section class="hoja"><header><img src="${abs("img/logo-ferbel.svg")}"><div><b>Ficha técnica</b><br>Flotillas y especiales</div></header>
+   <div class="top"><div><small>${m.marca}</small><h1>${m.n} ${m.anio||""}</h1><p>${(m.desc||"").split("\n").slice(-1)[0]}</p>
+   <div class="pr">${m.precio?`Precio público: <b>${peso(m.precio)} MXN</b> (IVA incluido)`:"Precio de flotilla: cotizar"}</div>
+   <div class="uso">Uso recomendado: ${m.seg.map(segNom).join(" · ")}</div></div>
+   ${m.fotos[0]?`<img class="foto" src="${abs(m.fotos[0])}">`:""}</div>
+   <table>${filas||"<tr><td>Especificaciones por cargar</td><td></td></tr>"}</table>
+   <footer>Ferbel PowerSports · 55 8881 6493 · hola@ferbelpowersports.com · ferbelpowersports.com<br>Precios sujetos a cambio sin previo aviso. Precio de flotilla por volumen: solicita tu cotización.</footer></section>`;
+}
+function imprimir(html,titulo){
+  const w=window.open("","_blank");if(!w){toast("Permite ventanas emergentes para bajar la ficha");return}
+  w.document.write(`<!DOCTYPE html><html><head><meta charset="utf-8"><title>${titulo}</title><style>
+   @page{size:letter;margin:14mm}body{font-family:Inter,Segoe UI,Arial,sans-serif;color:#111;margin:0}
+   .hoja{page-break-after:always;padding:6px}.hoja:last-child{page-break-after:auto}
+   header{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #ff0a00;padding-bottom:10px;margin-bottom:18px;font-size:12px;text-align:right}
+   header img{height:44px}.top{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+   small{color:#ff0a00;font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:11px}h1{font-size:28px;margin:4px 0 8px}
+   p{font-size:12.5px;color:#444}.pr{margin-top:10px;font-size:14px}.uso{font-size:12px;color:#555;margin-top:6px}
+   .foto{max-height:230px;max-width:100%;object-fit:contain;justify-self:center}
+   table{width:100%;border-collapse:collapse;margin-top:18px;font-size:12.5px}td{padding:6px 8px;border-bottom:1px solid #e5e5e5}
+   tr:nth-child(odd) td{background:#fafafa}td:first-child{color:#555;width:40%}
+   footer{margin-top:18px;font-size:10.5px;color:#666;border-top:1px solid #ddd;padding-top:8px}</style></head><body>${html}
+   <script>window.onload=()=>setTimeout(()=>print(),400)<\/script></body></html>`);
+  w.document.close();
+}
+function fichaPDF(id){const m=M(id);if(m.ficha){window.open(m.ficha,"_blank");return}imprimir(hojaFicha(m),"Ficha técnica "+nombre(m));toast("Ficha lista: elige “Guardar como PDF”")}
+const EQUIPO={
+ mps:luz=>({cod:luz==="rojo"?"MPS31U-R":"MPS31U-R / MPS31U-B",t:"Códigos MicroPulse Ultra 3",foto:"img/equipo/mps31u.jpg",
+  desc:`Luces perimetrales LED de perfil ultra delgado (1 cm) para carenado, defensas y caja trasera. Se sincronizan entre sí para destellar al mismo tiempo o alternadas. Color: ${luz==="rojo"?"rojo":"rojo y azul"}.`,
+  specs:{"Modelo":luz==="rojo"?"MPS31U-R (rojo)":"MPS31U-R (rojo) y MPS31U-B (azul)","LEDs":"3 LEDs de alta potencia por cabeza","Voltaje":"12/24 VCD","Consumo":"0.4 A a 12 VCD · 0.2 A a 24 VCD (50% de destello)","Patrones de destello":"25 seleccionables","Brillo":"3 niveles: completo, atenuado y crucero","Sincronización":"FSLink: varias luces al mismo tiempo o alternadas","Protección":"IP67, a prueba de agua y polvo","Lente":"Policarbonato resistente a rayos UV","Medidas":"8.8 × 1.0 × 3.3 cm","Temperatura de operación":"-40 °C a +80 °C","Fusible":"2 A","Normas":"SAE J845 Clase 1, R65","Garantía de fábrica":"5 años"}}),
+ sirena:()=>({cod:"SCS1000",t:"Sirena compacta SoundStar para motocicleta",foto:"img/equipo/scs1000.jpg",
+  desc:"Sirena y bocina en una sola pieza, diseñada para el espacio reducido de una moto. Conector y empaque trasero a prueba de agua. Se opera desde el control al alcance del manubrio.",
+  specs:{"Modelo":"SCS1000","Potencia":"30 W","Voltaje":"12 VCD (11 a 15.5 VCD)","Consumo":"3 A máximo","Tonos":"16 seleccionables: manual, wail, yelp, airhorn y dos tonos","Temperatura de operación":"-30 °C a +50 °C","Construcción":"Bocina y electrónica integradas, conector sellado","Norma":"Directiva europea 95/54/CE (compatibilidad electromagnética)"}}),
+ torreta:luz=>({cod:luz==="rojo"?"CO-400R":"CO400RA",t:`Torreta telescópica CO400 Solaris ${luz==="rojo"?"roja":"rojo/azul"}`,foto:"img/equipo/co400.jpg",
+  desc:`Mástil telescópico con reflector parabólico omnidireccional de 15 LEDs Solaris: se ve a 360° por encima del tráfico. Toda la electrónica va integrada, sin fuente externa. Color: ${luz==="rojo"?"rojo (bomberos y rescate)":"rojo y azul"}.`,
+  specs:{"Modelo":luz==="rojo"?"CO-400R (rojo)":"CO400RA (rojo/azul)","Voltaje":"12 VCD","Consumo":"1 A en modo intermitente","LEDs":"15 LEDs Solaris con reflector parabólico omnidireccional","Mástil":"Telescópico de 3 secciones","Medidas":"Ø 140 mm × 650 a 1,515 mm de altura","Peso":"1,580 g","Materiales":"Lente de policarbonato y carcasa de poliamida con fibra de vidrio","Montaje":"Kit BA-6 a parrilla o caja trasera","Control":"Mando al manubrio: luz prioritaria, luz de crucero y sirena","Homologación":"Reglamento R-65 Clase 1 y directiva europea de compatibilidad electromagnética"}})
+};
+function hojaEquipo(e){
+  const filas=Object.entries(e.specs).map(([k,v])=>`<tr><td>${k}</td><td>${v}</td></tr>`).join("");
+  return `<section class="hoja"><header><img src="${abs("img/logo-ferbel.svg")}"><div style="display:flex;align-items:center;gap:12px"><div><b>Ficha técnica · Equipo de emergencia</b><br>Distribuidor</div><img src="${abs("img/marcas/federal-signal.png")}" style="height:52px"></div></header>
+   <div class="top"><div><small>Federal Signal · ${e.cod}</small><h1>${e.t}</h1><p>${e.desc}</p>
+   <div class="uso">Instalación en taller Ferbel, con arnés protegido y prueba de funcionamiento.</div></div>
+   <img class="foto" src="${abs(e.foto)}"></div><table>${filas}</table>
+   <footer>Ferbel PowerSports · 55 8881 6493 · hola@ferbelpowersports.com · ferbelpowersports.com<br>Datos del fabricante; las especificaciones pueden cambiar sin previo aviso.</footer></section>`;
+}
+function patrullaPDF(id){
+  const p=PROYECTOS.find(x=>x.id===id),m=M(p.pat);if(!m)return;
+  const hojas=[hojaFicha(m),hojaEquipo(EQUIPO.mps(p.luz)),hojaEquipo(EQUIPO.sirena()),hojaEquipo(EQUIPO.torreta(p.luz))];
+  imprimir(hojas.join(""),`Motopatrulla ${nombre(m)} · ficha técnica`);toast("Ficha lista: elige “Guardar como PDF”");
+}
+function catalogoPDF(){imprimir(MODELOS.map(hojaFicha).join(""),"Catálogo de flotillas Ferbel");toast("Catálogo listo: elige “Guardar como PDF”")}
+function comparativo(ids){
+  const ms=(ids&&ids.length?ids.map(M):MODELOS);
+  const claves=[...new Set(ms.flatMap(m=>Object.keys(m.specs||{})))];
+  const fila=a=>a.map(v=>`"${String(v??"").replace(/"/g,'""')}"`).join(",");
+  const csv=[fila(["Especificación",...ms.map(nombre)]),fila(["Precio público (MXN)",...ms.map(m=>m.precio||"Cotizar")]),fila(["Uso",...ms.map(m=>m.seg.map(segNom).join(" / "))]),...claves.map(k=>fila([k,...ms.map(m=>(m.specs||{})[k]||"")]))].join("\r\n");
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["﻿"+csv],{type:"text/csv"}));a.download=ms.length===1?`Especificaciones ${nombre(ms[0])}.csv`:"Comparativo flotillas Ferbel.csv";a.click();
+  toast("Descargando comparativo para Excel");
+}
+
+/* Federal Signal */
+let filtroFs="Todos";
+function pintarFs(){const cats=["Todos",...new Set(FS.map(f=>f.cat))];
+ $("#chipsFs").innerHTML=cats.map(c=>`<button class="chip ${c===filtroFs?"on":""}" onclick="filtroFs='${c}';pintarFs()">${c}</button>`).join("");
+ $("#fsGrid").innerHTML=FS.filter(f=>filtroFs==="Todos"||f.cat===filtroFs).map(f=>`<div class="fsc">
+  <div class="top"><div class="luz">${ic(f.ic)}</div><span class="cod">${f.cod}</span></div>
+  <div class="cat">${f.cat}</div><h4>${f.t}</h4><p>${f.d}</p><ul>${f.b.map(x=>`<li>${x}</li>`).join("")}</ul>
+  <div class="acc">${f.ficha?`<a class="btn btn-borde btn-xs" href="${f.ficha}" target="_blank">${ic("bajar")} Ficha</a>`:""}<button class="btn btn-oscuro btn-xs" onclick="agregar('${f.id}')">${ic("mas")} Cotizar</button></div></div>`).join("")}
+function agregarKit(k){KITS[k].forEach(id=>carrito[id]=(carrito[id]||0)+1);pintarCarrito();toast(`Kit ${k==="patrulla"?"moto-patrulla":"bomberos"} agregado a tu cotización`)}
+function pintarVids(id,el){const P=PROYECTOS.find(p=>p.id===id);if(!P||!$(el))return;$(el).innerHTML=Array.from({length:P.nv||0},(_,i)=>`<button onclick="abrirVid('${id}',${i})" aria-label="Video ${i+1}"><img src="videos/${id}-${i+1}.jpg" alt="" loading="lazy"><span class="play"><span></span></span></button>`).join("")}
+function abrirVid(id,i){const p=PROYECTOS.findIndex(x=>x.id===id);abrirGal(p,"v");setTimeout(()=>{const v=lb.lista.indexOf(`videos/${id}-${i+1}.mp4`);if(v>=0){lb.k=v;pintarLb()}},400)}
+function abrirGalId(id,k){const i=PROYECTOS.findIndex(p=>p.id===id);abrirGal(i,k)}
+
+/* Centro de descargas */
+const DOCS=[
+ ...MODELOS.map(m=>({cat:"Motos para flotillas",t:`Ficha técnica ${nombre(m)}`,sub:m.ficha?"PDF oficial de la marca":"PDF con especificaciones completas",tipo:"PDF",m:m.id,of:!!m.ficha,acc:()=>fichaPDF(m.id)})),
+ ...PROYECTOS.filter(p=>p.pat&&M(p.pat)).map(p=>{const m=M(p.pat);return {cat:"Motopatrullas equipadas",t:`${p.luz==="rojo"?"Moto de bomberos":"Motopatrulla"} ${nombre(m)}`,sub:`Moto + códigos MPS31U + sirena SCS1000 + torreta CO400 ${p.luz==="rojo"?"(rojo)":"(rojo/azul)"}`,tipo:"PDF",foto:m.fotos[0],acc:()=>patrullaPDF(p.id)}}),
+ {cat:"Catálogos",t:"Catálogo de flotillas Ferbel (todos los modelos)",sub:`PDF · ${MODELOS.length} fichas técnicas`,tipo:"PDF",acc:catalogoPDF},
+ {cat:"Catálogos",t:"Comparativo técnico de todos los modelos",sub:"CSV para Excel · ideal para anexos técnicos",tipo:"CSV",acc:()=>comparativo()},
+ {cat:"Licitaciones",t:"Carta de distribuidor autorizado",sub:"Te la enviamos firmada por correo",tipo:"MAIL",acc:()=>pedirDoc("Carta de distribuidor autorizado")},
+ {cat:"Licitaciones",t:"Carta de garantía y soporte postventa",sub:"Te la enviamos firmada por correo",tipo:"MAIL",acc:()=>pedirDoc("Carta de garantía y soporte postventa")},
+ {cat:"Licitaciones",t:"Anexo técnico a la medida de tus bases",sub:"Mándanos las bases y lo preparamos",tipo:"MAIL",acc:()=>pedirDoc("Anexo técnico para licitación")},
+ {cat:"Federal Signal",t:"Catálogo torreta telescópica serie CO400",sub:"PDF oficial del fabricante",tipo:"PDF",of:true,acc:()=>window.open("docs/federal-signal-co400.pdf","_blank")},
+ {cat:"Federal Signal",t:"Carta de distribuidor Federal Signal",sub:"Te la enviamos firmada por correo",tipo:"MAIL",acc:()=>pedirDoc("Carta de distribuidor Federal Signal")},
+ {cat:"Federal Signal",t:"Fichas técnicas de códigos, sirena y torreta",sub:"PDF · MPS31U, SCS1000 y CO400RA",tipo:"PDF",acc:()=>{imprimir([EQUIPO.mps("ra"),EQUIPO.sirena(),EQUIPO.torreta("ra")].map(hojaEquipo).join(""),"Fichas técnicas Federal Signal");toast("Fichas listas: elige “Guardar como PDF”")}},
+ {cat:"Postventa",t:"Plan de mantenimiento por kilometraje",sub:"Por modelo, te lo enviamos por correo",tipo:"MAIL",acc:()=>pedirDoc("Plan de mantenimiento por kilometraje")},
+];
+let catDoc="Todos",sel=new Set();
+function pintarCats(){const cats=["Todos",...new Set(DOCS.map(d=>d.cat))];
+ $("#cats").innerHTML=cats.map(c=>`<button class="${c===catDoc?"on":""}" onclick="catDoc='${c}';pintarCats();pintarDocs()">${c}<small>${c==="Todos"?DOCS.length:DOCS.filter(d=>d.cat===c).length}</small></button>`).join("")}
+function pintarDocs(){
+ const q=$("#buscaDoc").value.toLowerCase().trim();
+ const l=DOCS.map((d,i)=>({...d,i})).filter(d=>(catDoc==="Todos"||d.cat===catDoc)&&(d.t+" "+d.sub).toLowerCase().includes(q));
+ $("#docs").innerHTML=l.length?l.map(d=>{const m=d.m&&M(d.m);return `<div class="doc">
+   ${d.m?`<input type="checkbox" ${sel.has(d.m)?"checked":""} onchange="marcar('${d.m}',this.checked)" aria-label="Seleccionar">`:`<span style="width:18px"></span>`}
+   ${(m&&m.fotos[0])||d.foto?`<div class="mini"><img src="${d.foto||m.fotos[0]}" alt="" loading="lazy"></div>`:`<div class="tipo ${d.tipo.toLowerCase()}">${d.tipo==="MAIL"?"DOC":d.tipo}</div>`}
+   <div class="info"><h4>${d.t}${d.of?'<span class="of">Oficial</span>':""}</h4><p>${d.cat} · ${d.sub}</p></div>
+   <button class="btn ${d.tipo==="MAIL"?"btn-borde":"btn-oscuro"} btn-xs" onclick="DOCS[${d.i}].acc()">${d.tipo==="MAIL"?ic("mail")+" Solicitar":ic("bajar")+" Descargar"}</button></div>`}).join("")
+  :`<p class="vacio" style="padding:20px 0">No encontramos documentos con “${q}”.</p>`;
+}
+function marcar(id,on){on?sel.add(id):sel.delete(id);$("#selCuenta").textContent=sel.size?`${sel.size} ficha${sel.size>1?"s":""} seleccionada${sel.size>1?"s":""}`:"Selecciona fichas para bajarlas juntas"}
+function bajarSeleccion(){if(!sel.size){toast("Selecciona al menos una ficha");return}const ms=[...sel].map(M);imprimir(ms.map(hojaFicha).join(""),"Fichas técnicas Ferbel");toast("Fichas listas: elige “Guardar como PDF”")}
+function pedirDoc(n){$("#coment").value=(($("#coment").value?$("#coment").value+"\n":""))+"Solicito: "+n;location.hash="cotizar";toast("Lo agregamos a tu solicitud")}
+$("#buscaDoc").addEventListener("input",pintarDocs);
+const EQP=[
+ {k:"Motopatrullas",foto:"fotos/proyectos/vstrom650-1.jpg",h:"Equipamiento de motopatrullas",
+  d:"Te entregamos la moto lista para salir a patrullar: señalización Federal Signal, accesorios metálicos, rotulado reflejante y papelería para tu licitación. Todo se instala y se prueba en nuestro taller.",
+  l:["Torreta, sirena y códigos Federal Signal","Defensas y protector de motor","Maletas laterales y top case","Rotulado con vinil reflejante 3M","Número económico y escudo","Prueba y garantía de instalación"],ver:"vstrom650"},
+ {k:"Bomberos y rescate",foto:"fotos/proyectos/bomberos-1.jpg",h:"Motos para bomberos y rescate",
+  d:"Unidades de reacción inmediata que llegan antes que el camión: equipo rojo de alta visibilidad y espacio para el equipo de primera respuesta.",
+  l:["Torreta y códigos rojos","Doble sirena","Extintor lateral","Caja trasera para equipo","Rotulado rojo reflejante","Defensas y protecciones"],ver:"bomberos"},
+ {k:"Cuatrimotos y UTV",foto:"fotos/proyectos/outlander-6.jpg",h:"Cuatrimotos y UTV de patrulla",
+  d:"Para caminos de terracería, nieve, parques y zonas a donde no entra una patrulla: cuatrimotos y UTV equipadas para operar todo el año.",
+  l:["Torreta telescópica","Códigos LED perimetrales","Caja trasera rotulada","Orugas para nieve y ceniza","Rotulado de la corporación","Malacate y defensas"],ver:"outlander"},
+ {k:"Venta directa de equipo",foto:"fotos/proyectos/expo-1.jpg",h:"Equipo Federal Signal para tu flotilla",
+  d:"¿Ya tienes las unidades? Te vendemos el equipo o lo instalamos y cambiamos en las unidades que ya están en operación, con fichas técnicas del fabricante.",
+  l:["Torretas","Sirenas y bocinas","Luces perimetrales","Controladores","Kits de montaje","Instalación y cambio de equipo"],ver:""}
+];
+let eqpK=0;
+function pintarEqp(){
+ $("#eqpTabs").innerHTML=EQP.map((e,i)=>`<button class="${i===eqpK?"on":""}" onclick="eqpK=${i};pintarEqp()">${e.k}</button>`).join("");
+ const e=EQP[eqpK];
+ $("#eqpPanel").innerHTML=`<img src="${e.foto}" alt="${e.h}"><div><span class="tag">#EquipamientoFerbel</span><h3>${e.h}</h3><p>${e.d}</p>
+  <ul>${e.l.map(x=>`<li>${x}</li>`).join("")}</ul>
+  <div class="btns"><a class="btn btn-primario btn-sm" href="#cotizar">Cotizar equipamiento →</a>${e.ver?`<button class="btn btn-borde btn-sm" onclick="abrirGalId('${e.ver}',0)">${ic("foto")} Ver proyecto</button>`:`<button class="btn btn-borde btn-sm" onclick="catDoc='Motopatrullas equipadas';pintarCats();pintarDocs();location.hash='descargas'">${ic("bajar")} Fichas de motopatrullas</button>`}</div></div>`;
+}
+pintarEqp();
+
+
+/* Proyectos y galería */
+let filtroP="todos";
+function fotosProy(p){const m=M(p.modelo),r=n=>Array.from({length:n},(_,k)=>k+1);return {propias:r(p.nf??8).map(k=>`fotos/proyectos/${p.id}-${k}.jpg`),videos:r(p.nv||0).map(k=>`videos/${p.id}-${k}.mp4`),modelo:m?m.fotos:[]}}
+function pintarProy(){
+ const segs=[...new Set(PROYECTOS.map(p=>p.seg))];
+ $("#chipsProy").innerHTML=["todos",...segs].map(s=>`<button class="chip ${s===filtroP?"on":""}" onclick="filtroP='${s}';pintarProy()">${s==="todos"?"Todos":segNom(s)}</button>`).join("");
+ $("#proys").innerHTML=PROYECTOS.map((p,i)=>({...p,i})).filter(p=>filtroP==="todos"||p.seg===filtroP).map(p=>{
+  const f=fotosProy(p),mf=f.modelo;const fb=k=>mf[k%Math.max(mf.length,1)]||"img/foto-pendiente.svg";
+  const celda=(k,extra="")=>`<div class="c"><img src="${f.propias[k]||(f.videos[0]||"").replace(".mp4",".jpg")||fb(k)}" alt="" loading="lazy" onerror="this.onerror=null;this.className='contain';this.src='${fb(k)}'">${extra}</div>`;
+  return `<article class="proy" onclick="abrirGal(${p.i},0)">
+   <div class="collage${!f.videos.length&&p.nf===1?" una":!f.videos.length&&p.nf===2?" dos":""}">${celda(0,f.videos.length?`<div class="vid">▶ ${f.videos.length} video${f.videos.length>1?"s":""}</div>`:"")}${celda(1)}${celda(2,`<div class="mas">${ic("foto")} Galería</div>`)}</div>
+   <div class="cuerpo"><span class="seg-tag">${segNom(p.seg)}</span><h3>${p.t}</h3><p style="font-size:14.5px;color:var(--g5)">${p.d}</p>
+    <div class="datos"><div><b>${p.mn||(M(p.modelo)||{}).n||""}</b>${p.mm||(M(p.modelo)||{}).marca||""}</div>${p.pat?`<button class="btn btn-borde btn-xs" style="margin-left:auto;align-self:center" onclick="event.stopPropagation();patrullaPDF('${p.id}')">${ic("bajar")} Ficha motopatrulla</button>`:""}</div></div></article>`}).join("");
+}
+let lb={p:0,k:0,lista:[]};
+function abrirGal(p,k){const f=fotosProy(PROYECTOS[p]);lb={p,k,lista:[]};
+ // primero las fotos propias que sí existan, si no hay ninguna se usan las del modelo
+ let pend=f.propias.length,ok=[];f.propias.forEach((s,i)=>{const im=new Image();im.onload=()=>{ok[i]=s;fin()};im.onerror=fin;im.src=s});
+ function fin(){if(pend>0&&--pend)return;lb.lista=ok.filter(Boolean);if(!lb.lista.length)lb.lista=f.modelo.length?[...f.modelo]:["img/foto-pendiente.svg"];lb.lista.push(...f.videos);if(k==="v")lb.k=lb.lista.length-f.videos.length;pintarLb();abrir("mLb")}
+ if(!pend)fin()}
+function pintarLb(){const P=PROYECTOS[lb.p],n=lb.lista.length;
+ $("#lbCont").innerHTML=`<h3 style="font-size:22px;margin-bottom:14px">${P.t}</h3><div class="grande">${/\.mp4$/.test(lb.lista[lb.k])?`<video src="${lb.lista[lb.k]}" poster="${lb.lista[lb.k].replace(".mp4",".jpg")}" controls autoplay muted playsinline></video>`:`<img src="${lb.lista[lb.k]}" alt="">`}</div>
+  <div class="nav"><button class="btn btn-vidrio btn-sm" onclick="mover(-1)" ${n<2?"disabled":""}>Anterior</button><span>${/\.mp4$/.test(lb.lista[lb.k])?"Video":"Foto"} ${lb.k+1} de ${n}</span><button class="btn btn-vidrio btn-sm" onclick="mover(1)" ${n<2?"disabled":""}>Siguiente</button></div>`}
+function mover(d){const n=lb.lista.length;lb.k=(lb.k+d+n)%n;pintarLb()}
+addEventListener("keydown",e=>{if(e.key==="Escape"){cerrar("mLb");cerrar("mFicha")}if(!$("#mLb").classList.contains("on"))return;if(e.key==="ArrowRight")mover(1);if(e.key==="ArrowLeft")mover(-1)});
+$("#galeria").innerHTML=MODELOS.filter(m=>m.fotos.length).flatMap(m=>m.fotos.slice(0,2).map(f=>({f,m}))).slice(0,24)
+ .map(({f,m})=>`<div class="g contain" onclick="verFicha('${m.id}')" title="${nombre(m)}"><img src="${f}" alt="${nombre(m)}" loading="lazy"></div>`).join("");
+
+/* Notas */
+$("#notasGrid").innerHTML=`<a class="nota" href="${NOTAS[0].url}" target="_blank"><div class="im"><img src="${NOTAS[0].img}" alt=""></div><div class="cuerpo"><span class="cat">${NOTAS[0].c}</span><h3>${NOTAS[0].t}</h3><p>${NOTAS[0].d}</p></div></a>
+ <div class="lista-notas">${NOTAS.slice(1).map(n=>`<a class="nota-h" href="${n.url}" target="_blank"><img src="${n.img}" alt="" loading="lazy"><div class="cuerpo"><span class="cat" style="font-size:11px">${n.c}</span><h4>${n.t}</h4><p>Leer nota →</p></div></a>`).join("")}</div>`;
+
+/* FAQ */
+$("#faqs").innerHTML=FAQS.map(([q,a])=>`<details><summary>${q}${ic("mas")}</summary><p>${a}</p></details>`).join("");
+
+/* Cotizador */
+let carrito={};
+$("#giroSel").innerHTML=SEGMENTOS.map(s=>`<option>${s.t}</option>`).join("")+"<option>Otro</option>";
+function agregar(id){carrito[id]=(carrito[id]||0)+1;pintarCarrito();toast(`Agregado a tu cotización: ${nombre(item(id))}`)}
+function pintarCarrito(){const ids=Object.keys(carrito),tot=ids.reduce((a,k)=>a+carrito[k],0);
+ $("#contador").textContent=tot;$("#totalU").textContent=tot?`${tot} unidad${tot>1?"es":""}`:"";
+ $("#carrito").innerHTML=ids.length?ids.map(id=>{const m=item(id);return `<div class="item"><img src="${fotoItem(m)}" alt=""><span>${nombre(m)}</span>
+   <input type="number" min="1" value="${carrito[id]}" onchange="carrito['${id}']=Math.max(1,+this.value||1);pintarCarrito()" aria-label="Unidades"><button type="button" onclick="delete carrito['${id}'];pintarCarrito()" aria-label="Quitar">${ic("x")}</button></div>`}).join("")
+  :`<p class="vacio">Agrega modelos desde el catálogo con “Agregar a cotización”, o descríbenos lo que necesitas abajo.</p>`}
+function enviar(e){e.preventDefault();const f=new FormData(e.target);
+ const lineas=Object.keys(carrito).map(id=>`- ${carrito[id]} x ${nombre(item(id))}`).join("\n")||"(sin modelos seleccionados)";
+ const cuerpo=`Solicitud de cotización de flotilla\n\nEmpresa: ${f.get("empresa")}\nRFC: ${f.get("rfc")}\nContacto: ${f.get("nombre")}\nTeléfono: ${f.get("tel")}\nCorreo: ${f.get("correo")}\nGiro: ${f.get("giro")}\nForma de compra: ${f.get("forma")}\nFecha requerida: ${f.get("fecha")}\n\nModelos:\n${lineas}\n\nComentarios:\n${f.get("comentarios")}`;
+ // DEMO: abre el correo con la solicitud lista. En el sitio real esto se conecta al CRM / formulario de WordPress.
+ location.href=`mailto:hola@ferbelpowersports.com?subject=${encodeURIComponent("Cotización de flotilla - "+f.get("empresa"))}&body=${encodeURIComponent(cuerpo)}`;
+ toast("Solicitud lista en tu correo. ¡Gracias!");}
+
+/* Utilidades */
+function abrir(id){$("#"+id).classList.add("on");document.body.style.overflow="hidden"}
+function cerrar(id){$("#"+id).classList.remove("on");if(!$$(".modal.on").length)document.body.style.overflow=""}
+let tt;function toast(t){const e=$("#toast");e.innerHTML=ic("ok")+t;e.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>e.classList.remove("on"),2800)}
+
+pintarChips();pintarModelos();pintarFs();pintarCats();pintarDocs();pintarProy();pintarCarrito();pintarVids("bomberos","#vidsBomberos");
+</script>
+</body>
+</html>

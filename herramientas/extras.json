@@ -1,0 +1,255 @@
+[
+ {
+  "id": "gl150-cargo",
+  "marca": "Honda",
+  "n": "GL150 Cargo",
+  "anio": "2027",
+  "cat": "Trabajo",
+  "seg": [
+   "reparto",
+   "gobierno"
+  ],
+  "top": 2,
+  "precio": null,
+  "antes": null,
+  "fotos": [
+   "img/modelos/gl150-cargo-1.png",
+   "img/modelos/gl150-cargo-2.png"
+  ],
+  "desc": "Moto de trabajo de 149.2 cc con parrilla de carga, arranque eléctrico y de pedal, y frenos de tambor de bajo mantenimiento. Carga hasta 120 kg.",
+  "colores": "Blanco, Rojo",
+  "url": "",
+  "specs": {
+   "Motor": "4 tiempos, monocilíndrico, SOHC",
+   "Cilindrada": "149.2 cc",
+   "Potencia": "11.2 hp / 7,000 rpm",
+   "Torque": "11.9 N·m / 5,000 rpm",
+   "Transmisión": "5 velocidades tipo retorno",
+   "Enfriamiento": "Por aire natural",
+   "Lubricación": "Forzada por bomba trocoidal, cárter húmedo",
+   "Encendido": "DC-CDI",
+   "Arranque": "Eléctrico y de pedal",
+   "Suspensión delantera": "Horquilla telescópica, 107 mm de carrera",
+   "Suspensión trasera": "Brazo oscilante con doble amortiguador, 91 mm de carrera",
+   "Freno delantero": "Tambor mecánico",
+   "Freno trasero": "Tambor mecánico",
+   "Peso en orden de marcha": "128 kg",
+   "Largo / ancho / alto": "2,037 / 778 / 1,068 mm",
+   "Altura del asiento": "768 mm",
+   "Distancia entre ejes": "1,306 mm",
+   "Distancia libre al piso": "163 mm",
+   "Llantas": "80/100-18 (del.) · 90/90-18 (tras.), con cámara",
+   "Capacidad de carga": "120 kg (conductor, carga y accesorios)",
+   "Tanque": "14.3 L (2.0 L de reserva)",
+   "Pasajeros": "1 (solo conductor)"
+  },
+  "ficha": "",
+  "fotos_origen": [
+   "https://www.comotohonda.mx/wp-content/uploads/2022/12/GL150_CARGO_blanco.png",
+   "https://www.comotohonda.mx/wp-content/uploads/2022/12/GL150_CARGO_rojo.png"
+  ]
+ },
+ {
+  "id": "outlander-500-2x4",
+  "marca": "Can-Am",
+  "n": "Outlander 500 2X4",
+  "anio": "2027",
+  "cat": "ATV",
+  "seg": [
+   "agro",
+   "seguridad",
+   "gobierno",
+   "rescate"
+  ],
+  "top": 4,
+  "precio": 167900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/outlander-500-2x4-1.jpg"
+  ],
+  "desc": "Construida para trabajar: motor Rotax, embrague CVT pDrive de bajo mantenimiento, almacenamiento frontal impermeable y plataforma de rejilla trasera.",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-atv-outlander-500-700",
+  "specs": {
+   "Motor": "Rotax 500",
+   "Transmisión": "CVT pDrive",
+   "Tracción": "2X4"
+  },
+  "ficha": "docs/ficha-outlander-500-2x4.pdf",
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/OUTLANDER_500_700/Outlander-500-2X4.jpg"
+  ]
+ },
+ {
+  "id": "outlander-std-500",
+  "marca": "Can-Am",
+  "n": "Outlander STD 500",
+  "anio": "2027",
+  "cat": "ATV",
+  "seg": [
+   "agro",
+   "seguridad",
+   "gobierno",
+   "rescate"
+  ],
+  "top": 4,
+  "precio": 183900,
+  "antes": null,
+  "fotos": [
+   "img/modelos/outlander-std-500-1.jpg"
+  ],
+  "desc": "La cuatrimoto 500 más vendida en flotillas: tracción 4X4, motor Rotax y embrague CVT pDrive para trabajo pesado en campo, vigilancia y protección civil.",
+  "colores": "",
+  "url": "https://www.ferbelrp.com.mx/can-am-atv-outlander-500-700",
+  "specs": {
+   "Motor": "Rotax 500",
+   "Transmisión": "CVT pDrive",
+   "Tracción": "4X4"
+  },
+  "ficha": "docs/ficha-outlander-500.pdf",
+  "fotos_origen": [
+   "https://www.ferbelrp.com.mx/static/agency-go-virtual/BRP/off-road/2027/OUTLANDER_500_700/Outlander-STD-500.jpg"
+  ]
+ },
+ {
+  "id": "outlander-max-700-orugas",
+  "marca": "Can-Am",
+  "n": "Outlander MAX DPS 700 con orugas Apache XC",
+  "anio": "2027",
+  "cat": "ATV",
+  "seg": [
+   "rescate",
+   "gobierno",
+   "agro"
+  ],
+  "top": 0,
+  "precio": null,
+  "antes": null,
+  "fotos": [
+   "img/modelos/outlander-max-700-orugas-1.png"
+  ],
+  "desc": "Cuatrimoto biplaza con cuatro módulos de oruga Apache XC para ceniza volcánica, nieve, lodo y pendientes. Incluye módulo DPS para orugas, prefiltro de admisión y recalibración de CVT y ECU para operar arriba de 4,000 m.",
+  "colores": "",
+  "url": "",
+  "ficha": "",
+  "fotos_origen": [
+   "img/modelos/outlander-max-700-orugas-1.png"
+  ],
+  "specs": {
+   "Motor": "Rotax ACE 650 cc, 4 tiempos, 1 cilindro, enfriado por líquido",
+   "Potencia": "50 hp",
+   "Alimentación": "Inyección electrónica",
+   "Arranque": "Eléctrico",
+   "Transmisión": "CVT con embrague pDrive, posiciones L/H/N/R/P",
+   "Tracción": "2WD/4WD seleccionable, diferencial delantero Visco-Lok QE",
+   "Dirección": "Asistida dinámica DPS de tres modos",
+   "Frenos": "Disco delantero y trasero",
+   "Configuración": "MAX biplaza de fábrica",
+   "Sistema de orugas": "Apache XC, cuatro módulos (715008664)",
+   "Kit de montaje": "Apache XC / XC LT (715008264)",
+   "Módulo DPS para orugas": "715006266",
+   "Prefiltro de admisión": "715008314",
+   "Ancho de banda": "11.5 in delantera · 13 in trasera",
+   "Altura libre al piso con orugas": "404 mm promedio",
+   "Recalibración para altura": "CVT y ECU, coordinada con BRP",
+   "Tanque": "19.5 L",
+   "Parrillas": "54.4 kg delantera · 109 kg trasera",
+   "Carga total nominal": "272 kg (conductor, pasajero, carga y accesorios)",
+   "Capacidad de arrastre": "830 kg con freno · 394 kg sin freno",
+   "Peso seco (modelo base)": "356.1 kg",
+   "Medidas (modelo base)": "239.2 × 120.9 × 137.1 cm"
+  }
+ },
+ {
+  "id": "1000mt-x",
+  "marca": "CFMOTO",
+  "n": "1000MT-X",
+  "anio": "2027",
+  "cat": "Doble propósito",
+  "seg": [
+   "seguridad",
+   "rescate",
+   "gobierno"
+  ],
+  "top": 0,
+  "precio": null,
+  "antes": null,
+  "fotos": [
+   "img/modelos/1000mt-x-1.png"
+  ],
+  "fotos_origen": [
+   "https://global.cfmoto.com/content/dam/cfmoto/site/global/product/motorcycle/mt----mult-touring/1000mtx/model/model1.png"
+  ],
+  "desc": "Doble propósito de 946 cc y 113 hp con suspensión KYB ajustable, frenos Brembo, ABS y control de tracción en curva, quickshifter y control crucero. Base ideal para escolta y patrullaje de largo alcance.",
+  "colores": "",
+  "url": "",
+  "ficha": "",
+  "specs": {
+   "Motor": "Bicilíndrico en línea, 4 tiempos, DOHC, 8 válvulas",
+   "Cilindrada": "946 cc",
+   "Diámetro x carrera": "92.5 × 70.4 mm",
+   "Potencia": "113 hp / 8,500 rpm",
+   "Torque": "105 N·m / 6,250 rpm",
+   "Alimentación": "Inyección electrónica",
+   "Enfriamiento": "Líquido",
+   "Transmisión": "6 velocidades, embrague antirrebote, quickshifter",
+   "Transmisión final": "Cadena",
+   "Chasis": "Tubular de acero",
+   "Suspensión delantera": "Horquilla invertida KYB de 48 mm, ajustable, 230 mm de recorrido",
+   "Suspensión trasera": "Monoamortiguador KYB ajustable, 230 mm de recorrido",
+   "Freno delantero": "Doble disco de 320 mm, pinzas radiales Brembo de 4 pistones",
+   "Freno trasero": "Disco de 260 mm, pinza Brembo de 2 pistones",
+   "Electrónica": "ABS y control de tracción en curva (IMU Bosch), modos de manejo, control crucero",
+   "Llantas": "90/90-21 (del.) · 150/70-18 (tras.), rin de rayos sin cámara",
+   "Largo / ancho / alto": "2,288 / 945 / 1,476 mm",
+   "Altura del asiento": "870 mm",
+   "Distancia libre al piso": "230 mm",
+   "Tanque": "22.5 L",
+   "Peso en seco": "222 kg",
+   "Instrumentos": "Pantalla TFT"
+  }
+ },
+ {
+  "id": "v-strom-650-xt",
+  "marca": "Suzuki",
+  "n": "V-Strom 650 XT",
+  "anio": "",
+  "cat": "Doble propósito",
+  "seg": [
+   "seguridad",
+   "gobierno"
+  ],
+  "top": 0,
+  "precio": null,
+  "antes": null,
+  "oculto": true,
+  "fotos": [
+   "fotos/proyectos/vstrom650-2.jpg"
+  ],
+  "desc": "Doble propósito con motor V-twin de 645 cc, probada por corporaciones de seguridad en todo el país. Cómoda para turnos largos y con tanque de 20 L.",
+  "colores": "",
+  "url": "",
+  "ficha": "",
+  "specs": {
+   "Motor": "Bicilíndrico en V a 90°, 4 tiempos, DOHC, enfriado por líquido",
+   "Cilindrada": "645 cc",
+   "Diámetro x carrera": "81.0 × 62.6 mm",
+   "Relación de compresión": "11.2:1",
+   "Alimentación": "Inyección electrónica",
+   "Arranque": "Eléctrico",
+   "Transmisión": "6 velocidades",
+   "Suspensión delantera": "Telescópica, resorte helicoidal, amortiguada por aceite",
+   "Suspensión trasera": "Tipo link, precarga ajustable",
+   "Freno delantero": "Doble disco",
+   "Freno trasero": "Disco",
+   "Llanta delantera": "110/80R19 sin cámara",
+   "Llanta trasera": "150/70R17 sin cámara",
+   "Largo / ancho / alto": "2,275 / 910 / 1,405 mm",
+   "Distancia entre ejes": "1,560 mm",
+   "Distancia libre al piso": "170 mm",
+   "Altura del asiento": "835 mm",
+   "Peso en orden de marcha": "216 kg",
+   "Tanque": "20 L"
+  }
+ }
+]
