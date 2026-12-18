@@ -963,9 +963,9 @@ function pintarModelos(){
   let l=MODELOS.filter(m=>filtro==="todos"||(cat?cat.f(m):!m.extra&&m.seg.includes(filtro))).filter(m=>!buscaC||(m.marca+" "+m.n+" "+m.cat).toLowerCase().includes(buscaC.toLowerCase()));
   const o=$("#orden").value;
   if(cat&&cat.cc&&o==="top")l=[...l].sort((a,b)=>ccNum(a)-ccNum(b));  // en categorías de motor, de menor a mayor cilindrada
-  if(filtro==="atv"&&o==="top"){  // las unidades con orugas van justo después de la Outlander 500
+  if(filtro==="atv"&&o==="top"){  // las unidades con orugas van en el lugar 3 y 4
     const or=["outlander-max-700-orugas","defender-max-xt-orugas"].map(M).filter(m=>l.includes(m));
-    l=l.filter(m=>!or.includes(m));const i=l.findIndex(m=>m.id==="outlander-max-dps-500");l.splice(i<0?l.length:i+1,0,...or)}
+    l=l.filter(m=>!or.includes(m));l.splice(Math.min(2,l.length),0,...or)}
   if(o==="precio-asc")l=[...l].sort((a,b)=>(a.precio??1e9)-(b.precio??1e9));
   if(o==="precio-desc")l=[...l].sort((a,b)=>(b.precio??-1)-(a.precio??-1));
   $("#modelosGrid").innerHTML=l.map(m=>`
