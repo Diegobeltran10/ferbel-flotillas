@@ -295,9 +295,9 @@
   }
  },
  {
-  "id": "defender-max-dps-orugas",
+  "id": "defender-max-xt-orugas",
   "marca": "Can-Am",
-  "n": "Defender MAX DPS HD9 con orugas Apache",
+  "n": "Defender MAX XT HD11 con orugas Apache",
   "anio": "2027",
   "cat": "UTV",
   "seg": [
@@ -309,20 +309,19 @@
   "precio": null,
   "antes": null,
   "fotos": [
-   "img/modelos/brp-can-am-defender-max-dps-hd9-1.jpg"
+   "img/modelos/defender-max-xt-orugas-1.webp"
   ],
   "fotos_origen": [
-   "img/modelos/brp-can-am-defender-max-dps-hd9-1.jpg"
+   "img/modelos/defender-max-xt-orugas-1.webp"
   ],
   "desc": "Side-by-side de cabina doble con cuatro módulos de oruga Apache para ceniza volcánica, nieve, lodo y pendientes: lleva a la cuadrilla completa y su equipo a donde no llega una camioneta. Se entrega con orugas instaladas y recalibración para operar en altura, igual que nuestras Outlander MAX con orugas.",
   "colores": "",
   "url": "",
   "ficha": "",
   "specs": {
-   "Motor": "Rotax bicilíndrico en V de 976 cc, enfriado por líquido",
-   "Cilindrada": "976 cc",
-   "Potencia": "65 hp",
-   "Dirección": "Asistida dinámica DPS",
+   "Motor": "Rotax ACE tricilíndrico de 999 cc, enfriado por líquido",
+   "Cilindrada": "999 cc",
+   "Potencia": "95 hp",
    "Configuración": "MAX de cabina doble (dos filas de asientos)",
    "Sistema de orugas": "Apache 360 LT, cuatro módulos (versión de las orugas Apache para side-by-side)",
    "Recalibración para altura": "CVT y ECU, coordinada con BRP",
