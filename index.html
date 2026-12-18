@@ -142,17 +142,24 @@ section{padding:96px 0}
 
 /* Servicios / equipamiento */
 .servicios{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#262626;border:1px solid #262626;border-radius:16px;overflow:hidden;margin-bottom:56px}
-.serv{background:#111;padding:26px}
+.serv{background:#111;padding:26px;position:relative;transition:background .25s}.serv::before{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,var(--rojo),var(--naranja));transition:width .35s}.serv:hover{background:#161616}.serv:hover::before{width:100%}
 .serv .ic{width:28px;height:28px;color:var(--naranja);margin-bottom:16px;stroke-width:1.6}
 .serv h4{font-size:17px;margin-bottom:6px}
 .serv p{font-size:14px;color:#a1a1aa}
-.equip{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.eq{border:1px solid #262626;border-radius:14px;padding:22px;background:linear-gradient(180deg,#141414,#0e0e0e);transition:border-color .2s}
-.eq:hover{border-color:#3f3f46}
-.eq .bola{width:44px;height:44px;border-radius:10px;background:rgba(255,10,0,.12);border:1px solid rgba(255,10,0,.3);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
-.eq .bola .ic{color:var(--naranja);width:22px;height:22px;stroke-width:1.7}
-.eq h4{font-size:16px;margin-bottom:6px}
-.eq p{font-size:13.5px;color:#a1a1aa}
+.equip{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;grid-auto-flow:dense;gap:14px}
+.eq{position:relative;overflow:hidden;border-radius:16px;padding:20px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid #262626;background:#111;isolation:isolate;transition:transform .3s,border-color .3s,box-shadow .3s}
+.eq::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--foto) center/cover no-repeat;transition:transform .6s ease;filter:saturate(1.05)}
+.eq::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.05) 0%,rgba(0,0,0,.35) 45%,rgba(0,0,0,.92) 100%)}
+.eq:hover{transform:translateY(-4px);border-color:rgba(255,10,0,.6);box-shadow:0 24px 40px -20px rgba(255,10,0,.45)}
+.eq:hover::before{transform:scale(1.08)}
+.eq.g{grid-column:span 2;grid-row:span 2}.eq.w{grid-column:span 2}
+.eq.g h4{font-size:26px}.eq.g p{font-size:15.5px;max-width:420px}
+.eq .bola{position:absolute;top:16px;left:16px;width:44px;height:44px;border-radius:12px;background:rgba(255,10,0,.9);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 18px -6px rgba(255,10,0,.7)}
+.eq .bola .ic{color:#fff;width:22px;height:22px;stroke-width:1.9}
+.eq h4{font-size:17px;margin-bottom:4px;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+.eq p{font-size:13.5px;color:#d4d4d8;opacity:.92}
+.eq h4::after{content:"";display:block;width:28px;height:3px;border-radius:2px;background:var(--rojo);margin-top:8px;transition:width .3s}
+.eq:hover h4::after{width:56px}
 
 /* Federal Signal */
 .fs-logo{height:38px;width:auto}.fs-logo.m3{height:22px}.fs-sello .esc img{width:100%;height:100%;object-fit:contain}
@@ -472,6 +479,7 @@ footer a:hover{color:#fff}
   .top-card{display:none}
   .segs,.proys{grid-template-columns:1fr 1fr}
   .equip,.servicios,.pasos{grid-template-columns:1fr 1fr}
+  .eq.g{grid-column:span 2;grid-row:span 1}
   .stats{grid-template-columns:1fr 1fr}
   .pie{grid-template-columns:1fr 1fr}
   .cats{position:static;flex-direction:row;overflow-x:auto}
@@ -481,6 +489,7 @@ footer a:hover{color:#fff}
 @media (max-width:640px){
   .wrap{padding:0 18px}
   .segs,.proys,.equip,.servicios,.pasos{grid-template-columns:1fr}
+  .eq.g,.eq.w{grid-column:span 1}
   .form{grid-template-columns:1fr;padding:22px}
   .barra .logo{height:38px}
   .barra .btn .txt-largo{display:none}
@@ -505,6 +514,7 @@ footer a:hover{color:#fff}
   <symbol id="i-caja" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4-9-4zM3 7v10l9 4 9-4V7M12 11v10"/></symbol>
   <symbol id="i-pincel" viewBox="0 0 24 24"><path d="M14 4l6 6-9 9H5v-6l9-9zM12 6l6 6"/></symbol>
   <symbol id="i-gps" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-nieve" viewBox="0 0 24 24"><path d="M12 2v20M4.9 6l14.2 12M19.1 6L4.9 18M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5M3.3 9.6l3.4.9-.9 3.4M20.7 14.4l-3.4-.9.9-3.4M3.3 14.4l3.4-.9-.9-3.4M20.7 9.6l-3.4.9.9 3.4"/></symbol>
   <symbol id="i-campo" viewBox="0 0 24 24"><path d="M3 20h18M6 20V10l6-5 6 5v10M10 20v-5h4v5"/></symbol>
   <symbol id="i-cruz" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></symbol>
   <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/></symbol>
@@ -618,16 +628,16 @@ footer a:hover{color:#fff}
       <div class="serv"><svg class="ic"><use href="#i-llave"/></svg><h4>Postventa para flotillas</h4><p>Servicio, refacciones y garantía en 5 sucursales con citas prioritarias.</p></div>
     </div>
     <div class="equip">
-      <div class="eq"><div class="bola"><svg class="ic"><use href="#i-sirena"/></svg></div><h4>Patrulla y seguridad</h4><p>Torretas LED, sirena y altavoz, defensas, porta-radio y balizado oficial.</p></div>
-      <div class="eq"><div class="bola"><svg class="ic"><use href="#i-caja"/></svg></div><h4>Reparto y carga</h4><p>Cajas térmicas o secas, parrillas reforzadas y porta-celular con USB.</p></div>
-      <div class="eq"><div class="bola"><svg class="ic"><use href="#i-pincel"/></svg></div><h4>Cascos rotulados</h4><p>Cascos integrales con la leyenda de tu corporación, franjas reflejantes y escudo.</p></div>
-      <div class="eq"><div class="bola"><svg class="ic"><use href="#i-pincel"/></svg></div><h4>Rotulado corporativo</h4><p>Vinil con tu imagen, número económico y reflejantes.</p></div>
-      <div class="eq"><div class="bola"><svg class="ic"><use href="#i-gps"/></svg></div><h4>GPS y rastreo</h4><p>Rastreo satelital, paro de motor y reportes de ruta.</p></div>
-      <div class="eq"><div class="bola"><svg class="ic"><use href="#i-campo"/></svg></div><h4>Orugas para nieve y ceniza</h4><p>Outlander MAX con orugas Apache XC y recalibración para operar en alta montaña.</p></div>
-      <div class="eq"><div class="bola"><svg class="ic"><use href="#i-campo"/></svg></div><h4>Campo y agro</h4><p>Cuatrimotos con malacate, remolque, aspersores y portaherramientas.</p></div>
-      <div class="eq"><div class="bola"><svg class="ic"><use href="#i-cruz"/></svg></div><h4>Rescate y protección civil</h4><p>Iluminación perimetral, botiquín y accesorios de primer respondiente.</p></div>
-      <div class="eq"><div class="bola"><svg class="ic"><use href="#i-escudo"/></svg></div><h4>Protección de la unidad</h4><p>Defensas, cubre-cárter, protectores de manos y de motor.</p></div>
-      <div class="eq"><div class="bola"><svg class="ic"><use href="#i-llave"/></svg></div><h4>Plan de mantenimiento</h4><p>Pólizas de servicio por kilometraje con refacciones en stock.</p></div>
+      <div class="eq g" style="--foto:url(fotos/proyectos/vstrom650-6.jpg)"><div class="bola"><svg class="ic"><use href="#i-sirena"/></svg></div><h4>Patrulla y seguridad</h4><p>Torretas LED, sirena y altavoz, defensas, porta-radio y balizado oficial.</p></div>
+      <div class="eq" style="--foto:url(fotos/proyectos/xtz-1.jpg)"><div class="bola"><svg class="ic"><use href="#i-caja"/></svg></div><h4>Reparto y carga</h4><p>Cajas térmicas o secas, parrillas reforzadas y porta-celular con USB.</p></div>
+      <div class="eq" style="--foto:url(fotos/proyectos/cascos-2.jpg)"><div class="bola"><svg class="ic"><use href="#i-pincel"/></svg></div><h4>Cascos rotulados</h4><p>Cascos integrales con la leyenda de tu corporación, franjas reflejantes y escudo.</p></div>
+      <div class="eq" style="--foto:url(fotos/proyectos/vstrom-4.jpg)"><div class="bola"><svg class="ic"><use href="#i-pincel"/></svg></div><h4>Rotulado corporativo</h4><p>Vinil con tu imagen, número económico y reflejantes.</p></div>
+      <div class="eq" style="--foto:url(fotos/proyectos/tracer-12.jpg)"><div class="bola"><svg class="ic"><use href="#i-gps"/></svg></div><h4>GPS y rastreo</h4><p>Rastreo satelital, paro de motor y reportes de ruta.</p></div>
+      <div class="eq w" style="--foto:url(fotos/proyectos/outlander-8.jpg)"><div class="bola"><svg class="ic"><use href="#i-nieve"/></svg></div><h4>Orugas para nieve y ceniza</h4><p>Outlander MAX con orugas Apache XC y recalibración para operar en alta montaña.</p></div>
+      <div class="eq" style="--foto:url(fotos/proyectos/outlander-2.jpg)"><div class="bola"><svg class="ic"><use href="#i-campo"/></svg></div><h4>Campo y agro</h4><p>Cuatrimotos con malacate, remolque, aspersores y portaherramientas.</p></div>
+      <div class="eq w" style="--foto:url(fotos/proyectos/bomberos-1.jpg)"><div class="bola"><svg class="ic"><use href="#i-cruz"/></svg></div><h4>Rescate y protección civil</h4><p>Iluminación perimetral, botiquín y accesorios de primer respondiente.</p></div>
+      <div class="eq" style="--foto:url(fotos/proyectos/ktm890-5.jpg)"><div class="bola"><svg class="ic"><use href="#i-escudo"/></svg></div><h4>Protección de la unidad</h4><p>Defensas, cubre-cárter, protectores de manos y de motor.</p></div>
+      <div class="eq w" style="--foto:url(fotos/proyectos/r3-3.jpg)"><div class="bola"><svg class="ic"><use href="#i-llave"/></svg></div><h4>Plan de mantenimiento</h4><p>Pólizas de servicio por kilometraje con refacciones en stock.</p></div>
     </div>
   </div>
 </section>
@@ -651,10 +661,10 @@ footer a:hover{color:#fff}
     <div class="kits">
       <div class="kit"><span class="et">Kit moto-patrulla · el más pedido</span><h3>Torreta, sirena y códigos rojo/azul</h3>
         <ol><li><code>CO400RA</code>Torreta telescópica rojo/azul con kit de montaje</li><li><code>SCS1000</code>Sirena y bocina compacta de 30 W</li><li><code>400-423-301</code>Controlador de luces y sirena para moto</li><li><code>MPS31U</code>Códigos MicroPulse Ultra rojo y azul</li><li><code>BGW-60</code>Protector de descarga de batería</li></ol>
-        <div class="btns"><button class="btn btn-primario btn-sm" onclick="agregarKit('patrulla')">Agregar kit a cotización</button><a class="btn btn-vidrio btn-sm" href="docs/federal-signal-co400.pdf" target="_blank">Ver ficha CO400</a></div></div>
+        <div class="btns"><a class="btn btn-vidrio btn-sm" href="docs/federal-signal-co400.pdf" target="_blank">Ver ficha CO400</a></div></div>
       <div class="kit rojo"><span class="et">Kit bomberos y rescate</span><h3>Torreta roja, doble sirena y códigos rojos</h3>
         <ol><li><code>CO-400R</code>Torreta telescópica roja de 3 secciones</li><li><code>BA-6</code>Kit de montaje para torreta telescópica</li><li><code>SCS1000</code>Doble sirena y bocina de 30 W</li><li><code>MPS31U-R</code>Códigos perimetrales rojos al frente y atrás</li><li>Extintor, caja trasera y rotulado de la corporación</li></ol>
-        <div class="btns"><button class="btn btn-claro btn-sm" onclick="agregarKit('bomberos')">Agregar kit a cotización</button><a class="btn btn-vidrio btn-sm" href="#bomberos">Ver proyecto</a></div></div>
+        <div class="btns"><a class="btn btn-vidrio btn-sm" href="#bomberos">Ver proyecto</a></div></div>
     </div>
 
     <div class="bomb" id="bomberos">
@@ -844,8 +854,7 @@ const PROYECTOS=[
 
 /* Federal Signal: códigos de SAP (lo que compramos e instalamos normalmente) */
 const FS=[
- {id:"fs-co400ra",cod:"CO400RA",cat:"Torretas",ic:"sirena",t:"Torreta telescópica CO400 rojo/azul",d:"La torreta de poste que instalamos en moto-patrullas y cuatrimotos. Visible a 360° por encima del tráfico.",b:["LED rojo y azul","Poste telescópico abatible","12 VCD"],ficha:"docs/federal-signal-co400.pdf"},
- {id:"fs-co400r",cod:"CO-400R",cat:"Torretas",ic:"sirena",t:"Torreta telescópica CO400 roja (bomberos)",d:"Versión roja para bomberos, rescate y protección civil.",b:["3 secciones, 15 LEDs","Rojo","Ideal para doble propósito"],ficha:"docs/federal-signal-co400.pdf"},
+ {id:"fs-co400ra",cod:"CO400",cat:"Torretas",ic:"sirena",t:"Torreta telescópica CO400",d:"La torreta de poste que instalamos en moto-patrullas, bomberos y cuatrimotos. Visible a 360° por encima del tráfico. En rojo/azul o en rojo.",b:["Rojo/azul (CO400RA) o rojo (CO-400R)","Poste telescópico abatible, 3 secciones","12 VCD"],ficha:"docs/federal-signal-co400.pdf"},
  {id:"fs-ba6",cod:"BA-6",cat:"Montaje y protección",ic:"llave",t:"Kit de montaje para torreta telescópica",d:"Soporte y herrajes para fijar la torreta a la parrilla o caja trasera.",b:["Acero","Para serie CO400"]},
  {id:"fs-wpa112",cod:"WPA112",cat:"Códigos y perimetrales",ic:"ok",t:"Juego de códigos LED azul/rojo",d:"Luces de advertencia frontales para defensa o carenado.",b:["Azul y rojo","Juego completo","12 VCD"]},
  {id:"fs-mps31u",cod:"MPS31U-R / -B",cat:"Códigos y perimetrales",ic:"ok",t:"Códigos MicroPulse Ultra 3 LEDs",d:"Luz perimetral compacta de alta intensidad. En rojo o azul, se instala al frente, lados o atrás.",b:["3 LEDs","Rojo o azul","Montaje en superficie"]},
@@ -857,7 +866,7 @@ const FS=[
  {id:"fs-inst-torreta",cod:"Servicio",cat:"Instalación",ic:"llave",t:"Instalación de torreta",d:"Montaje, cableado y prueba en nuestro taller, con arnés protegido.",b:["Taller Ferbel","Garantía de instalación"]},
  {id:"fs-inst-sirena",cod:"Servicio",cat:"Instalación",ic:"llave",t:"Instalación o cambio de sirena y altoparlante",d:"Instalación de sirena, bocina y controlador, o cambio en unidades de tu flotilla.",b:["Taller Ferbel","Para flotillas en operación"]},
 ];
-const KITS={patrulla:["fs-co400ra","fs-ba6","fs-scs1000","fs-400423301","fs-mps31u","fs-bgw60","fs-inst-torreta"],bomberos:["fs-co400r","fs-ba6","fs-scs1000","fs-400423301","fs-mps31u","fs-inst-torreta"]};
+const KITS={patrulla:["fs-co400ra","fs-ba6","fs-scs1000","fs-400423301","fs-mps31u","fs-bgw60","fs-inst-torreta"],bomberos:["fs-co400ra","fs-ba6","fs-scs1000","fs-400423301","fs-mps31u","fs-inst-torreta"]};
 const FAQS=[
  ["¿Desde cuántas unidades se considera flotilla?","Desde 3 unidades te atiende un asesor de flotillas con precio por volumen. Para proyectos grandes armamos una propuesta a la medida."],
  ["¿Participan en licitaciones de gobierno?","Sí. Hemos entregado proyectos por licitación. Te apoyamos con fichas técnicas, cartas de respaldo de marca, garantías y anexos técnicos."],
@@ -1133,7 +1142,7 @@ function pintarEqp(){
  const e=EQP[eqpK];
  $("#eqpPanel").innerHTML=`<img src="${e.foto}" alt="${e.h}"><div><span class="tag">#EquipamientoFerbel</span><h3>${e.h}</h3><p>${e.d}</p>
   <ul>${e.l.map(x=>`<li>${x}</li>`).join("")}</ul>
-  <div class="btns"><a class="btn btn-primario btn-sm" href="#cotizar">Cotizar equipamiento →</a>${e.ver?`<button class="btn btn-borde btn-sm" onclick="abrirGalId('${e.ver}',0)">${ic("foto")} Ver proyecto</button>`:`<button class="btn btn-borde btn-sm" onclick="catDoc='Motopatrullas equipadas';pintarCats();pintarDocs();location.hash='descargas'">${ic("bajar")} Fichas de motopatrullas</button>`}</div></div>`;
+  <div class="btns"><button class="btn btn-primario btn-sm" onclick="document.querySelector('.herr').scrollIntoView({behavior:'smooth',block:'start'})">${ic("lista")} Ver especificaciones</button>${e.ver?`<button class="btn btn-borde btn-sm" onclick="abrirGalId('${e.ver}',0)">${ic("foto")} Ver proyecto</button>`:`<button class="btn btn-borde btn-sm" onclick="catDoc='Motopatrullas equipadas';pintarCats();pintarDocs();location.hash='descargas'">${ic("bajar")} Fichas de motopatrullas</button>`}</div></div>`;
 }
 pintarEqp();
 
