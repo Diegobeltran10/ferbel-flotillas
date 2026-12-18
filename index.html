@@ -507,7 +507,6 @@ footer a:hover{color:#fff}
 </section>
 
 <div class="secnav"><nav class="no-scroll" id="secnav">
-  <a href="#segmentos">Soluciones</a>
   <a href="#modelos">Modelos</a>
   <a href="#especiales">Especiales</a>
   <a href="#federal">Federal Signal</a>
@@ -522,17 +521,6 @@ footer a:hover{color:#fff}
   <div class="marcas-fila" id="marcas"></div>
   <div class="fs-tira"><a href="#federal"><img class="fs-logo" src="img/marcas/federal-signal.png" alt="Federal Signal"><img class="fs-logo m3" src="img/marcas/3m.svg" alt="3M"><span>Torretas, sirenas, códigos y vinil reflejante para unidades de emergencia</span><span class="pill">Distribuidor</span></a></div>
 </div></div>
-
-<!-- ============ SEGMENTOS ============ -->
-<section id="segmentos">
-  <div class="wrap">
-    <div class="cabeza">
-      <div><span class="eyebrow">Soluciones por giro</span><h2>¿Para qué necesitas tu flotilla?</h2>
-      <p>Elige tu operación y te mostramos los modelos que más nos piden para ese trabajo.</p></div>
-    </div>
-    <div class="segs" id="segs"></div>
-  </div>
-</section>
 
 <!-- ============ MODELOS ============ -->
 <section id="modelos" class="fondo">
@@ -858,7 +846,7 @@ addEventListener("scroll",()=>{
 $("#marcas").innerHTML=MARCAS.map(n=>`<span><img src="img/marcas/${n}.png" alt="${n}" onerror="this.parentNode.remove()"></span>`).join("");
 
 /* Segmentos */
-$("#segs").innerHTML=SEGMENTOS.map(s=>{const n=MODELOS.filter(m=>m.seg.includes(s.id)).length;const fm=M(s.foto);
+if($("#segs"))$("#segs").innerHTML=SEGMENTOS.map(s=>{const n=MODELOS.filter(m=>m.seg.includes(s.id)).length;const fm=M(s.foto);
  return `<div class="seg" onclick="filtrar('${s.id}');location.hash='modelos'">
   <div class="foto"><span class="n">${n} modelos</span><img src="fotos/giros/${s.id}.jpg" alt="" onerror="this.onerror=null;this.className='contain';this.src='${fotoPrincipal(fm)}'"></div>
   <div class="txt"><h3>${s.t} ${ic("flecha")}</h3><p>${s.d}</p></div></div>`}).join("");
