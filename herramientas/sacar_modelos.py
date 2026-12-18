@@ -58,6 +58,10 @@ OCULTOS = {
     "800mt-x": (["rescate", "seguridad"], 0),
 }
 MODELOS.update(OCULTOS)
+# Todo lo demás que vende ferbelpowersports.com (todas las marcas). Solo sale en el filtro "Todos".
+# Se marcan con "extra": True; los de arriba son la selección de flotillas.
+import concurrent.futures
+TODOS_SITIO = True
 
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (demo flotillas)"})
@@ -69,13 +73,31 @@ def texto(fragmento):
     t = html.unescape(t)
     return [l.strip() for l in t.split("\n") if l.strip()]
 
+EXTRAS = []
+if TODOS_SITIO:
+    sm = get("https://ferbelpowersports.com/moto-sitemap.xml")
+    for u in re.findall(r"<loc>([^<]+)</loc>", sm):
+        sl = u.rstrip("/").split("/")[-1]
+        if "/moto/" in u and sl not in MODELOS and sl not in EXTRAS:
+            EXTRAS.append(sl)
+    for sl in EXTRAS:
+        MODELOS[sl] = ([], 0)
+
+def bajar_pagina(slug):
+    try:
+        return slug, get(BASE + slug + "/")
+    except Exception as e:
+        return slug, e
+
+with concurrent.futures.ThreadPoolExecutor(8) as ex:
+    PAGINAS = dict(ex.map(bajar_pagina, MODELOS))
+
 salida = []
 for slug, (giros, top) in MODELOS.items():
     url = BASE + slug + "/"
-    try:
-        h = get(url)
-    except Exception as e:
-        print("ERROR", slug, e); continue
+    h = PAGINAS[slug]
+    if isinstance(h, Exception):
+        print("ERROR", slug, h); continue
     prod = None
     for m in re.finditer(r'<script[^>]*application/ld\+json[^>]*>([\s\S]*?)</script>', h):
         try:
@@ -114,7 +136,10 @@ for slug, (giros, top) in MODELOS.items():
         "url": url,
         "specs": specs,
         **({"oculto": True} if slug in OCULTOS else {}),
+        **({"extra": True} if slug in EXTRAS else {}),
     })
+    if slug in EXTRAS:
+        salida[-1]["fotos"] = salida[-1]["fotos"][:1]  # una sola foto para no cargar de más
     print("ok", slug, len(specs), "specs")
 
 pathlib.Path("datos-modelos.json").write_text(json.dumps(salida, ensure_ascii=False, indent=1), encoding="utf-8")

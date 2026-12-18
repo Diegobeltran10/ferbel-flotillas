@@ -18,7 +18,7 @@ def bajar(url, destino):
 for archivo in ["datos-modelos.json", "herramientas/extras.json"]:
     p = pathlib.Path(archivo)
     datos = json.loads(p.read_text(encoding="utf-8"))
-    for m in datos:
+    def una(m):
         origen = m.get("fotos_origen") or m.get("fotos") or []
         m["fotos_origen"] = origen
         locales = []
@@ -30,7 +30,9 @@ for archivo in ["datos-modelos.json", "herramientas/extras.json"]:
             if bajar(url, d):
                 locales.append(d)
         m["fotos"] = locales
-        print(m["id"], len(locales), "fotos")
+    import concurrent.futures
+    with concurrent.futures.ThreadPoolExecutor(8) as ex:
+        list(ex.map(una, datos))
     p.write_text(json.dumps(datos, ensure_ascii=False, indent=1), encoding="utf-8")
 
 U = "https://ferbelpowersports.com/wp-content/uploads/"
